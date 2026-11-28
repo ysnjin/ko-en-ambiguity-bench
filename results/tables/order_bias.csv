@@ -1,0 +1,13 @@
+﻿model,lang,first_fact_pct,n_one_side,ci95
+qwen,en,23.2,112,16–32
+qwen,ko,43.6,110,35–53
+llama,en,30.9,123,23–40
+llama,ko,51.1,135,43–59
+kanana,en,34.2,152,27–42
+kanana,ko,40.9,132,33–49
+exaone,en,21.8,110,15–30
+exaone,ko,42.7,75,32–54
+kexaone,en,37.5,56,26–51
+kexaone,ko,52.5,61,40–64
+gpt,en,40.4,47,28–55
+gpt,ko,43.2,44,30–58

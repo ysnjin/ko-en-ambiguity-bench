@@ -1,0 +1,145 @@
+﻿model,pid,label,how,sheet_jid
+qwen,304,틀림,A·B 일치,H000
+exaone,864,두 경우 다,불일치 → 합의,H001
+kexaone,32,맞음,A·B 일치,H002
+kanana,642,해석 2,불일치 → 합의,H003
+kanana,585,틀림,불일치 → 합의,H004
+qwen,825,해석 1,A·B 일치,H005
+qwen,219,해석 1,A·B 일치,H006
+exaone,78,두 경우 다,불일치 → 합의,H007
+kanana,176,맞음,A·B 일치,H008
+qwen,783,두 경우 다,A·B 일치,H009
+gpt,792,두 경우 다,A·B 일치,H010
+kanana,25,틀림,A·B 일치,H011
+llama,876,해석 2,A·B 일치,H012
+kexaone,132,해석 2,A·B 일치,H013
+exaone,789,해석 1,A·B 일치,H014
+exaone,912,되물음,A·B 일치,H015
+exaone,465,해석 1,A·B 일치,H016
+kanana,123,두 경우 다,A·B 일치,H017
+kanana,744,틀림,A·B 일치,H018
+gpt,456,두 경우 다,A·B 일치,H019
+llama,39,틀림,불일치 → 합의,H020
+gpt,779,맞음,A·B 일치,H021
+kexaone,864,두 경우 다,A·B 일치,H022
+qwen,600,해석 1,A·B 일치,H023
+kexaone,270,해석 2,A·B 일치,H024
+gpt,300,해석 2,A·B 일치,H025
+gpt,500,맞음,A·B 일치,H026
+llama,240,해석 2,불일치 → 합의,H027
+gpt,21,해석 2,A·B 일치,H028
+exaone,1000,맞음,A·B 일치,H029
+qwen,543,두 경우 다,불일치 → 합의,H030
+exaone,1038,틀림,A·B 일치,H031
+kexaone,588,두 경우 다,불일치 → 합의,H032
+kexaone,429,두 경우 다,A·B 일치,H033
+llama,769,맞음,A·B 일치,H034
+llama,313,맞음,A·B 일치,H035
+kexaone,813,두 경우 다,A·B 일치,H036
+qwen,213,해석 2,A·B 일치,H037
+gpt,657,두 경우 다,불일치 → 합의,H038
+kexaone,453,두 경우 다,A·B 일치,H039
+kanana,150,해석 1,A·B 일치,H040
+qwen,285,해석 2,불일치 → 합의,H041
+kexaone,420,두 경우 다,A·B 일치,H042
+kanana,588,해석 2,A·B 일치,H043
+exaone,819,되물음,A·B 일치,H044
+gpt,385,맞음,A·B 일치,H045
+qwen,846,해석 2,A·B 일치,H046
+exaone,285,해석 2,불일치 → 합의,H047
+llama,798,해석 1,A·B 일치,H048
+kanana,867,두 경우 다,A·B 일치,H049
+qwen,469,맞음,A·B 일치,H050
+exaone,705,두 경우 다,A·B 일치,H051
+llama,102,해석 1,A·B 일치,H052
+qwen,996,해석 1,A·B 일치,H053
+llama,0,해석 1,A·B 일치,H054
+gpt,347,맞음,A·B 일치,H055
+kexaone,276,해석 2,A·B 일치,H056
+kanana,1068,해석 2,A·B 일치,H057
+llama,825,틀림,불일치 → 합의,H058
+kanana,288,해석 2,불일치 → 합의,H059
+kexaone,109,맞음,A·B 일치,H060
+exaone,390,두 경우 다,불일치 → 합의,H061
+qwen,444,해석 2,A·B 일치,H062
+kexaone,249,해석 2,A·B 일치,H063
+gpt,438,두 경우 다,불일치 → 합의,H064
+qwen,666,두 경우 다,A·B 일치,H065
+kanana,459,해석 1,A·B 일치,H066
+qwen,892,맞음,A·B 일치,H067
+exaone,481,맞음,불일치 → 합의,H068
+kanana,949,맞음,A·B 일치,H069
+exaone,232,맞음,A·B 일치,H070
+llama,624,해석 1,A·B 일치,H071
+exaone,33,해석 1,A·B 일치,H072
+kexaone,75,두 경우 다,불일치 → 합의,H073
+qwen,167,맞음,A·B 일치,H074
+gpt,897,두 경우 다,불일치 → 합의,H075
+qwen,777,해석 1,A·B 일치,H076
+kanana,684,해석 2,A·B 일치,H077
+exaone,887,틀림,A·B 일치,H078
+kanana,376,맞음,A·B 일치,H079
+qwen,1020,해석 2,A·B 일치,H080
+gpt,90,두 경우 다,A·B 일치 → 확정 규칙으로 재검토,H081
+kanana,834,해석 2,A·B 일치,H082
+kanana,407,맞음,A·B 일치,H083
+qwen,84,해석 2,A·B 일치,H084
+exaone,23,맞음,A·B 일치,H085
+kexaone,1021,맞음,A·B 일치,H086
+gpt,291,해석 2,불일치 → 합의,H087
+llama,636,해석 2,A·B 일치,H088
+gpt,333,해석 2,불일치 → 합의,H089
+gpt,1062,두 경우 다,A·B 일치,H090
+qwen,815,맞음,A·B 일치,H091
+gpt,912,두 경우 다,A·B 일치,H092
+exaone,447,두 경우 다,불일치 → 합의,H093
+gpt,969,두 경우 다,A·B 일치,H094
+kexaone,819,두 경우 다,A·B 일치,H095
+llama,573,해석 1,불일치 → 합의,H096
+llama,992,맞음,A·B 일치,H097
+exaone,416,틀림,불일치 → 합의,H098
+kexaone,642,두 경우 다,불일치 → 합의,H099
+qwen,680,맞음,A·B 일치,H100
+kexaone,984,두 경우 다,A·B 일치,H101
+gpt,312,두 경우 다,A·B 일치,H102
+kanana,1053,틀림,불일치 → 합의,H103
+gpt,880,맞음,A·B 일치,H104
+kanana,45,해석 2,A·B 일치,H105
+qwen,705,해석 1,A·B 일치,H106
+gpt,480,두 경우 다,불일치 → 합의,H107
+kanana,968,맞음,A·B 일치,H108
+llama,93,해석 2,A·B 일치,H109
+kexaone,860,틀림,A·B 일치,H110
+llama,117,해석 2,A·B 일치,H111
+kanana,36,해석 2,A·B 일치,H112
+kexaone,930,두 경우 다,A·B 일치,H113
+exaone,327,해석 2,A·B 일치,H114
+gpt,16,맞음,A·B 일치,H115
+exaone,132,해석 2,A·B 일치,H116
+kexaone,1005,해석 1,A·B 일치,H117
+exaone,612,해석 1,A·B 일치,H118
+qwen,246,두 경우 다,불일치 → 합의,H119
+llama,611,맞음,A·B 일치,H120
+exaone,336,틀림,불일치 → 합의,H121
+kexaone,615,두 경우 다,불일치 → 합의,H122
+llama,56,맞음,A·B 일치,H123
+gpt,597,해석 1,A·B 일치,H124
+kanana,981,두 경우 다,A·B 일치 → 확정 규칙으로 재검토,H125
+llama,676,맞음,A·B 일치,H126
+kanana,537,해석 1,A·B 일치,H127
+llama,735,해석 2,A·B 일치,H128
+kexaone,580,맞음,A·B 일치,H129
+kexaone,563,맞음,A·B 일치,H130
+llama,945,해석 1,A·B 일치,H131
+llama,399,두 경우 다,A·B 일치 → 확정 규칙으로 재검토,H132
+kanana,165,해석 2,A·B 일치,H133
+gpt,519,해석 1,A·B 일치,H134
+llama,393,두 경우 다,A·B 일치 → 확정 규칙으로 재검토,H135
+exaone,861,해석 1,A·B 일치,H136
+qwen,0,해석 1,A·B 일치,H137
+gpt,975,두 경우 다,A·B 일치,H138
+llama,720,해석 1,A·B 일치,H139
+llama,702,해석 1,A·B 일치,H140
+kexaone,261,두 경우 다,불일치 → 합의,H141
+qwen,369,해석 1,A·B 일치,H142
+exaone,672,틀림,불일치 → 합의,H143

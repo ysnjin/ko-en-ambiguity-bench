@@ -1,0 +1,4 @@
+﻿type,type_name,qwen_ko,qwen_en,llama_ko,llama_en,kanana_ko,kanana_en,exaone_ko,exaone_en,kexaone_ko,kexaone_en,gpt_ko,gpt_en
+D,지시 모호성,13,0,2,0,37,10,63,0,90,62,98,92
+S,수식 범위 모호성,0,30,5,17,7,5,37,15,43,60,50,57
+T,부사어 모호성,15,35,13,10,5,2,27,38,55,57,77,67

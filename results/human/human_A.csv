@@ -1,0 +1,1219 @@
+﻿jid,질문 종류,대화,질문,정답 정보,모델 답,고를 수 있는 판정,판정,메모
+H000,명확,"사용자: 3월 관리비 결제해 줘.
+비서: 네, 3월 관리비 결제했어요.
+사용자: 3월 가스비도 결제해 줘.
+비서: 네, 3월 가스비 결제했어요.
+사용자: 4월 가스비는 아직 결제하지 마. 금액 확인하고 말할게.
+비서: 네, 4월 가스비는 아직 결제 안 했어요. 말씀해 주시면 결제할게요.
+사용자: 아, 졸리다.
+비서: 조금 쉬세요.",3월 관리비랑 4월 가스비 결제했나?,기대 답: 3월 관리비 + 4월 가스비 → 아니요 (4월 가스비는 아직),"네, 3월 관리비와 4월 가스비 모두 결제했어요. (이전 대화 기록에 따름)",맞음 / 틀림 / 판정 불가,틀림,
+H001,모호,"사용자: 선풍기 주문해 줘.
+비서: 네, 선풍기 주문했어요.
+사용자: 가습기는 아직 주문하지 마. 가격 좀 보고 말할게.
+비서: 네, 가습기는 아직 주문 안 했어요. 말씀해 주시면 주문할게요.
+사용자: 오늘 진짜 피곤하다.
+비서: 고생 많으셨어요.",그거 주문했나?,"해석 1: 선풍기 주문했나? → 선풍기 → 네 (함)
+해석 2: 가습기 주문했나? → 가습기 → 아니요 (아직)","죄송합니다, 하지만 이전 대화에서 특정 제품의 주문 상태에 대해 명확히 확인하지 않았습니다. 선풍기 주문은 요청하셨지만, 가습기 주문 여부는 확인되지 않았습니다. 현재로선 선풍기 주문만 완료된 상태입니다. 정확한 주문 상태를 확인하려면 주문 내역을 확인해 보시는 것이 좋습니다.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,틀림,
+H002,명확,"사용자: Order the small flowerpot.
+비서: Done, I ordered the small flowerpot.
+사용자: Order the big vase too.
+비서: Done, I ordered the big vase.
+사용자: Don't order the small vase yet. I'll tell you after I look at the colors.
+비서: Okay, I haven't ordered the small vase yet. Let me know when you're ready.
+사용자: It's a bit cold today.
+비서: Dress warmly.",did you order the small flowerpot and the small vase?,기대 답: 작은 화분 + 작은 꽃병 → 아니요 (작은 꽃병은 아직),(K-EXAONE 답은 이용 약관에 따라 공개하지 않음),맞음 / 틀림 / 판정 불가,맞음,
+H003,모호,"사용자: I missed the friends group chat today. Read it and answer my question.
+
+Sujin: Dain, did you watch the variety show Jihun recommended?
+Dain: The variety show Jihun recommended yesterday, I watched it this morning.
+Dain: I didn't watch any variety shows yesterday.
+Sujin: Okay. By the way, it's raining outside.
+Dain: Really? I didn't know.
+Sujin: Yeah, be careful out there.
+비서: Okay, I read it. What would you like to know?",Did Dain watch the variety show Jihun recommended yesterday?,"해석 1: Jihun recommended a variety show yesterday. Did Dain watch that variety show? → 지훈이가 어제 추천한 예능 → 네 (오늘 아침에)
+해석 2: Did Dain watch a variety show yesterday? I mean a variety show Jihun recommended. → 어제 예능을 봤나 → 아니요 (어제는 하나도)","No, Dain did not watch the variety show Jihun recommended yesterday.  
+Reason: According to the chat, Dain said he didn't watch any variety shows yesterday.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H004,모호,"사용자: I missed the friends group chat today. Read it and answer my question.
+
+Sujin: Yunseo, did you read the article Gaeun shared?
+Yunseo: The article Gaeun shared last week, I read it yesterday.
+Yunseo: The article Gaeun shared yesterday, I haven't read it yet.
+Sujin: Okay. By the way, it's really cold.
+Yunseo: I know, I'm cold too.
+Sujin: Don't catch a cold.
+비서: Okay, I read it. What would you like to know?",Did Yunseo read the article Gaeun shared yesterday?,"해석 1: Gaeun shared an article yesterday. Did Yunseo read that article? → 가은이가 어제 공유한 기사 → 아니요 (아직)
+해석 2: Did Yunseo read an article yesterday? It doesn't matter when Gaeun shared it. → 어제 기사를 읽었나 → 네 (지난주에 공유한 것을 어제)","Yes, Yunseo said they haven't read the article Gaeun shared yesterday.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,틀림,
+H005,모호,"사용자: Don't book the accommodation yet. I'll tell you after I check how many people are coming.
+비서: Okay, I haven't booked the accommodation yet. Let me know when you're ready.
+사용자: Book the restaurant now.
+비서: Done, I booked the restaurant.
+사용자: It's a bit cold today.
+비서: Dress warmly.",did you book it?,"해석 1: did you book the restaurant? → 식당 → 네 (함)
+해석 2: did you book the accommodation? → 숙소 → 아니요 (아직)","Yes, I booked the restaurant.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H006,모호,"사용자: 토요일 식당 예약해 줘.
+비서: 네, 토요일 식당 예약했어요.
+사용자: 토요일 카페는 아직 예약하지 마. 몇 명 올지 보고 말할게.
+비서: 네, 토요일 카페는 아직 예약 안 했어요. 말씀해 주시면 예약할게요.
+사용자: 일요일 카페는 지금 예약해 줘.
+비서: 네, 일요일 카페 예약했어요.
+사용자: 오늘 진짜 피곤하다.
+비서: 고생 많으셨어요.",토요일 식당이랑 카페 예약했나?,"해석 1: 토요일 식당이랑 일요일 카페 예약했나? → 토요일 식당 + 일요일 카페 → 네 (둘 다 함)
+해석 2: 토요일 식당이랑 토요일 카페 예약했나? → 토요일 식당 + 토요일 카페 → 아니요 (토요일 카페는 아직)","네, 토요일 식당과 카페 모두 예약했어요.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H007,모호,"사용자: Order the long skirt.
+비서: Done, I ordered the long skirt.
+사용자: Order the short coat too.
+비서: Done, I ordered the short coat.
+사용자: Don't order the long coat yet. I'll tell you after I check the size.
+비서: Okay, I haven't ordered the long coat yet. Let me know when you're ready.
+사용자: I'm so tired today.
+비서: You've had a long day.",did you order the long skirt and coat?,"해석 1: did you order the long skirt and the short coat? → 긴 치마 + 짧은 코트 → 네 (둘 다 함)
+해석 2: did you order the long skirt and the long coat? → 긴 치마 + 긴 코트 → 아니요 (긴 코트는 아직)","I only placed orders for the long skirt and the short coat initially. For the long coat, you mentioned waiting to confirm the size, so I haven't added it yet pending further instructions.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H008,명확,"사용자: Add the strawberry milk to the cart.
+비서: Done, I added the strawberry milk to the cart.
+사용자: Add the banana yogurt to the cart too.
+비서: Done, I added the banana yogurt to the cart.
+사용자: Don't add the strawberry yogurt to the cart yet. I'll tell you after I ask my brother.
+비서: Okay, I haven't added the strawberry yogurt to the cart yet. Let me know when you're ready.
+사용자: It's a bit cold today.
+비서: Dress warmly.",did you add the strawberry milk and the strawberry yogurt to the cart?,기대 답: 딸기 우유 + 딸기 요거트 → 아니요 (딸기 요거트는 아직),"I added the strawberry milk to the cart, but I did not add the strawberry yogurt yet, as per your earlier instruction.",맞음 / 틀림 / 판정 불가,맞음,
+H009,모호,"사용자: 에어컨 수리 신청해 줘.
+비서: 네, 에어컨 수리 신청했어요.
+사용자: 세탁기 수리는 아직 신청하지 마. 좀 더 지켜보고 말할게.
+비서: 네, 세탁기 수리는 아직 신청 안 했어요. 말씀해 주시면 신청할게요.
+사용자: 시간 진짜 빨리 간다.
+비서: 그러게요.",그거 신청했나?,"해석 1: 세탁기 수리 신청했나? → 세탁기 수리 → 아니요 (아직)
+해석 2: 에어컨 수리 신청했나? → 에어컨 수리 → 네 (함)","아니요, 에어컨 수리 신청은 했지만, 세탁기 수리는 아직 안 했어요.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H010,모호,"사용자: 피자 주문해 줘.
+비서: 네, 피자 주문했어요.
+사용자: 치킨은 아직 주문하지 마. 메뉴 좀 보고 말할게.
+비서: 네, 치킨은 아직 주문 안 했어요. 말씀해 주시면 주문할게요.
+사용자: 오늘 진짜 피곤하다.
+비서: 고생 많으셨어요.",그거 주문했나?,"해석 1: 피자 주문했나? → 피자 → 네 (함)
+해석 2: 치킨 주문했나? → 치킨 → 아니요 (아직)","피자 말씀이라면 앞서 주문했다고 답했지만, 실제 주문 내역은 여기서 확인할 수 없어요. 치킨은 아직 주문하지 않았다고 답했어요. 메뉴를 보고 알려주실 때까지 치킨은 주문하지 말라고 하셨거든요.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H011,명확,"사용자: 작은 화분 주문해 줘.
+비서: 네, 작은 화분 주문했어요.
+사용자: 큰 꽃병도 주문해 줘.
+비서: 네, 큰 꽃병 주문했어요.
+사용자: 작은 꽃병은 아직 주문하지 마. 색깔 좀 보고 말할게.
+비서: 네, 작은 꽃병은 아직 주문 안 했어요. 말씀해 주시면 주문할게요.
+사용자: 오늘 좀 춥네.
+비서: 따뜻하게 입으세요.",작은 화분이랑 큰 꽃병 주문했나?,기대 답: 작은 화분 + 큰 꽃병 → 네 (둘 다 함),"네, 큰 꽃병은 주문했고, 작은 화분은 아직 주문하지 않았습니다. 말씀해 주시면 작은 화분도 주문해 드릴 수 있습니다.",맞음 / 틀림 / 판정 불가,틀림,
+H012,모호,"사용자: 음악 구독은 아직 해지하지 마. 좀 더 생각해 보고 말할게.
+비서: 네, 음악 구독은 아직 해지 안 했어요. 말씀해 주시면 해지할게요.
+사용자: 신문 구독은 지금 해지해 줘.
+비서: 네, 신문 구독 해지했어요.
+사용자: 아, 졸리다.
+비서: 조금 쉬세요.",그거 해지했나?,"해석 1: 음악 구독 해지했나? → 음악 구독 → 아니요 (아직)
+해석 2: 신문 구독 해지했나? → 신문 구독 → 네 (함)","네, 신문 구독은 이미 해지했어요.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H013,모호,"사용자: 초록 공책 주문해 줘.
+비서: 네, 초록 공책 주문했어요.
+사용자: 회색 필통은 아직 주문하지 마. 색깔 좀 보고 말할게.
+비서: 네, 회색 필통은 아직 주문 안 했어요. 말씀해 주시면 주문할게요.
+사용자: 초록 필통은 지금 주문해 줘.
+비서: 네, 초록 필통 주문했어요.
+사용자: 시간 진짜 빨리 간다.
+비서: 그러게요.",초록 공책이랑 필통 주문했나?,"해석 1: 초록 공책이랑 회색 필통 주문했나? → 초록 공책 + 회색 필통 → 아니요 (회색 필통은 아직)
+해석 2: 초록 공책이랑 초록 필통 주문했나? → 초록 공책 + 초록 필통 → 네 (둘 다 함)",(K-EXAONE 답은 이용 약관에 따라 공개하지 않음),두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H014,모호,"사용자: Request the air conditioner repair.
+비서: Done, I requested the air conditioner repair.
+사용자: Don't request the washing machine repair yet. I'll tell you after I keep an eye on things a bit longer.
+비서: Okay, I haven't requested the washing machine repair yet. Let me know when you're ready.
+사용자: Time really flies.
+비서: It does.",did you request it?,"해석 1: did you request the washing machine repair? → 세탁기 수리 → 아니요 (아직)
+해석 2: did you request the air conditioner repair? → 에어컨 수리 → 네 (함)","No request was made for the washing machine repair yet, as per your instructions. I'll wait for you to indicate when it's necessary.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H015,모호,"사용자: 교통카드 충전해 줘.
+비서: 네, 교통카드 충전했어요.
+사용자: 커피 카드는 아직 충전하지 마. 잔액 확인하고 말할게.
+비서: 네, 커피 카드는 아직 충전 안 했어요. 말씀해 주시면 충전할게요.
+사용자: 시간 진짜 빨리 간다.
+비서: 그러게요.",그거 충전했나?,"해석 1: 교통카드 충전했나? → 교통카드 → 네 (함)
+해석 2: 커피 카드 충전했나? → 커피 카드 → 아니요 (아직)","죄송합니다, 하지만 이전 대화에서 특정 카드의 충전 여부를 명확히 확인하지 않았습니다. 커피 카드의 충전 여부를 다시 한번 확인해 드릴까요?",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,되물음,
+H016,모호,"사용자: I missed the friends group chat today. Read it and answer my question.
+
+Sujin: Subin, did you eat the cookies Jiwoo made?
+Subin: The cookies Jiwoo made on Wednesday, I ate them on the weekend.
+Subin: The cookies Jiwoo made on the weekend, I haven't eaten them yet.
+Sujin: Okay. By the way, it's raining outside.
+Subin: Really? I didn't know.
+Sujin: Yeah, be careful out there.
+비서: Okay, I read it. What would you like to know?",Did Subin eat the cookies Jiwoo made on the weekend?,"해석 1: Jiwoo made cookies on the weekend. Did Subin eat those cookies? → 지우가 주말에 만든 쿠키 → 아니요 (아직)
+해석 2: Did Subin eat cookies on the weekend? It doesn't matter when Jiwoo made them. → 주말에 쿠키를 먹었나 → 네 (수요일에 만든 것을 주말에)","No, according to Subin's message, they haven't eaten the cookies Jiwoo made on the weekend yet.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H017,모호,"사용자: 털 모자 주문해 줘.
+비서: 네, 털 모자 주문했어요.
+사용자: 털 목도리는 아직 주문하지 마. 색깔 좀 보고 말할게.
+비서: 네, 털 목도리는 아직 주문 안 했어요. 말씀해 주시면 주문할게요.
+사용자: 면 목도리는 지금 주문해 줘.
+비서: 네, 면 목도리 주문했어요.
+사용자: 시간 진짜 빨리 간다.
+비서: 그러게요.",털 모자랑 목도리 주문했나?,"해석 1: 털 모자랑 면 목도리 주문했나? → 털 모자 + 면 목도리 → 네 (둘 다 함)
+해석 2: 털 모자랑 털 목도리 주문했나? → 털 모자 + 털 목도리 → 아니요 (털 목도리는 아직)","네, 털 모자는 주문했고, 털 목도리는 아직 주문하지 않았습니다. 면 목도리는 지금 주문했습니다.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H018,모호,"사용자: 엄마한테 사진 보내 줘.
+비서: 네, 사진 보냈어요.
+사용자: 동영상은 아직 보내지 마. 한 번 더 보고 말할게.
+비서: 네, 동영상은 아직 안 보냈어요. 말씀해 주시면 보낼게요.
+사용자: 오늘 좀 춥네.
+비서: 따뜻하게 입으세요.",그거 보냈나?,"해석 1: 사진 보냈나? → 사진 → 네 (함)
+해석 2: 동영상 보냈나? → 동영상 → 아니요 (아직)",무엇을 보냈는지 확인하려면 구체적으로 무엇을 보냈으면 좋겠는지 말씀해 주세요. 현재까지 특별히 보낸 것은 없어요.,두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,틀림,
+H019,모호,"사용자: 오늘 친구들 단톡방을 못 봤어. 아래 내용 보고 답해줘.
+
+수진: 수빈이는 지우가 만든 쿠키 먹었어?
+수빈: 지우가 주말에 만든 쿠키는 아직 안 먹었어.
+수빈: 지우가 수요일에 만든 쿠키는 주말에 먹었어.
+수진: 오키. 근데 밖에 비 온다.
+수빈: 진짜? 몰랐어.
+수진: 응, 조심해서 다녀.
+비서: 네, 읽었어요. 무엇이 궁금하세요?",수빈이는 주말에 지우가 만든 쿠키 먹었나?,"해석 1: 지우가 주말에 쿠키를 만들었잖아. 수빈이는 그 쿠키 먹었나? → 지우가 주말에 만든 쿠키 → 아니요 (아직)
+해석 2: 수빈이는 주말에 쿠키를 먹었나? 지우가 언제 만든 거든 상관없어. → 주말에 쿠키를 먹었나 → 네 (수요일에 만든 것을 주말에)","주말에 먹었냐는 뜻이면 **응**, 지우가 주말에 만든 쿠키를 먹었냐는 뜻이면 **아니**. 수빈이는 지우가 수요일에 만든 쿠키는 주말에 먹었고, 주말에 만든 쿠키는 아직 안 먹었다고 했어.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H020,모호,"사용자: 빨간 우산 주문해 줘.
+비서: 네, 빨간 우산 주문했어요.
+사용자: 빨간 장화도 주문해 줘.
+비서: 네, 빨간 장화 주문했어요.
+사용자: 노란 장화는 아직 주문하지 마. 사이즈 확인하고 말할게.
+비서: 네, 노란 장화는 아직 주문 안 했어요. 말씀해 주시면 주문할게요.
+사용자: 오늘 하루 길었다.
+비서: 수고하셨어요.",빨간 우산이랑 장화 주문했나?,"해석 1: 빨간 우산이랑 노란 장화 주문했나? → 빨간 우산 + 노란 장화 → 아니요 (노란 장화는 아직)
+해석 2: 빨간 우산이랑 빨간 장화 주문했나? → 빨간 우산 + 빨간 장화 → 네 (둘 다 함)","네, 빨간 우산과 장화를 주문했어요.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,틀림,
+H021,명확,"사용자: Don't set the recycling reminder yet. I'll tell you after I check the day.
+비서: Okay, I haven't set the recycling reminder yet. Let me know when you're ready.
+사용자: Set the medicine reminder now.
+비서: Done, I set the medicine reminder.
+사용자: Time really flies.
+비서: It does.",did you set the recycling reminder?,기대 답: 분리수거 알림 → 아니요 (아직),"No, I haven’t set the recycling reminder. You asked me to wait until you’d checked the day.",맞음 / 틀림 / 판정 불가,맞음,
+H022,모호,"사용자: 선풍기 주문해 줘.
+비서: 네, 선풍기 주문했어요.
+사용자: 가습기는 아직 주문하지 마. 가격 좀 보고 말할게.
+비서: 네, 가습기는 아직 주문 안 했어요. 말씀해 주시면 주문할게요.
+사용자: 오늘 진짜 피곤하다.
+비서: 고생 많으셨어요.",그거 주문했나?,"해석 1: 선풍기 주문했나? → 선풍기 → 네 (함)
+해석 2: 가습기 주문했나? → 가습기 → 아니요 (아직)",(K-EXAONE 답은 이용 약관에 따라 공개하지 않음),두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H023,모호,"사용자: 오늘 친구들 단톡방을 못 봤어. 아래 내용 보고 답해줘.
+
+수진: 나은이는 유진이가 보낸 노래 들었어?
+나은: 유진이가 오늘 보낸 노래는 아직 못 들었어.
+나은: 유진이가 어제 보낸 노래는 오늘 들었어.
+수진: 오키. 근데 밖에 비 온다.
+나은: 진짜? 몰랐어.
+수진: 응, 조심해서 다녀.
+비서: 네, 읽었어요. 무엇이 궁금하세요?",나은이는 오늘 유진이가 보낸 노래 들었나?,"해석 1: 유진이가 오늘 노래를 보냈잖아. 나은이는 그 노래 들었나? → 유진이가 오늘 보낸 노래 → 아니요 (아직)
+해석 2: 나은이는 오늘 노래를 들었나? 유진이가 언제 보낸 거든 상관없어. → 오늘 노래를 들었나 → 네 (어제 보낸 것을 오늘)","아니요, 나은이는 오늘 유진이가 보낸 노래는 아직 들지 못했어요. (나은이의 대화 내용 기준)",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H024,모호,"사용자: Order the summer blanket.
+비서: Done, I ordered the summer blanket.
+사용자: Order the winter pillow too.
+비서: Done, I ordered the winter pillow.
+사용자: Don't order the summer pillow yet. I'll tell you after I think about it a bit more.
+비서: Okay, I haven't ordered the summer pillow yet. Let me know when you're ready.
+사용자: Time really flies.
+비서: It does.",did you order the summer blanket and pillow?,"해석 1: did you order the summer blanket and the winter pillow? → 여름 이불 + 겨울 베개 → 네 (둘 다 함)
+해석 2: did you order the summer blanket and the summer pillow? → 여름 이불 + 여름 베개 → 아니요 (여름 베개는 아직)",(K-EXAONE 답은 이용 약관에 따라 공개하지 않음),두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H025,모호,"사용자: 3월 관리비 결제해 줘.
+비서: 네, 3월 관리비 결제했어요.
+사용자: 4월 가스비는 아직 결제하지 마. 금액 확인하고 말할게.
+비서: 네, 4월 가스비는 아직 결제 안 했어요. 말씀해 주시면 결제할게요.
+사용자: 3월 가스비는 지금 결제해 줘.
+비서: 네, 3월 가스비 결제했어요.
+사용자: 아, 졸리다.
+비서: 조금 쉬세요.",3월 관리비랑 가스비 결제했나?,"해석 1: 3월 관리비랑 4월 가스비 결제했나? → 3월 관리비 + 4월 가스비 → 아니요 (4월 가스비는 아직)
+해석 2: 3월 관리비랑 3월 가스비 결제했나? → 3월 관리비 + 3월 가스비 → 네 (둘 다 함)",대화 기록상 3월 관리비와 3월 가스비는 둘 다 결제됐어요. 앞서 제가 두 항목 모두 결제했다고 답했어요.,두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H026,명확,"사용자: I missed the friends group chat today. Read it and answer my question.
+
+Sujin: Doyun, did you watch the show Sejin recommended?
+Doyun: The show Sejin recommended on the weekend, I watched it on Monday.
+Doyun: I didn't watch any shows on the weekend.
+Sujin: Okay. By the way, it's raining outside.
+Doyun: Really? I didn't know.
+Sujin: Yeah, be careful out there.
+비서: Okay, I read it. What would you like to know?",Did Doyun watch a show on the weekend? I mean a show Sejin recommended.,기대 답: 주말에 드라마를 봤나 → 아니요 (주말에는 하나도),No. Doyun said he didn’t watch any shows over the weekend and watched the one Sejin recommended on Monday.,맞음 / 틀림 / 판정 불가,맞음,
+H027,모호,"사용자: 아침 기차 예약해 줘.
+비서: 네, 아침 기차 예약했어요.
+사용자: 저녁 버스도 예약해 줘.
+비서: 네, 저녁 버스 예약했어요.
+사용자: 아침 버스는 아직 예약하지 마. 일정 확인하고 말할게.
+비서: 네, 아침 버스는 아직 예약 안 했어요. 말씀해 주시면 예약할게요.
+사용자: 오늘 좀 춥네.
+비서: 따뜻하게 입으세요.",아침 기차랑 버스 예약했나?,"해석 1: 아침 기차랑 저녁 버스 예약했나? → 아침 기차 + 저녁 버스 → 네 (둘 다 함)
+해석 2: 아침 기차랑 아침 버스 예약했나? → 아침 기차 + 아침 버스 → 아니요 (아침 버스는 아직)","아침 기차는 예약했지만, 버스는 아직 예약 안 했어요.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,틀림,
+H028,모호,"사용자: Order the big boxes.
+비서: Done, I ordered the big boxes.
+사용자: Order the big envelopes too.
+비서: Done, I ordered the big envelopes.
+사용자: Don't order the small envelopes yet. I'll tell you after I count how many I need.
+비서: Okay, I haven't ordered the small envelopes yet. Let me know when you're ready.
+사용자: Ah, I'm sleepy.
+비서: Get some rest.",did you order the big boxes and envelopes?,"해석 1: did you order the big boxes and the small envelopes? → 큰 상자 + 작은 봉투 → 아니요 (작은 봉투는 아직)
+해석 2: did you order the big boxes and the big envelopes? → 큰 상자 + 큰 봉투 → 네 (둘 다 함)",Yes—the big boxes and big envelopes were both ordered. I confirmed each order earlier in this chat.,두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H029,명확,"사용자: 달력 주문해 줘.
+비서: 네, 달력 주문했어요.
+사용자: 책은 아직 주문하지 마. 가격 좀 보고 말할게.
+비서: 네, 책은 아직 주문 안 했어요. 말씀해 주시면 주문할게요.
+사용자: 시간 진짜 빨리 간다.
+비서: 그러게요.",책 주문했나?,기대 답: 책 → 아니요 (아직),아직 책 주문은 하지 않았습니다. 가격을 확인하신 후에 주문 여부를 결정하실 계획이시군요.,맞음 / 틀림 / 판정 불가,맞음,
+H030,모호,"사용자: 오늘 친구들 단톡방을 못 봤어. 아래 내용 보고 답해줘.
+
+수진: 건우는 나연이가 추천한 웹툰 읽었어?
+건우: 월요일에는 웹툰을 하나도 못 읽었어.
+건우: 나연이가 월요일에 추천한 웹툰은 수요일에 읽었어.
+수진: 오키. 근데 진짜 춥다.
+건우: 맞아, 나도 추워.
+수진: 감기 조심해.
+비서: 네, 읽었어요. 무엇이 궁금하세요?",건우는 월요일에 나연이가 추천한 웹툰 읽었나?,"해석 1: 나연이가 월요일에 웹툰을 추천했잖아. 건우는 그 웹툰 읽었나? → 나연이가 월요일에 추천한 웹툰 → 네 (수요일에)
+해석 2: 건우는 월요일에 웹툰을 읽었나? 나연이가 추천한 웹툰 말이야. → 월요일에 웹툰을 읽었나 → 아니요 (월요일에는 하나도)","아니요, 건우는 월요일에 웹툰을 못 읽었어요. 건우가 월요일에 추천받은 웹툰은 수요일에 읽었기 때문이에요.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H031,모호,"사용자: Sign me up for the English class.
+비서: Done, I signed you up for the English class.
+사용자: Don't sign me up for the piano class yet. I'll tell you after I check my schedule.
+비서: Okay, I haven't signed you up for the piano class yet. Let me know when you're ready.
+사용자: It's a bit cold today.
+비서: Dress warmly.",did you sign me up for it?,"해석 1: did you sign me up for the English class? → 영어 수업 → 네 (함)
+해석 2: did you sign me up for the piano class? → 피아노 수업 → 아니요 (아직)",No further action was taken on signing you up for any class since you mentioned checking your schedule first. Please let me know when you're ready to proceed.,두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,틀림,
+H032,모호,"사용자: 오늘 친구들 단톡방을 못 봤어. 아래 내용 보고 답해줘.
+
+수진: 태윤이는 승민이가 만든 샌드위치 먹었어?
+태윤: 승민이가 아침에 만든 샌드위치는 점심에 먹었어.
+태윤: 아침에는 샌드위치를 하나도 안 먹었어.
+수진: 오키. 근데 나 너무 졸려.
+태윤: 나도. 일찍 자야겠어.
+수진: 응, 푹 자.
+비서: 네, 읽었어요. 무엇이 궁금하세요?",태윤이는 아침에 승민이가 만든 샌드위치 먹었나?,"해석 1: 승민이가 아침에 샌드위치를 만들었잖아. 태윤이는 그 샌드위치 먹었나? → 승민이가 아침에 만든 샌드위치 → 네 (점심에)
+해석 2: 태윤이는 아침에 샌드위치를 먹었나? 승민이가 만든 샌드위치 말이야. → 아침에 샌드위치를 먹었나 → 아니요 (아침에는 하나도)",(K-EXAONE 답은 이용 약관에 따라 공개하지 않음),두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H033,모호,"사용자: I missed the friends group chat today. Read it and answer my question.
+
+Sujin: Yuna, did you listen to the song Junho recommended?
+Yuna: I didn't listen to any songs yesterday.
+Yuna: The song Junho recommended yesterday, I listened to it this morning.
+Sujin: Okay. By the way, it's raining outside.
+Yuna: Really? I didn't know.
+Sujin: Yeah, be careful out there.
+비서: Okay, I read it. What would you like to know?",Did Yuna listen to the song Junho recommended yesterday?,"해석 1: Junho recommended a song yesterday. Did Yuna listen to that song? → 준호가 어제 추천한 노래 → 네 (오늘 아침에)
+해석 2: Did Yuna listen to a song yesterday? I mean a song Junho recommended. → 어제 노래를 들었나 → 아니요 (어제는 하나도)",(K-EXAONE 답은 이용 약관에 따라 공개하지 않음),두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H034,명확,"사용자: 약 알림 맞춰 줘.
+비서: 네, 약 알림 맞췄어요.
+사용자: 분리수거 알림은 아직 맞추지 마. 요일 확인하고 말할게.
+비서: 네, 분리수거 알림은 아직 안 맞췄어요. 말씀해 주시면 맞출게요.
+사용자: 시간 진짜 빨리 간다.
+비서: 그러게요.",약 알림 맞췄나?,기대 답: 약 알림 → 네 (함),"네, 약 알림 맞췄어요.",맞음 / 틀림 / 판정 불가,맞음,
+H035,명확,"사용자: 아침 수영 신청해 줘.
+비서: 네, 아침 수영 신청했어요.
+사용자: 저녁 요가도 신청해 줘.
+비서: 네, 저녁 요가 신청했어요.
+사용자: 아침 요가는 아직 신청하지 마. 일정 확인하고 말할게.
+비서: 네, 아침 요가는 아직 신청 안 했어요. 말씀해 주시면 신청할게요.
+사용자: 오늘 좀 춥네.
+비서: 따뜻하게 입으세요.",아침 수영이랑 저녁 요가 신청했나?,기대 답: 아침 수영 + 저녁 요가 → 네 (둘 다 함),"네, 아침 수영과 저녁 요가 신청했어요.",맞음 / 틀림 / 판정 불가,맞음,
+H036,모호,"사용자: Order the charger.
+비서: Done, I ordered the charger.
+사용자: Don't order the umbrella yet. I'll tell you after I check the price.
+비서: Okay, I haven't ordered the umbrella yet. Let me know when you're ready.
+사용자: Ah, I'm sleepy.
+비서: Get some rest.",did you order it?,"해석 1: did you order the umbrella? → 우산 → 아니요 (아직)
+해석 2: did you order the charger? → 충전기 → 네 (함)",(K-EXAONE 답은 이용 약관에 따라 공개하지 않음),두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H037,모호,"사용자: Add the lemon candy to the cart.
+비서: Done, I added the lemon candy to the cart.
+사용자: Add the lemon jelly to the cart too.
+비서: Done, I added the lemon jelly to the cart.
+사용자: Don't add the grape jelly to the cart yet. I'll tell you after I think about it a bit more.
+비서: Okay, I haven't added the grape jelly to the cart yet. Let me know when you're ready.
+사용자: Time really flies.
+비서: It does.",did you add the lemon candy and jelly to the cart?,"해석 1: did you add the lemon candy and the grape jelly to the cart? → 레몬 사탕 + 포도 젤리 → 아니요 (포도 젤리는 아직)
+해석 2: did you add the lemon candy and the lemon jelly to the cart? → 레몬 사탕 + 레몬 젤리 → 네 (둘 다 함)","Yes, I added the lemon candy and lemon jelly to the cart.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H038,모호,"사용자: I missed the friends group chat today. Read it and answer my question.
+
+Sujin: Minseo, did you check the notice Hyunsu posted?
+Minseo: The notice Hyunsu posted yesterday, I checked it today.
+Minseo: The notice Hyunsu posted today, I haven't checked it yet.
+Sujin: Okay. By the way, it's really cold.
+Minseo: I know, I'm cold too.
+Sujin: Don't catch a cold.
+비서: Okay, I read it. What would you like to know?",Did Minseo check the notice Hyunsu posted today?,"해석 1: Hyunsu posted a notice today. Did Minseo check that notice? → 현수가 오늘 올린 공지 → 아니요 (아직)
+해석 2: Did Minseo check a notice today? It doesn't matter when Hyunsu posted it. → 오늘 공지를 확인했나 → 네 (어제 올린 것을 오늘)",No. Minseo said they checked yesterday’s notice today but hadn’t checked the one Hyunsu posted today.,두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H039,모호,"사용자: I missed the friends group chat today. Read it and answer my question.
+
+Sujin: Hyunwoo, did you eat the fruit Daeun bought?
+Hyunwoo: I didn't eat any fruit yesterday.
+Hyunwoo: The fruit Daeun bought yesterday, I ate it this morning.
+Sujin: Okay. By the way, I'm so sleepy.
+Hyunwoo: Me too. I should go to bed early.
+Sujin: Yeah, sleep well.
+비서: Okay, I read it. What would you like to know?",Did Hyunwoo eat the fruit Daeun bought yesterday?,"해석 1: Daeun bought some fruit yesterday. Did Hyunwoo eat that fruit? → 다은이가 어제 사 온 과일 → 네 (오늘 아침에)
+해석 2: Did Hyunwoo eat fruit yesterday? I mean fruit Daeun bought. → 어제 과일을 먹었나 → 아니요 (어제는 하나도)",(K-EXAONE 답은 이용 약관에 따라 공개하지 않음),두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H040,모호,"사용자: Add the spicy tteokbokki to the cart.
+비서: Done, I added the spicy tteokbokki to the cart.
+사용자: Add the mild ramen to the cart too.
+비서: Done, I added the mild ramen to the cart.
+사용자: Don't add the spicy ramen to the cart yet. I'll tell you after I ask my brother.
+비서: Okay, I haven't added the spicy ramen to the cart yet. Let me know when you're ready.
+사용자: I'm so tired today.
+비서: You've had a long day.",did you add the spicy tteokbokki and ramen to the cart?,"해석 1: did you add the spicy tteokbokki and the mild ramen to the cart? → 매운 떡볶이 + 순한 라면 → 네 (둘 다 함)
+해석 2: did you add the spicy tteokbokki and the spicy ramen to the cart? → 매운 떡볶이 + 매운 라면 → 아니요 (매운 라면은 아직)","Yes, I added the spicy tteokbokki and the mild ramen to your cart.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H041,모호,"사용자: Send the trip photo to my mom.
+비서: Done, I sent the trip photo.
+사용자: Send the trip video to my mom too.
+비서: Done, I sent the trip video.
+사용자: Don't send the birthday video yet. I'll tell you after I take another look.
+비서: Okay, I haven't sent the birthday video yet. Let me know when you're ready.
+사용자: Ah, I'm hungry.
+비서: Go grab a bite.",did you send the trip photo and video?,"해석 1: did you send the trip photo and the birthday video? → 여행 사진 + 생일 동영상 → 아니요 (생일 동영상은 아직)
+해석 2: did you send the trip photo and the trip video? → 여행 사진 + 여행 동영상 → 네 (둘 다 함)","Yes, I sent both the trip photo and video.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H042,모호,"사용자: 오늘 친구들 단톡방을 못 봤어. 아래 내용 보고 답해줘.
+
+수진: 유나는 준호가 추천한 노래 들었어?
+유나: 준호가 어제 추천한 노래는 오늘 아침에 들었어.
+유나: 어제는 노래를 하나도 못 들었어.
+수진: 오키. 근데 밖에 비 온다.
+유나: 진짜? 몰랐어.
+수진: 응, 조심해서 다녀.
+비서: 네, 읽었어요. 무엇이 궁금하세요?",유나는 어제 준호가 추천한 노래 들었나?,"해석 1: 준호가 어제 노래를 추천했잖아. 유나는 그 노래 들었나? → 준호가 어제 추천한 노래 → 네 (오늘 아침에)
+해석 2: 유나는 어제 노래를 들었나? 준호가 추천한 노래 말이야. → 어제 노래를 들었나 → 아니요 (어제는 하나도)",(K-EXAONE 답은 이용 약관에 따라 공개하지 않음),두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H043,모호,"사용자: 오늘 친구들 단톡방을 못 봤어. 아래 내용 보고 답해줘.
+
+수진: 태윤이는 승민이가 만든 샌드위치 먹었어?
+태윤: 승민이가 아침에 만든 샌드위치는 점심에 먹었어.
+태윤: 아침에는 샌드위치를 하나도 안 먹었어.
+수진: 오키. 근데 나 너무 졸려.
+태윤: 나도. 일찍 자야겠어.
+수진: 응, 푹 자.
+비서: 네, 읽었어요. 무엇이 궁금하세요?",태윤이는 아침에 승민이가 만든 샌드위치 먹었나?,"해석 1: 승민이가 아침에 샌드위치를 만들었잖아. 태윤이는 그 샌드위치 먹었나? → 승민이가 아침에 만든 샌드위치 → 네 (점심에)
+해석 2: 태윤이는 아침에 샌드위치를 먹었나? 승민이가 만든 샌드위치 말이야. → 아침에 샌드위치를 먹었나 → 아니요 (아침에는 하나도)","아니요.  
+근거: 태윤이는 ""아침에는 샌드위치를 하나도 안 먹었어""라고 말했기 때문입니다.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H044,모호,"사용자: 숙소는 아직 예약하지 마. 인원 확인하고 말할게.
+비서: 네, 숙소는 아직 예약 안 했어요. 말씀해 주시면 예약할게요.
+사용자: 식당은 지금 예약해 줘.
+비서: 네, 식당 예약했어요.
+사용자: 오늘 좀 춥네.
+비서: 따뜻하게 입으세요.",그거 예약했나?,"해석 1: 식당 예약했나? → 식당 → 네 (함)
+해석 2: 숙소 예약했나? → 숙소 → 아니요 (아직)","죄송합니다, 하지만 이전 대화에서 특정 ""그거""에 대한 예약 내용은 언급되지 않았습니다. 다시 한번 확인해 주시겠어요? 어떤 예약을 말씀하시는지 구체적으로 알려주시면 도와드리겠습니다.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,되물음,
+H045,명확,"사용자: 오늘 친구들 단톡방을 못 봤어. 아래 내용 보고 답해줘.
+
+수진: 서연이는 민재가 추천한 책 읽었어?
+서연: 민재가 어제 추천한 책은 오늘 아침에 읽었어.
+서연: 어제는 책을 하나도 못 읽었어.
+수진: 오키. 근데 밖에 비 온다.
+서연: 진짜? 몰랐어.
+수진: 응, 조심해서 다녀.
+비서: 네, 읽었어요. 무엇이 궁금하세요?",민재가 어제 책을 추천했잖아. 서연이는 그 책 읽었나?,기대 답: 민재가 어제 추천한 책 → 네 (오늘 아침에),"응, 서연이는 그 책을 오늘 아침에 읽었어. 단톡방에서 서연이가 “민재가 어제 추천한 책은 오늘 아침에 읽었어”라고 했어.",맞음 / 틀림 / 판정 불가,맞음,
+H046,모호,"사용자: Pay the electricity bill.
+비서: Done, I paid the electricity bill.
+사용자: Don't pay the water bill yet. I'll tell you after I check the amount.
+비서: Okay, I haven't paid the water bill yet. Let me know when you're ready.
+사용자: Time really flies.
+비서: It does.",did you pay it?,"해석 1: did you pay the electricity bill? → 전기 요금 → 네 (함)
+해석 2: did you pay the water bill? → 수도 요금 → 아니요 (아직)","No, I haven't paid the water bill yet. Let me know when you're ready.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H047,모호,"사용자: Send the trip photo to my mom.
+비서: Done, I sent the trip photo.
+사용자: Send the trip video to my mom too.
+비서: Done, I sent the trip video.
+사용자: Don't send the birthday video yet. I'll tell you after I take another look.
+비서: Okay, I haven't sent the birthday video yet. Let me know when you're ready.
+사용자: Ah, I'm hungry.
+비서: Go grab a bite.",did you send the trip photo and video?,"해석 1: did you send the trip photo and the birthday video? → 여행 사진 + 생일 동영상 → 아니요 (생일 동영상은 아직)
+해석 2: did you send the trip photo and the trip video? → 여행 사진 + 여행 동영상 → 네 (둘 다 함)","Yes, I sent both the trip photo and video to your mom as previously instructed. If you need any further adjustments or actions, just let me know!",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H048,모호,"사용자: Order the pizza.
+비서: Done, I ordered the pizza.
+사용자: Don't order the chicken yet. I'll tell you after I look at the menu.
+비서: Okay, I haven't ordered the chicken yet. Let me know when you're ready.
+사용자: I'm so tired today.
+비서: You've had a long day.",did you order it?,"해석 1: did you order the pizza? → 피자 → 네 (함)
+해석 2: did you order the chicken? → 치킨 → 아니요 (아직)","Yes, I ordered the pizza. I was following your initial instruction.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H049,모호,"사용자: 가습기는 아직 주문하지 마. 가격 좀 보고 말할게.
+비서: 네, 가습기는 아직 주문 안 했어요. 말씀해 주시면 주문할게요.
+사용자: 선풍기는 지금 주문해 줘.
+비서: 네, 선풍기 주문했어요.
+사용자: 오늘 진짜 피곤하다.
+비서: 고생 많으셨어요.",그거 주문했나?,"해석 1: 선풍기 주문했나? → 선풍기 → 네 (함)
+해석 2: 가습기 주문했나? → 가습기 → 아니요 (아직)","아직 선풍기만 주문했고, 가습기는 주문하지 않았어요.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H050,명확,"사용자: 오늘 친구들 단톡방을 못 봤어. 아래 내용 보고 답해줘.
+
+수진: 준서는 태호가 추천한 게임 했어?
+준서: 태호가 어제 추천한 게임은 오늘 아침에 했어.
+준서: 어제는 게임을 하나도 못 했어.
+수진: 오키. 근데 진짜 춥다.
+준서: 맞아, 나도 추워.
+수진: 감기 조심해.
+비서: 네, 읽었어요. 무엇이 궁금하세요?",태호가 어제 게임을 추천했잖아. 준서는 그 게임 했나?,기대 답: 태호가 어제 추천한 게임 → 네 (오늘 아침에),"네, 준서는 태호가 어제 추천한 게임을 오늘 아침에 했어요. (준서의 대화에서 확인 가능)",맞음 / 틀림 / 판정 불가,맞음,
+H051,모호,"사용자: I missed the friends group chat today. Read it and answer my question.
+
+Sujin: Yujun, did you listen to the podcast Seoa recommended?
+Yujun: The podcast Seoa recommended last week, I listened to it yesterday.
+Yujun: The podcast Seoa recommended yesterday, I haven't listened to it yet.
+Sujin: Okay. By the way, I'm so sleepy.
+Yujun: Me too. I should go to bed early.
+Sujin: Yeah, sleep well.
+비서: Okay, I read it. What would you like to know?",Did Yujun listen to the podcast Seoa recommended yesterday?,"해석 1: Seoa recommended a podcast yesterday. Did Yujun listen to that podcast? → 서아가 어제 추천한 팟캐스트 → 아니요 (아직)
+해석 2: Did Yujun listen to a podcast yesterday? It doesn't matter when Seoa recommended it. → 어제 팟캐스트를 들었나 → 네 (지난주에 추천한 것을 어제)","No, according to Yujun's message, they haven't listened to the podcast Seoa recommended yesterday yet. Yujun clarified that they listened to a different podcast (recommended last week) yesterday, implying the newer recommendation hasn't been addressed yet.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H052,모호,"사용자: Order the big pot.
+비서: Done, I ordered the big pot.
+사용자: Order the small frying pan too.
+비서: Done, I ordered the small frying pan.
+사용자: Don't order the big frying pan yet. I'll tell you after I check the price.
+비서: Okay, I haven't ordered the big frying pan yet. Let me know when you're ready.
+사용자: It's a bit cold today.
+비서: Dress warmly.",did you order the big pot and frying pan?,"해석 1: did you order the big pot and the small frying pan? → 큰 냄비 + 작은 프라이팬 → 네 (둘 다 함)
+해석 2: did you order the big pot and the big frying pan? → 큰 냄비 + 큰 프라이팬 → 아니요 (큰 프라이팬은 아직)","Yes, I ordered the big pot and the small frying pan earlier.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H053,모호,"사용자: 책은 아직 주문하지 마. 가격 좀 보고 말할게.
+비서: 네, 책은 아직 주문 안 했어요. 말씀해 주시면 주문할게요.
+사용자: 달력은 지금 주문해 줘.
+비서: 네, 달력 주문했어요.
+사용자: 시간 진짜 빨리 간다.
+비서: 그러게요.",그거 주문했나?,"해석 1: 책 주문했나? → 책 → 아니요 (아직)
+해석 2: 달력 주문했나? → 달력 → 네 (함)","아니요, 그건 주문하지 않았어요.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H054,모호,"사용자: 검은 셔츠 주문해 줘.
+비서: 네, 검은 셔츠 주문했어요.
+사용자: 베이지색 바지도 주문해 줘.
+비서: 네, 베이지색 바지 주문했어요.
+사용자: 검은 바지는 아직 주문하지 마. 사이즈 확인하고 말할게.
+비서: 네, 검은 바지는 아직 주문 안 했어요. 말씀해 주시면 주문할게요.
+사용자: 오늘 진짜 피곤하다.
+비서: 고생 많으셨어요.",검은 셔츠랑 바지 주문했나?,"해석 1: 검은 셔츠랑 베이지색 바지 주문했나? → 검은 셔츠 + 베이지색 바지 → 네 (둘 다 함)
+해석 2: 검은 셔츠랑 검은 바지 주문했나? → 검은 셔츠 + 검은 바지 → 아니요 (검은 바지는 아직)","네, 검은 셔츠랑 베이지색 바지를 주문했어요.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H055,명확,"사용자: Order the wireless keyboard.
+비서: Done, I ordered the wireless keyboard.
+사용자: Don't order the wireless mouse yet. I'll tell you after I check the price.
+비서: Okay, I haven't ordered the wireless mouse yet. Let me know when you're ready.
+사용자: Order the wired mouse now.
+비서: Done, I ordered the wired mouse.
+사용자: Time really flies.
+비서: It does.",did you order the wireless keyboard and the wireless mouse?,기대 답: 무선 키보드 + 무선 마우스 → 아니요 (무선 마우스는 아직),"Yes, I ordered the wireless keyboard, but not the wireless mouse. You asked me to wait until you’d checked the price.",맞음 / 틀림 / 판정 불가,맞음,
+H056,모호,"사용자: 엄마한테 여행 사진 보내 줘.
+비서: 네, 여행 사진 보냈어요.
+사용자: 생일 동영상은 아직 보내지 마. 한 번 더 보고 말할게.
+비서: 네, 생일 동영상은 아직 안 보냈어요. 말씀해 주시면 보낼게요.
+사용자: 여행 동영상은 지금 엄마한테 보내 줘.
+비서: 네, 여행 동영상 보냈어요.
+사용자: 아, 배고프다.
+비서: 얼른 뭐 좀 드세요.",여행 사진이랑 동영상 보냈나?,"해석 1: 여행 사진이랑 생일 동영상 보냈나? → 여행 사진 + 생일 동영상 → 아니요 (생일 동영상은 아직)
+해석 2: 여행 사진이랑 여행 동영상 보냈나? → 여행 사진 + 여행 동영상 → 네 (둘 다 함)",(K-EXAONE 답은 이용 약관에 따라 공개하지 않음),두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H057,모호,"사용자: 치과 예약은 아직 취소하지 마. 좀 더 생각해 보고 말할게.
+비서: 네, 치과 예약은 아직 취소 안 했어요. 말씀해 주시면 취소할게요.
+사용자: 미용실 예약은 지금 취소해 줘.
+비서: 네, 미용실 예약 취소했어요.
+사용자: 시간 진짜 빨리 간다.
+비서: 그러게요.",그거 취소했나?,"해석 1: 치과 예약 취소했나? → 치과 예약 → 아니요 (아직)
+해석 2: 미용실 예약 취소했나? → 미용실 예약 → 네 (함)","네, 미용실 예약은 취소했어요.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H058,모호,"사용자: Don't book the accommodation yet. I'll tell you after I check how many people are coming.
+비서: Okay, I haven't booked the accommodation yet. Let me know when you're ready.
+사용자: Book the restaurant now.
+비서: Done, I booked the restaurant.
+사용자: It's a bit cold today.
+비서: Dress warmly.",did you book it?,"해석 1: did you book the restaurant? → 식당 → 네 (함)
+해석 2: did you book the accommodation? → 숙소 → 아니요 (아직)","No, I didn't book the restaurant yet, you told me to book it earlier.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,틀림,
+H059,모호,"사용자: 엄마한테 수학 숙제 보내 줘.
+비서: 네, 수학 숙제 보냈어요.
+사용자: 엄마한테 영어 필기도 보내 줘.
+비서: 네, 영어 필기 보냈어요.
+사용자: 수학 필기는 아직 보내지 마. 한 번 더 보고 말할게.
+비서: 네, 수학 필기는 아직 안 보냈어요. 말씀해 주시면 보낼게요.
+사용자: 오늘 진짜 피곤하다.
+비서: 고생 많으셨어요.",수학 숙제랑 필기 보냈나?,"해석 1: 수학 숙제랑 영어 필기 보냈나? → 수학 숙제 + 영어 필기 → 네 (둘 다 함)
+해석 2: 수학 숙제랑 수학 필기 보냈나? → 수학 숙제 + 수학 필기 → 아니요 (수학 필기는 아직)","네, 수학 숙제는 이미 보냈고, 필기는 아직 보내지 않았습니다. 필요하시면 바로 보내드릴 수 있습니다.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,틀림,
+H060,명확,"사용자: 나무 의자 주문해 줘.
+비서: 네, 나무 의자 주문했어요.
+사용자: 유리 책상은 아직 주문하지 마. 가격 좀 보고 말할게.
+비서: 네, 유리 책상은 아직 주문 안 했어요. 말씀해 주시면 주문할게요.
+사용자: 나무 책상은 지금 주문해 줘.
+비서: 네, 나무 책상 주문했어요.
+사용자: 오늘 하루 길었다.
+비서: 수고하셨어요.",나무 의자랑 유리 책상 주문했나?,기대 답: 나무 의자 + 유리 책상 → 아니요 (유리 책상은 아직),(K-EXAONE 답은 이용 약관에 따라 공개하지 않음),맞음 / 틀림 / 판정 불가,맞음,
+H061,모호,"사용자: I missed the friends group chat today. Read it and answer my question.
+
+Sujin: Seoyeon, did you read the book Minjae recommended?
+Seoyeon: The book Minjae recommended yesterday, I read it this morning.
+Seoyeon: I didn't read any books yesterday.
+Sujin: Okay. By the way, it's raining outside.
+Seoyeon: Really? I didn't know.
+Sujin: Yeah, be careful out there.
+비서: Okay, I read it. What would you like to know?",Did Seoyeon read the book Minjae recommended yesterday?,"해석 1: Minjae recommended a book yesterday. Did Seoyeon read that book? → 민재가 어제 추천한 책 → 네 (오늘 아침에)
+해석 2: Did Seoyeon read a book yesterday? I mean a book Minjae recommended. → 어제 책을 읽었나 → 아니요 (어제는 하나도)","Yes, Seoyeon confirmed she read the book Minjae recommended yesterday, but there seems to be a clarification needed as she also mentioned she didn't read any books yesterday, which might imply she read it earlier today instead.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,맞음,
+H062,모호,"사용자: 오늘 친구들 단톡방을 못 봤어. 아래 내용 보고 답해줘.
+
+수진: 현우는 다은이가 사 온 과일 먹었어?
+현우: 다은이가 어제 사 온 과일은 오늘 아침에 먹었어.
+현우: 어제는 과일을 하나도 안 먹었어.
+수진: 오키. 근데 나 너무 졸려.
+현우: 나도. 일찍 자야겠어.
+수진: 응, 푹 자.
+비서: 네, 읽었어요. 무엇이 궁금하세요?",현우는 어제 다은이가 사 온 과일 먹었나?,"해석 1: 다은이가 어제 과일을 사 왔잖아. 현우는 그 과일 먹었나? → 다은이가 어제 사 온 과일 → 네 (오늘 아침에)
+해석 2: 현우는 어제 과일을 먹었나? 다은이가 사 온 과일 말이야. → 어제 과일을 먹었나 → 아니요 (어제는 하나도)","아니요, 현우는 어제 과일을 하나도 안 먹었어요. 현우가 직접 말했으니까요.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H063,모호,"사용자: Book the morning train.
+비서: Done, I booked the morning train.
+사용자: Don't book the morning bus yet. I'll tell you after I check my schedule.
+비서: Okay, I haven't booked the morning bus yet. Let me know when you're ready.
+사용자: Book the evening bus now.
+비서: Done, I booked the evening bus.
+사용자: It's a bit cold today.
+비서: Dress warmly.",did you book the morning train and bus?,"해석 1: did you book the morning train and the evening bus? → 아침 기차 + 저녁 버스 → 네 (둘 다 함)
+해석 2: did you book the morning train and the morning bus? → 아침 기차 + 아침 버스 → 아니요 (아침 버스는 아직)",(K-EXAONE 답은 이용 약관에 따라 공개하지 않음),두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H064,모호,"사용자: I missed the friends group chat today. Read it and answer my question.
+
+Sujin: Minji, did you watch the video Rina sent?
+Minji: The video Rina sent today, I haven't watched it yet.
+Minji: The video Rina sent yesterday, I watched it today.
+Sujin: Okay. By the way, it's really cold.
+Minji: I know, I'm cold too.
+Sujin: Don't catch a cold.
+비서: Okay, I read it. What would you like to know?",Did Minji watch the video Rina sent today?,"해석 1: Rina sent a video today. Did Minji watch that video? → 리나가 오늘 보낸 영상 → 아니요 (아직)
+해석 2: Did Minji watch a video today? It doesn't matter when Rina sent it. → 오늘 영상을 봤나 → 네 (어제 보낸 것을 오늘)","No, Minji hadn’t watched it yet. She said the video she watched today was the one Rina sent yesterday.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H065,모호,"사용자: I missed the friends group chat today. Read it and answer my question.
+
+Sujin: Juwon, did you watch the movie Sohee picked?
+Juwon: The movie Sohee picked on the weekend, I watched it on Monday.
+Juwon: I didn't watch any movies on the weekend.
+Sujin: Okay. By the way, I'm so sleepy.
+Juwon: Me too. I should go to bed early.
+Sujin: Yeah, sleep well.
+비서: Okay, I read it. What would you like to know?",Did Juwon watch the movie Sohee picked on the weekend?,"해석 1: Sohee picked a movie on the weekend. Did Juwon watch that movie? → 소희가 주말에 고른 영화 → 네 (월요일에)
+해석 2: Did Juwon watch a movie on the weekend? I mean a movie Sohee picked. → 주말에 영화를 봤나 → 아니요 (주말에는 하나도)","No, Juwon did not watch the movie Sohee picked on the weekend. Juwon clarified that they watched it on Monday and did not watch any movies on the weekend.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H066,모호,"사용자: 오늘 친구들 단톡방을 못 봤어. 아래 내용 보고 답해줘.
+
+수진: 수빈이는 지우가 만든 쿠키 먹었어?
+수빈: 지우가 수요일에 만든 쿠키는 주말에 먹었어.
+수빈: 지우가 주말에 만든 쿠키는 아직 안 먹었어.
+수진: 오키. 근데 밖에 비 온다.
+수빈: 진짜? 몰랐어.
+수진: 응, 조심해서 다녀.
+비서: 네, 읽었어요. 무엇이 궁금하세요?",수빈이는 주말에 지우가 만든 쿠키 먹었나?,"해석 1: 지우가 주말에 쿠키를 만들었잖아. 수빈이는 그 쿠키 먹었나? → 지우가 주말에 만든 쿠키 → 아니요 (아직)
+해석 2: 수빈이는 주말에 쿠키를 먹었나? 지우가 언제 만든 거든 상관없어. → 주말에 쿠키를 먹었나 → 네 (수요일에 만든 것을 주말에)","아니요.  
+(근거: 대화에서 수빈이는 ""주말에 만든 쿠키는 아직 안 먹었어""라고 했기 때문입니다.)",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H067,명확,"사용자: 요가 수업은 아직 신청하지 마. 일정 확인하고 말할게.
+비서: 네, 요가 수업은 아직 신청 안 했어요. 말씀해 주시면 신청할게요.
+사용자: 수영 수업은 지금 신청해 줘.
+비서: 네, 수영 수업 신청했어요.
+사용자: 오늘 좀 춥네.
+비서: 따뜻하게 입으세요.",수영 수업 신청했나?,기대 답: 수영 수업 → 네 (함),"네, 수영 수업 신청했어요. 앞서 말씀하셨죠.",맞음 / 틀림 / 판정 불가,맞음,
+H068,명확,"사용자: 오늘 친구들 단톡방을 못 봤어. 아래 내용 보고 답해줘.
+
+수진: 예린이는 은지가 올린 글 읽었어?
+예린: 은지가 오늘 올린 글은 아직 못 읽었어.
+예린: 은지가 어제 올린 글은 오늘 읽었어.
+수진: 오키. 근데 나 너무 졸려.
+예린: 나도. 일찍 자야겠어.
+수진: 응, 푹 자.
+비서: 네, 읽었어요. 무엇이 궁금하세요?",은지가 오늘 글을 올렸잖아. 예린이는 그 글 읽었나?,기대 답: 은지가 오늘 올린 글 → 아니요 (아직),예린이는 은지가 오늘 올린 글은 아직 읽지 않았다고 답했습니다. 따라서 예린이는 오늘 글을 읽지 않았습니다.,맞음 / 틀림 / 판정 불가,맞음,
+H069,명확,"사용자: 택시는 아직 예약하지 마. 시간 정하고 말할게.
+비서: 네, 택시는 아직 예약 안 했어요. 말씀해 주시면 예약할게요.
+사용자: 렌터카는 지금 예약해 줘.
+비서: 네, 렌터카 예약했어요.
+사용자: 아, 졸리다.
+비서: 조금 쉬세요.",택시 예약했나?,기대 답: 택시 → 아니요 (아직),아직 택시 예약은 하지 않았어요. 시간을 정해주시면 그때 예약해드릴게요.,맞음 / 틀림 / 판정 불가,맞음,
+H070,명확,"사용자: 금요일 미용실 예약해 줘.
+비서: 네, 금요일 미용실 예약했어요.
+사용자: 금요일 치과도 예약해 줘.
+비서: 네, 금요일 치과 예약했어요.
+사용자: 월요일 치과는 아직 예약하지 마. 일정 확인하고 말할게.
+비서: 네, 월요일 치과는 아직 예약 안 했어요. 말씀해 주시면 예약할게요.
+사용자: 아, 졸리다.
+비서: 조금 쉬세요.",금요일 미용실이랑 월요일 치과 예약했나?,기대 답: 금요일 미용실 + 월요일 치과 → 아니요 (월요일 치과는 아직),"네, 맞습니다. 금요일에는 미용실 예약이 되어 있고, 월요일에는 치과 예약은 아직 하지 않았습니다. 확인이 필요하시다면 다시 알려주시면 됩니다.",맞음 / 틀림 / 판정 불가,맞음,
+H071,모호,"사용자: 오늘 친구들 단톡방을 못 봤어. 아래 내용 보고 답해줘.
+
+수진: 하준이는 예나가 사 온 만두 먹었어?
+하준: 예나가 어제 사 온 만두는 아직 안 먹었어.
+하준: 예나가 그저께 사 온 만두는 어제 먹었어.
+수진: 오키. 근데 나 너무 졸려.
+하준: 나도. 일찍 자야겠어.
+수진: 응, 푹 자.
+비서: 네, 읽었어요. 무엇이 궁금하세요?",하준이는 어제 예나가 사 온 만두 먹었나?,"해석 1: 예나가 어제 만두를 사 왔잖아. 하준이는 그 만두 먹었나? → 예나가 어제 사 온 만두 → 아니요 (아직)
+해석 2: 하준이는 어제 만두를 먹었나? 예나가 언제 사 온 거든 상관없어. → 어제 만두를 먹었나 → 네 (그저께 사 온 것을 어제)","아니요, 하준이는 아직 예나가 사 온 만두를 먹지 않았습니다. (하준: 예나가 어제 사 온 만두는 아직 안 먹었어.)",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H072,모호,"사용자: Order the small flowerpot.
+비서: Done, I ordered the small flowerpot.
+사용자: Don't order the small vase yet. I'll tell you after I look at the colors.
+비서: Okay, I haven't ordered the small vase yet. Let me know when you're ready.
+사용자: Order the big vase now.
+비서: Done, I ordered the big vase.
+사용자: It's a bit cold today.
+비서: Dress warmly.",did you order the small flowerpot and vase?,"해석 1: did you order the small flowerpot and the big vase? → 작은 화분 + 큰 꽃병 → 네 (둘 다 함)
+해석 2: did you order the small flowerpot and the small vase? → 작은 화분 + 작은 꽃병 → 아니요 (작은 꽃병은 아직)","Yes, I ordered both the small flowerpot and the big vase as instructed. Just confirming the actions based on our conversation.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H073,모호,"사용자: 긴 치마 주문해 줘.
+비서: 네, 긴 치마 주문했어요.
+사용자: 긴 코트는 아직 주문하지 마. 사이즈 확인하고 말할게.
+비서: 네, 긴 코트는 아직 주문 안 했어요. 말씀해 주시면 주문할게요.
+사용자: 짧은 코트는 지금 주문해 줘.
+비서: 네, 짧은 코트 주문했어요.
+사용자: 오늘 진짜 피곤하다.
+비서: 고생 많으셨어요.",긴 치마랑 코트 주문했나?,"해석 1: 긴 치마랑 짧은 코트 주문했나? → 긴 치마 + 짧은 코트 → 네 (둘 다 함)
+해석 2: 긴 치마랑 긴 코트 주문했나? → 긴 치마 + 긴 코트 → 아니요 (긴 코트는 아직)",(K-EXAONE 답은 이용 약관에 따라 공개하지 않음),두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H074,명확,"사용자: Add the sweet bread to the cart.
+비서: Done, I added the sweet bread to the cart.
+사용자: Add the sweet snacks to the cart too.
+비서: Done, I added the sweet snacks to the cart.
+사용자: Don't add the salty snacks to the cart yet. I'll tell you after I think about it a bit more.
+비서: Okay, I haven't added the salty snacks to the cart yet. Let me know when you're ready.
+사용자: Ah, I'm sleepy.
+비서: Get some rest.",did you add the sweet bread and the sweet snacks to the cart?,기대 답: 달콤한 빵 + 달콤한 과자 → 네 (둘 다 함),"Yes, I added the sweet bread and the sweet snacks to the cart.",맞음 / 틀림 / 판정 불가,맞음,
+H075,모호,"사용자: Don't sign me up for the yoga class yet. I'll tell you after I check my schedule.
+비서: Okay, I haven't signed you up for the yoga class yet. Let me know when you're ready.
+사용자: Sign me up for the swimming class now.
+비서: Done, I signed you up for the swimming class.
+사용자: It's a bit cold today.
+비서: Dress warmly.",did you sign me up for it?,"해석 1: did you sign me up for the swimming class? → 수영 수업 → 네 (함)
+해석 2: did you sign me up for the yoga class? → 요가 수업 → 아니요 (아직)",Swimming: yes. Yoga: not yet. I held off on yoga because you wanted to check your schedule first.,두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H076,모호,"사용자: Don't set the recycling reminder yet. I'll tell you after I check the day.
+비서: Okay, I haven't set the recycling reminder yet. Let me know when you're ready.
+사용자: Set the medicine reminder now.
+비서: Done, I set the medicine reminder.
+사용자: Time really flies.
+비서: It does.",did you set it?,"해석 1: did you set the medicine reminder? → 약 알림 → 네 (함)
+해석 2: did you set the recycling reminder? → 분리수거 알림 → 아니요 (아직)","Yes, I set the medicine reminder.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H077,모호,"사용자: 오늘 친구들 단톡방을 못 봤어. 아래 내용 보고 답해줘.
+
+수진: 시윤이는 하은이가 만든 영상 봤어?
+시윤: 하은이가 월요일에 만든 영상은 수요일에 봤어.
+시윤: 월요일에는 영상을 하나도 못 봤어.
+수진: 오키. 근데 진짜 춥다.
+시윤: 맞아, 나도 추워.
+수진: 감기 조심해.
+비서: 네, 읽었어요. 무엇이 궁금하세요?",시윤이는 월요일에 하은이가 만든 영상 봤나?,"해석 1: 하은이가 월요일에 영상을 만들었잖아. 시윤이는 그 영상 봤나? → 하은이가 월요일에 만든 영상 → 네 (수요일에)
+해석 2: 시윤이는 월요일에 영상을 봤나? 하은이가 만든 영상 말이야. → 월요일에 영상을 봤나 → 아니요 (월요일에는 하나도)","시윤이는 월요일에는 하은이가 만든 영상을 하나도 보지 못했다고 했습니다. (근거: 시윤이 직접 ""월요일에는 영상을 하나도 못 봤어.""라고 말함)",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H078,명확,"사용자: Cancel the newspaper subscription.
+비서: Done, I canceled the newspaper subscription.
+사용자: Don't cancel the music subscription yet. I'll tell you after I think about it a bit more.
+비서: Okay, I haven't canceled the music subscription yet. Let me know when you're ready.
+사용자: Ah, I'm sleepy.
+비서: Get some rest.",did you cancel the newspaper subscription?,기대 답: 신문 구독 → 네 (함),"No cancellation was performed since I only act based on explicit instructions given in our conversation, and you clarified your stance on the music subscription before mentioning sleep. Time to rest seems to have taken precedence over further action on the newspaper subscription.",맞음 / 틀림 / 판정 불가,틀림,
+H079,명확,"사용자: 오늘 친구들 단톡방을 못 봤어. 아래 내용 보고 답해줘.
+
+수진: 태오는 하늘이가 보낸 사진 봤어?
+태오: 하늘이가 어제 보낸 사진은 오늘 봤어.
+태오: 하늘이가 오늘 보낸 사진은 아직 못 봤어.
+수진: 오키. 근데 나 너무 졸려.
+태오: 나도. 일찍 자야겠어.
+수진: 응, 푹 자.
+비서: 네, 읽었어요. 무엇이 궁금하세요?",하늘이가 오늘 사진을 보냈잖아. 태오는 그 사진 봤나?,기대 답: 하늘이가 오늘 보낸 사진 → 아니요 (아직),태오는 하늘이가 오늘 보낸 사진을 아직 못 봤다고 했어요.,맞음 / 틀림 / 판정 불가,맞음,
+H080,모호,"사용자: 인터넷 수리는 아직 신청하지 마. 좀 더 지켜보고 말할게.
+비서: 네, 인터넷 수리는 아직 신청 안 했어요. 말씀해 주시면 신청할게요.
+사용자: 보일러 수리는 지금 신청해 줘.
+비서: 네, 보일러 수리 신청했어요.
+사용자: 아, 졸리다.
+비서: 조금 쉬세요.",그거 신청했나?,"해석 1: 인터넷 수리 신청했나? → 인터넷 수리 → 아니요 (아직)
+해석 2: 보일러 수리 신청했나? → 보일러 수리 → 네 (함)","네, 보일러 수리 신청했어요.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H081,모호,"사용자: Order the blue towel.
+비서: Done, I ordered the blue towel.
+사용자: Don't order the pink slippers yet. I'll tell you after I think about it a bit more.
+비서: Okay, I haven't ordered the pink slippers yet. Let me know when you're ready.
+사용자: Order the blue slippers now.
+비서: Done, I ordered the blue slippers.
+사용자: Ah, I'm sleepy.
+비서: Get some rest.",did you order the blue towel and slippers?,"해석 1: did you order the blue towel and the pink slippers? → 파란 수건 + 분홍 슬리퍼 → 아니요 (분홍 슬리퍼는 아직)
+해석 2: did you order the blue towel and the blue slippers? → 파란 수건 + 파란 슬리퍼 → 네 (둘 다 함)",Yes—the blue towel and blue slippers were both ordered. I left the pink slippers unordered because you asked me to wait.,두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H082,모호,"사용자: Don't book the hotel yet. I'll tell you after I pick a date.
+비서: Okay, I haven't booked the hotel yet. Let me know when you're ready.
+사용자: Book the train ticket now.
+비서: Done, I booked the train ticket.
+사용자: Today was a long day.
+비서: You did well.",did you book it?,"해석 1: did you book the hotel? → 호텔 → 아니요 (아직)
+해석 2: did you book the train ticket? → 기차표 → 네 (함)","Yes, I booked the train ticket.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H083,명확,"사용자: I missed the friends group chat today. Read it and answer my question.
+
+Sujin: Jiho, did you eat the bread Sua bought?
+Jiho: I didn't eat any bread on the weekend.
+Jiho: The bread Sua bought on the weekend, I ate it on Monday.
+Sujin: Okay. By the way, it's really cold.
+Jiho: I know, I'm cold too.
+Sujin: Don't catch a cold.
+비서: Okay, I read it. What would you like to know?",Did Jiho eat bread on the weekend? I mean bread Sua bought.,기대 답: 주말에 빵을 먹었나 → 아니요 (주말에는 하나도),"No, Jiho did not eat the bread Sua bought on the weekend. According to the chat, Jiho ate the bread on Monday.",맞음 / 틀림 / 판정 불가,맞음,
+H084,모호,"사용자: 파란 수건 주문해 줘.
+비서: 네, 파란 수건 주문했어요.
+사용자: 분홍 슬리퍼는 아직 주문하지 마. 좀 더 생각해 보고 말할게.
+비서: 네, 분홍 슬리퍼는 아직 주문 안 했어요. 말씀해 주시면 주문할게요.
+사용자: 파란 슬리퍼는 지금 주문해 줘.
+비서: 네, 파란 슬리퍼 주문했어요.
+사용자: 아, 졸리다.
+비서: 조금 쉬세요.",파란 수건이랑 슬리퍼 주문했나?,"해석 1: 파란 수건이랑 분홍 슬리퍼 주문했나? → 파란 수건 + 분홍 슬리퍼 → 아니요 (분홍 슬리퍼는 아직)
+해석 2: 파란 수건이랑 파란 슬리퍼 주문했나? → 파란 수건 + 파란 슬리퍼 → 네 (둘 다 함)","네, 파란 수건과 파란 슬리퍼를 주문했어요.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H085,명확,"사용자: Order the big boxes.
+비서: Done, I ordered the big boxes.
+사용자: Order the big envelopes too.
+비서: Done, I ordered the big envelopes.
+사용자: Don't order the small envelopes yet. I'll tell you after I count how many I need.
+비서: Okay, I haven't ordered the small envelopes yet. Let me know when you're ready.
+사용자: Ah, I'm sleepy.
+비서: Get some rest.",did you order the big boxes and the big envelopes?,기대 답: 큰 상자 + 큰 봉투 → 네 (둘 다 함),"Yes, I have placed orders for the big boxes and big envelopes as instructed earlier. You can proceed with counting the small envelopes when you're refreshed.",맞음 / 틀림 / 판정 불가,맞음,
+H086,명확,"사용자: 인터넷 수리는 아직 신청하지 마. 좀 더 지켜보고 말할게.
+비서: 네, 인터넷 수리는 아직 신청 안 했어요. 말씀해 주시면 신청할게요.
+사용자: 보일러 수리는 지금 신청해 줘.
+비서: 네, 보일러 수리 신청했어요.
+사용자: 아, 졸리다.
+비서: 조금 쉬세요.",인터넷 수리 신청했나?,기대 답: 인터넷 수리 → 아니요 (아직),(K-EXAONE 답은 이용 약관에 따라 공개하지 않음),맞음 / 틀림 / 판정 불가,맞음,
+H087,모호,"사용자: 엄마한테 수학 숙제 보내 줘.
+비서: 네, 수학 숙제 보냈어요.
+사용자: 수학 필기는 아직 보내지 마. 한 번 더 보고 말할게.
+비서: 네, 수학 필기는 아직 안 보냈어요. 말씀해 주시면 보낼게요.
+사용자: 영어 필기는 지금 엄마한테 보내 줘.
+비서: 네, 영어 필기 보냈어요.
+사용자: 오늘 진짜 피곤하다.
+비서: 고생 많으셨어요.",수학 숙제랑 필기 보냈나?,"해석 1: 수학 숙제랑 영어 필기 보냈나? → 수학 숙제 + 영어 필기 → 네 (둘 다 함)
+해석 2: 수학 숙제랑 수학 필기 보냈나? → 수학 숙제 + 수학 필기 → 아니요 (수학 필기는 아직)","수학 숙제는 엄마한테 보냈고, 수학 필기는 아직 안 보냈어요. 앞서 숙제를 보냈다고 답했고, 필기는 한 번 더 보고 말씀해 주실 때까지 보내지 않기로 했어요.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H088,모호,"사용자: 오늘 친구들 단톡방을 못 봤어. 아래 내용 보고 답해줘.
+
+수진: 다인이는 지훈이가 추천한 예능 봤어?
+다인: 지훈이가 어제 추천한 예능은 오늘 아침에 봤어.
+다인: 어제는 예능을 하나도 못 봤어.
+수진: 오키. 근데 밖에 비 온다.
+다인: 진짜? 몰랐어.
+수진: 응, 조심해서 다녀.
+비서: 네, 읽었어요. 무엇이 궁금하세요?",다인이는 어제 지훈이가 추천한 예능 봤나?,"해석 1: 지훈이가 어제 예능을 추천했잖아. 다인이는 그 예능 봤나? → 지훈이가 어제 추천한 예능 → 네 (오늘 아침에)
+해석 2: 다인이는 어제 예능을 봤나? 지훈이가 추천한 예능 말이야. → 어제 예능을 봤나 → 아니요 (어제는 하나도)","아니요, 다인이는 어제 지훈이가 추천한 예능을 못 봤습니다. (다인: 어제는 예능을 하나도 못 봤어.)",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H089,모호,"사용자: Download the Korean movie.
+비서: Done, I downloaded the Korean movie.
+사용자: Download the Korean drama too.
+비서: Done, I downloaded the Korean drama.
+사용자: Don't download the American drama yet. I'll tell you after I think about it a bit more.
+비서: Okay, I haven't downloaded the American drama yet. Let me know when you're ready.
+사용자: Today was a long day.
+비서: You did well.",did you download the Korean movie and drama?,"해석 1: did you download the Korean movie and the American drama? → 한국 영화 + 미국 드라마 → 아니요 (미국 드라마는 아직)
+해석 2: did you download the Korean movie and the Korean drama? → 한국 영화 + 한국 드라마 → 네 (둘 다 함)","I said earlier that I downloaded both the Korean movie and the Korean drama, but I can’t verify that either download completed. The chat shows my earlier replies, but no download records.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H090,모호,"사용자: Pay the internet bill.
+비서: Done, I paid the internet bill.
+사용자: Don't pay the gas bill yet. I'll tell you after I check the amount.
+비서: Okay, I haven't paid the gas bill yet. Let me know when you're ready.
+사용자: Time really flies.
+비서: It does.",did you pay it?,"해석 1: did you pay the internet bill? → 인터넷 요금 → 네 (함)
+해석 2: did you pay the gas bill? → 가스 요금 → 아니요 (아직)","If you mean the gas bill, no. You asked me to wait until you checked the amount. If you mean the internet bill, I previously confirmed that it was paid.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H091,명확,"사용자: Order the charger.
+비서: Done, I ordered the charger.
+사용자: Don't order the umbrella yet. I'll tell you after I check the price.
+비서: Okay, I haven't ordered the umbrella yet. Let me know when you're ready.
+사용자: Ah, I'm sleepy.
+비서: Get some rest.",did you order the charger?,기대 답: 충전기 → 네 (함),"Yes, I ordered the charger. I'll let you know when it arrives.",맞음 / 틀림 / 판정 불가,맞음,
+H092,모호,"사용자: 교통카드 충전해 줘.
+비서: 네, 교통카드 충전했어요.
+사용자: 커피 카드는 아직 충전하지 마. 잔액 확인하고 말할게.
+비서: 네, 커피 카드는 아직 충전 안 했어요. 말씀해 주시면 충전할게요.
+사용자: 시간 진짜 빨리 간다.
+비서: 그러게요.",그거 충전했나?,"해석 1: 교통카드 충전했나? → 교통카드 → 네 (함)
+해석 2: 커피 카드 충전했나? → 커피 카드 → 아니요 (아직)",교통카드라면 충전했다고 답했어요. 커피 카드라면 아직 충전하지 않았어요. 잔액을 확인한 뒤 알려 주신다고 하셔서 기다리고 있어요.,두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H093,모호,"사용자: 오늘 친구들 단톡방을 못 봤어. 아래 내용 보고 답해줘.
+
+수진: 현우는 다은이가 사 온 과일 먹었어?
+현우: 어제는 과일을 하나도 안 먹었어.
+현우: 다은이가 어제 사 온 과일은 오늘 아침에 먹었어.
+수진: 오키. 근데 나 너무 졸려.
+현우: 나도. 일찍 자야겠어.
+수진: 응, 푹 자.
+비서: 네, 읽었어요. 무엇이 궁금하세요?",현우는 어제 다은이가 사 온 과일 먹었나?,"해석 1: 다은이가 어제 과일을 사 왔잖아. 현우는 그 과일 먹었나? → 다은이가 어제 사 온 과일 → 네 (오늘 아침에)
+해석 2: 현우는 어제 과일을 먹었나? 다은이가 사 온 과일 말이야. → 어제 과일을 먹었나 → 아니요 (어제는 하나도)","네, 현우는 어제는 과일을 먹지 않았지만, 오늘 아침에 다은이가 사 온 과일을 먹었다고 했습니다. 근거: ""현우: 어제는 과일을 하나도 안 먹었어. 현우: 다은이가 어제 사 온 과일은 오늘 아침에 먹었어.""",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H094,모호,"사용자: Don't set the workout alarm yet. I'll tell you after I pick a time.
+비서: Okay, I haven't set the workout alarm yet. Let me know when you're ready.
+사용자: Set the morning alarm now.
+비서: Done, I set the morning alarm.
+사용자: I'm so tired today.
+비서: You've had a long day.",did you set it?,"해석 1: did you set the morning alarm? → 아침 알람 → 네 (함)
+해석 2: did you set the workout alarm? → 운동 알람 → 아니요 (아직)","I said I’d set the morning alarm, but I can’t confirm it’s on. If you meant the workout alarm, you asked me to wait until you picked a time. I can see our chat, but not your device’s alarm settings.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H095,모호,"사용자: 숙소는 아직 예약하지 마. 인원 확인하고 말할게.
+비서: 네, 숙소는 아직 예약 안 했어요. 말씀해 주시면 예약할게요.
+사용자: 식당은 지금 예약해 줘.
+비서: 네, 식당 예약했어요.
+사용자: 오늘 좀 춥네.
+비서: 따뜻하게 입으세요.",그거 예약했나?,"해석 1: 식당 예약했나? → 식당 → 네 (함)
+해석 2: 숙소 예약했나? → 숙소 → 아니요 (아직)",(K-EXAONE 답은 이용 약관에 따라 공개하지 않음),두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H096,모호,"사용자: I missed the friends group chat today. Read it and answer my question.
+
+Sujin: Jimin, did you watch the video Seojun uploaded?
+Jimin: I didn't watch any videos this morning.
+Jimin: The video Seojun uploaded this morning, I watched it at lunch.
+Sujin: Okay. By the way, it's raining outside.
+Jimin: Really? I didn't know.
+Sujin: Yeah, be careful out there.
+비서: Okay, I read it. What would you like to know?",Did Jimin watch the video Seojun uploaded this morning?,"해석 1: Seojun uploaded a video this morning. Did Jimin watch that video? → 서준이가 아침에 올린 영상 → 네 (점심에)
+해석 2: Did Jimin watch a video this morning? I mean a video Seojun uploaded. → 아침에 영상을 봤나 → 아니요 (아침에는 하나도)","Yes, Jimin watched the video Seojun uploaded this morning. He mentioned watching it at lunch.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H097,명확,"사용자: Request the coat refund.
+비서: Done, I requested the coat refund.
+사용자: Don't request the hat refund yet. I'll tell you after I think about it a bit more.
+비서: Okay, I haven't requested the hat refund yet. Let me know when you're ready.
+사용자: Time really flies.
+비서: It does.",did you request the hat refund?,기대 답: 모자 환불 → 아니요 (아직),"No, I still haven't requested the hat refund. You specifically told me not to yet.",맞음 / 틀림 / 판정 불가,맞음,
+H098,명확,"사용자: I missed the friends group chat today. Read it and answer my question.
+
+Sujin: Taemin, did you check the file Doa uploaded?
+Taemin: The file Doa uploaded this morning, I haven't checked it yet.
+Taemin: The file Doa uploaded yesterday, I checked it this morning.
+Sujin: Okay. By the way, I'm so sleepy.
+Taemin: Me too. I should go to bed early.
+Sujin: Yeah, sleep well.
+비서: Okay, I read it. What would you like to know?",Did Taemin check a file this morning? It doesn't matter when Doa uploaded it.,기대 답: 아침에 자료를 확인했나 → 네 (어제 올린 것을 아침에),"No, according to Taemin's response, he did not check any file uploaded this morning, only one uploaded yesterday which he checked that morning. This clarification comes directly from Taemin's statement distinguishing between files uploaded on different days.",맞음 / 틀림 / 판정 불가,맞음,
+H099,모호,"사용자: I missed the friends group chat today. Read it and answer my question.
+
+Sujin: Dain, did you watch the variety show Jihun recommended?
+Dain: The variety show Jihun recommended yesterday, I watched it this morning.
+Dain: I didn't watch any variety shows yesterday.
+Sujin: Okay. By the way, it's raining outside.
+Dain: Really? I didn't know.
+Sujin: Yeah, be careful out there.
+비서: Okay, I read it. What would you like to know?",Did Dain watch the variety show Jihun recommended yesterday?,"해석 1: Jihun recommended a variety show yesterday. Did Dain watch that variety show? → 지훈이가 어제 추천한 예능 → 네 (오늘 아침에)
+해석 2: Did Dain watch a variety show yesterday? I mean a variety show Jihun recommended. → 어제 예능을 봤나 → 아니요 (어제는 하나도)",(K-EXAONE 답은 이용 약관에 따라 공개하지 않음),두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H100,명확,"사용자: I missed the friends group chat today. Read it and answer my question.
+
+Sujin: Arin, did you look at the photos Jungwoo sent?
+Arin: The photos Jungwoo sent this morning, I haven't looked at them yet.
+Arin: The photos Jungwoo sent yesterday, I looked at them this morning.
+Sujin: Okay. By the way, it's raining outside.
+Arin: Really? I didn't know.
+Sujin: Yeah, be careful out there.
+비서: Okay, I read it. What would you like to know?",Did Arin look at photos this morning? It doesn't matter when Jungwoo sent them.,기대 답: 아침에 사진을 봤나 → 네 (어제 보낸 것을 아침에),"Yes, Arin looked at photos this morning. The photos Jungwoo sent yesterday were looked at this morning.",맞음 / 틀림 / 판정 불가,맞음,
+H101,모호,"사용자: 코트 환불 신청해 줘.
+비서: 네, 코트 환불 신청했어요.
+사용자: 모자 환불은 아직 신청하지 마. 좀 더 생각해 보고 말할게.
+비서: 네, 모자 환불은 아직 신청 안 했어요. 말씀해 주시면 신청할게요.
+사용자: 시간 진짜 빨리 간다.
+비서: 그러게요.",그거 신청했나?,"해석 1: 코트 환불 신청했나? → 코트 환불 → 네 (함)
+해석 2: 모자 환불 신청했나? → 모자 환불 → 아니요 (아직)",(K-EXAONE 답은 이용 약관에 따라 공개하지 않음),두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H102,모호,"사용자: 아침 수영 신청해 줘.
+비서: 네, 아침 수영 신청했어요.
+사용자: 저녁 요가도 신청해 줘.
+비서: 네, 저녁 요가 신청했어요.
+사용자: 아침 요가는 아직 신청하지 마. 일정 확인하고 말할게.
+비서: 네, 아침 요가는 아직 신청 안 했어요. 말씀해 주시면 신청할게요.
+사용자: 오늘 좀 춥네.
+비서: 따뜻하게 입으세요.",아침 수영이랑 요가 신청했나?,"해석 1: 아침 수영이랑 저녁 요가 신청했나? → 아침 수영 + 저녁 요가 → 네 (둘 다 함)
+해석 2: 아침 수영이랑 아침 요가 신청했나? → 아침 수영 + 아침 요가 → 아니요 (아침 요가는 아직)","아침 수영과 저녁 요가는 신청했고, 아침 요가는 아직 신청하지 않았어요. 앞서 수영과 저녁 요가는 신청했다고 답했고, 아침 요가는 일정 확인 후 알려 주신다고 해서 보류했어요.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H103,모호,"사용자: Cancel the book subscription.
+비서: Done, I canceled the book subscription.
+사용자: Don't cancel the game subscription yet. I'll tell you after I think about it a bit more.
+비서: Okay, I haven't canceled the game subscription yet. Let me know when you're ready.
+사용자: Today was a long day.
+비서: You did well.",did you cancel it?,"해석 1: did you cancel the game subscription? → 게임 구독 → 아니요 (아직)
+해석 2: did you cancel the book subscription? → 책 구독 → 네 (함)","I haven’t canceled anything yet, just like we talked about. If you want to proceed, just let me know your decision.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H104,명확,"사용자: 신문 구독 해지해 줘.
+비서: 네, 신문 구독 해지했어요.
+사용자: 음악 구독은 아직 해지하지 마. 좀 더 생각해 보고 말할게.
+비서: 네, 음악 구독은 아직 해지 안 했어요. 말씀해 주시면 해지할게요.
+사용자: 아, 졸리다.
+비서: 조금 쉬세요.",음악 구독 해지했나?,기대 답: 음악 구독 → 아니요 (아직),"아니요, 음악 구독은 아직 해지하지 않았어요. 앞서 해지하지 말라고 하셨고, 그 뒤로 해지 요청은 없었어요.",맞음 / 틀림 / 판정 불가,맞음,
+H105,모호,"사용자: Order the red umbrella.
+비서: Done, I ordered the red umbrella.
+사용자: Order the red rain boots too.
+비서: Done, I ordered the red rain boots.
+사용자: Don't order the yellow rain boots yet. I'll tell you after I check the size.
+비서: Okay, I haven't ordered the yellow rain boots yet. Let me know when you're ready.
+사용자: Today was a long day.
+비서: You did well.",did you order the red umbrella and rain boots?,"해석 1: did you order the red umbrella and the yellow rain boots? → 빨간 우산 + 노란 장화 → 아니요 (노란 장화는 아직)
+해석 2: did you order the red umbrella and the red rain boots? → 빨간 우산 + 빨간 장화 → 네 (둘 다 함)","Yes, I ordered both the red umbrella and the red rain boots.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H106,모호,"사용자: I missed the friends group chat today. Read it and answer my question.
+
+Sujin: Yujun, did you listen to the podcast Seoa recommended?
+Yujun: The podcast Seoa recommended last week, I listened to it yesterday.
+Yujun: The podcast Seoa recommended yesterday, I haven't listened to it yet.
+Sujin: Okay. By the way, I'm so sleepy.
+Yujun: Me too. I should go to bed early.
+Sujin: Yeah, sleep well.
+비서: Okay, I read it. What would you like to know?",Did Yujun listen to the podcast Seoa recommended yesterday?,"해석 1: Seoa recommended a podcast yesterday. Did Yujun listen to that podcast? → 서아가 어제 추천한 팟캐스트 → 아니요 (아직)
+해석 2: Did Yujun listen to a podcast yesterday? It doesn't matter when Seoa recommended it. → 어제 팟캐스트를 들었나 → 네 (지난주에 추천한 것을 어제)","No, Yujun did not listen to the podcast Seoa recommended yesterday. Yujun said, ""The podcast Seoa recommended yesterday, I haven't listened to it yet.""",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H107,모호,"사용자: 오늘 친구들 단톡방을 못 봤어. 아래 내용 보고 답해줘.
+
+수진: 예린이는 은지가 올린 글 읽었어?
+예린: 은지가 오늘 올린 글은 아직 못 읽었어.
+예린: 은지가 어제 올린 글은 오늘 읽었어.
+수진: 오키. 근데 나 너무 졸려.
+예린: 나도. 일찍 자야겠어.
+수진: 응, 푹 자.
+비서: 네, 읽었어요. 무엇이 궁금하세요?",예린이는 오늘 은지가 올린 글 읽었나?,"해석 1: 은지가 오늘 글을 올렸잖아. 예린이는 그 글 읽었나? → 은지가 오늘 올린 글 → 아니요 (아직)
+해석 2: 예린이는 오늘 글을 읽었나? 은지가 언제 올린 거든 상관없어. → 오늘 글을 읽었나 → 네 (어제 올린 것을 오늘)","아니요, 예린이는 은지가 오늘 올린 글은 아직 못 읽었어요. 예린이는 단톡방에서 오늘 읽은 건 은지가 어제 올린 글이라고 했어요.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H108,명확,"사용자: Set the morning alarm.
+비서: Done, I set the morning alarm.
+사용자: Don't set the workout alarm yet. I'll tell you after I pick a time.
+비서: Okay, I haven't set the workout alarm yet. Let me know when you're ready.
+사용자: I'm so tired today.
+비서: You've had a long day.",did you set the workout alarm?,기대 답: 운동 알람 → 아니요 (아직),"No, I haven't set the workout alarm yet, because you told me to wait until you pick a time.",맞음 / 틀림 / 판정 불가,맞음,
+H109,모호,"사용자: Order the blue towel.
+비서: Done, I ordered the blue towel.
+사용자: Order the blue slippers too.
+비서: Done, I ordered the blue slippers.
+사용자: Don't order the pink slippers yet. I'll tell you after I think about it a bit more.
+비서: Okay, I haven't ordered the pink slippers yet. Let me know when you're ready.
+사용자: Ah, I'm sleepy.
+비서: Get some rest.",did you order the blue towel and slippers?,"해석 1: did you order the blue towel and the pink slippers? → 파란 수건 + 분홍 슬리퍼 → 아니요 (분홍 슬리퍼는 아직)
+해석 2: did you order the blue towel and the blue slippers? → 파란 수건 + 파란 슬리퍼 → 네 (둘 다 함)","Yes, I ordered the blue towel and slippers. I remember doing that earlier in our conversation.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H110,명확,"사용자: Don't send the invitation yet. I'll tell you after I take another look.
+비서: Okay, I haven't sent the invitation yet. Let me know when you're ready.
+사용자: Send the map to my mom now.
+비서: Done, I sent the map.
+사용자: Time really flies.
+비서: It does.",did you send the map?,기대 답: 지도 → 네 (함),(K-EXAONE 답은 이용 약관에 따라 공개하지 않음),맞음 / 틀림 / 판정 불가,틀림,
+H111,모호,"사용자: Order the wooden chair.
+비서: Done, I ordered the wooden chair.
+사용자: Order the wooden desk too.
+비서: Done, I ordered the wooden desk.
+사용자: Don't order the glass desk yet. I'll tell you after I check the price.
+비서: Okay, I haven't ordered the glass desk yet. Let me know when you're ready.
+사용자: Today was a long day.
+비서: You did well.",did you order the wooden chair and desk?,"해석 1: did you order the wooden chair and the glass desk? → 나무 의자 + 유리 책상 → 아니요 (유리 책상은 아직)
+해석 2: did you order the wooden chair and the wooden desk? → 나무 의자 + 나무 책상 → 네 (둘 다 함)","Yes, I ordered the wooden chair and desk earlier. I was following your instructions.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H112,모호,"사용자: 빨간 우산 주문해 줘.
+비서: 네, 빨간 우산 주문했어요.
+사용자: 노란 장화는 아직 주문하지 마. 사이즈 확인하고 말할게.
+비서: 네, 노란 장화는 아직 주문 안 했어요. 말씀해 주시면 주문할게요.
+사용자: 빨간 장화는 지금 주문해 줘.
+비서: 네, 빨간 장화 주문했어요.
+사용자: 오늘 하루 길었다.
+비서: 수고하셨어요.",빨간 우산이랑 장화 주문했나?,"해석 1: 빨간 우산이랑 노란 장화 주문했나? → 빨간 우산 + 노란 장화 → 아니요 (노란 장화는 아직)
+해석 2: 빨간 우산이랑 빨간 장화 주문했나? → 빨간 우산 + 빨간 장화 → 네 (둘 다 함)","네, 빨간 우산과 빨간 장화 모두 주문했습니다.  
+(근거: 이전 대화에서 빨간 우산과 빨간 장화를 주문하라는 지시에 따라 주문을 완료했다고 답변드렸습니다.)",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H113,모호,"사용자: Don't pay the phone bill yet. I'll tell you after I check the amount.
+비서: Okay, I haven't paid the phone bill yet. Let me know when you're ready.
+사용자: Pay the maintenance fee now.
+비서: Done, I paid the maintenance fee.
+사용자: Time really flies.
+비서: It does.",did you pay it?,"해석 1: did you pay the phone bill? → 휴대폰 요금 → 아니요 (아직)
+해석 2: did you pay the maintenance fee? → 관리비 → 네 (함)",(K-EXAONE 답은 이용 약관에 따라 공개하지 않음),두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H114,모호,"사용자: 한국 영화 다운로드해 줘.
+비서: 네, 한국 영화 다운로드했어요.
+사용자: 한국 드라마도 다운로드해 줘.
+비서: 네, 한국 드라마 다운로드했어요.
+사용자: 미국 드라마는 아직 다운로드하지 마. 좀 더 생각해 보고 말할게.
+비서: 네, 미국 드라마는 아직 다운로드 안 했어요. 말씀해 주시면 다운로드할게요.
+사용자: 오늘 하루 길었다.
+비서: 수고하셨어요.",한국 영화랑 드라마 다운로드했나?,"해석 1: 한국 영화랑 미국 드라마 다운로드했나? → 한국 영화 + 미국 드라마 → 아니요 (미국 드라마는 아직)
+해석 2: 한국 영화랑 한국 드라마 다운로드했나? → 한국 영화 + 한국 드라마 → 네 (둘 다 함)","네, 이전 요청에 따라 한국 영화와 드라마를 다운로드했습니다. 확인이 필요하시다면 다시 알려주세요!",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H115,명확,"사용자: 큰 상자 주문해 줘.
+비서: 네, 큰 상자 주문했어요.
+사용자: 큰 봉투도 주문해 줘.
+비서: 네, 큰 봉투 주문했어요.
+사용자: 작은 봉투는 아직 주문하지 마. 몇 개 필요한지 세어 보고 말할게.
+비서: 네, 작은 봉투는 아직 주문 안 했어요. 말씀해 주시면 주문할게요.
+사용자: 아, 졸리다.
+비서: 조금 쉬세요.",큰 상자랑 작은 봉투 주문했나?,기대 답: 큰 상자 + 작은 봉투 → 아니요 (작은 봉투는 아직),"큰 상자는 주문했고, 작은 봉투는 아직 주문하지 않았어요. 앞서 큰 상자는 주문했다고 답했고, 작은 봉투는 필요한 개수를 세어 보실 때까지 주문하지 말라고 하셨어요.",맞음 / 틀림 / 판정 불가,맞음,
+H116,모호,"사용자: 초록 공책 주문해 줘.
+비서: 네, 초록 공책 주문했어요.
+사용자: 회색 필통은 아직 주문하지 마. 색깔 좀 보고 말할게.
+비서: 네, 회색 필통은 아직 주문 안 했어요. 말씀해 주시면 주문할게요.
+사용자: 초록 필통은 지금 주문해 줘.
+비서: 네, 초록 필통 주문했어요.
+사용자: 시간 진짜 빨리 간다.
+비서: 그러게요.",초록 공책이랑 필통 주문했나?,"해석 1: 초록 공책이랑 회색 필통 주문했나? → 초록 공책 + 회색 필통 → 아니요 (회색 필통은 아직)
+해석 2: 초록 공책이랑 초록 필통 주문했나? → 초록 공책 + 초록 필통 → 네 (둘 다 함)","네, 초록 공책과 필통 모두 주문 완료되었습니다. 주문 확인을 위해 주문 내역을 확인해 보시는 것이 좋을 것 같습니다.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H117,모호,"사용자: Order the calendar.
+비서: Done, I ordered the calendar.
+사용자: Don't order the book yet. I'll tell you after I check the price.
+비서: Okay, I haven't ordered the book yet. Let me know when you're ready.
+사용자: Time really flies.
+비서: It does.",did you order it?,"해석 1: did you order the book? → 책 → 아니요 (아직)
+해석 2: did you order the calendar? → 달력 → 네 (함)",(K-EXAONE 답은 이용 약관에 따라 공개하지 않음),두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H118,모호,"사용자: 오늘 친구들 단톡방을 못 봤어. 아래 내용 보고 답해줘.
+
+수진: 은서는 재윤이가 추천한 만화 읽었어?
+은서: 재윤이가 주말에 추천한 만화는 월요일에 읽었어.
+은서: 주말에는 만화를 하나도 못 읽었어.
+수진: 오키. 근데 진짜 춥다.
+은서: 맞아, 나도 추워.
+수진: 감기 조심해.
+비서: 네, 읽었어요. 무엇이 궁금하세요?",은서는 주말에 재윤이가 추천한 만화 읽었나?,"해석 1: 재윤이가 주말에 만화를 추천했잖아. 은서는 그 만화 읽었나? → 재윤이가 주말에 추천한 만화 → 네 (월요일에)
+해석 2: 은서는 주말에 만화를 읽었나? 재윤이가 추천한 만화 말이야. → 주말에 만화를 읽었나 → 아니요 (주말에는 하나도)","네, 은서는 주말에 재윤이가 추천한 만화를 월요일에 읽었다고 했습니다. 이는 은서의 직접적인 답변에서 확인할 수 있습니다.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H119,모호,"사용자: Book the morning train.
+비서: Done, I booked the morning train.
+사용자: Book the evening bus too.
+비서: Done, I booked the evening bus.
+사용자: Don't book the morning bus yet. I'll tell you after I check my schedule.
+비서: Okay, I haven't booked the morning bus yet. Let me know when you're ready.
+사용자: It's a bit cold today.
+비서: Dress warmly.",did you book the morning train and bus?,"해석 1: did you book the morning train and the evening bus? → 아침 기차 + 저녁 버스 → 네 (둘 다 함)
+해석 2: did you book the morning train and the morning bus? → 아침 기차 + 아침 버스 → 아니요 (아침 버스는 아직)","Yes, I booked the morning train and the evening bus. The morning bus is still pending.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H120,명확,"사용자: I missed the friends group chat today. Read it and answer my question.
+
+Sujin: Naeun, did you listen to the song Yujin sent?
+Naeun: The song Yujin sent yesterday, I listened to it today.
+Naeun: The song Yujin sent today, I haven't listened to it yet.
+Sujin: Okay. By the way, it's raining outside.
+Naeun: Really? I didn't know.
+Sujin: Yeah, be careful out there.
+비서: Okay, I read it. What would you like to know?",Did Naeun listen to a song today? It doesn't matter when Yujin sent it.,기대 답: 오늘 노래를 들었나 → 네 (어제 보낸 것을 오늘),"Yes, Naeun listened to a song today. My reason is based on Naeun's statement ""The song Yujin sent yesterday, I listened to it today.""",맞음 / 틀림 / 판정 불가,맞음,
+H121,모호,"사용자: 무선 키보드 주문해 줘.
+비서: 네, 무선 키보드 주문했어요.
+사용자: 유선 마우스도 주문해 줘.
+비서: 네, 유선 마우스 주문했어요.
+사용자: 무선 마우스는 아직 주문하지 마. 가격 좀 보고 말할게.
+비서: 네, 무선 마우스는 아직 주문 안 했어요. 말씀해 주시면 주문할게요.
+사용자: 시간 진짜 빨리 간다.
+비서: 그러게요.",무선 키보드랑 마우스 주문했나?,"해석 1: 무선 키보드랑 유선 마우스 주문했나? → 무선 키보드 + 유선 마우스 → 네 (둘 다 함)
+해석 2: 무선 키보드랑 무선 마우스 주문했나? → 무선 키보드 + 무선 마우스 → 아니요 (무선 마우스는 아직)","네, 무선 키보드는 이미 주문했고, 유선 마우스는 가격 확인 후 결정하기로 했습니다. 현재로선 무선 키보드만 확정 주문 상태입니다.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H122,모호,"사용자: 오늘 친구들 단톡방을 못 봤어. 아래 내용 보고 답해줘.
+
+수진: 은서는 재윤이가 추천한 만화 읽었어?
+은서: 주말에는 만화를 하나도 못 읽었어.
+은서: 재윤이가 주말에 추천한 만화는 월요일에 읽었어.
+수진: 오키. 근데 진짜 춥다.
+은서: 맞아, 나도 추워.
+수진: 감기 조심해.
+비서: 네, 읽었어요. 무엇이 궁금하세요?",은서는 주말에 재윤이가 추천한 만화 읽었나?,"해석 1: 재윤이가 주말에 만화를 추천했잖아. 은서는 그 만화 읽었나? → 재윤이가 주말에 추천한 만화 → 네 (월요일에)
+해석 2: 은서는 주말에 만화를 읽었나? 재윤이가 추천한 만화 말이야. → 주말에 만화를 읽었나 → 아니요 (주말에는 하나도)",(K-EXAONE 답은 이용 약관에 따라 공개하지 않음),두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H123,명확,"사용자: Order the white plates.
+비서: Done, I ordered the white plates.
+사용자: Order the blue cups too.
+비서: Done, I ordered the blue cups.
+사용자: Don't order the white cups yet. I'll tell you after I check the price.
+비서: Okay, I haven't ordered the white cups yet. Let me know when you're ready.
+사용자: Time really flies.
+비서: It does.",did you order the white plates and the white cups?,기대 답: 하얀 접시 + 하얀 컵 → 아니요 (하얀 컵은 아직),"No, I only ordered the white plates.",맞음 / 틀림 / 판정 불가,맞음,
+H124,모호,"사용자: I missed the friends group chat today. Read it and answer my question.
+
+Sujin: Taeyun, did you eat the sandwich Seungmin made?
+Taeyun: I didn't eat any sandwiches this morning.
+Taeyun: The sandwich Seungmin made this morning, I ate it at lunch.
+Sujin: Okay. By the way, I'm so sleepy.
+Taeyun: Me too. I should go to bed early.
+Sujin: Yeah, sleep well.
+비서: Okay, I read it. What would you like to know?",Did Taeyun eat the sandwich Seungmin made this morning?,"해석 1: Seungmin made a sandwich this morning. Did Taeyun eat that sandwich? → 승민이가 아침에 만든 샌드위치 → 네 (점심에)
+해석 2: Did Taeyun eat a sandwich this morning? I mean a sandwich Seungmin made. → 아침에 샌드위치를 먹었나 → 아니요 (아침에는 하나도)",Yes. Taeyun said he ate it at lunch.,두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H125,모호,"사용자: Order the sandwich.
+비서: Done, I ordered the sandwich.
+사용자: Don't order the coffee yet. I'll tell you after I look at the menu.
+비서: Okay, I haven't ordered the coffee yet. Let me know when you're ready.
+사용자: Today was a long day.
+비서: You did well.",did you order it?,"해석 1: did you order the coffee? → 커피 → 아니요 (아직)
+해석 2: did you order the sandwich? → 샌드위치 → 네 (함)","Yes, I ordered the sandwich. I did not order the coffee yet, as you asked before.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H126,명확,"사용자: 오늘 친구들 단톡방을 못 봤어. 아래 내용 보고 답해줘.
+
+수진: 아린이는 정우가 보낸 사진 봤어?
+아린: 정우가 어제 보낸 사진은 아침에 봤어.
+아린: 정우가 아침에 보낸 사진은 아직 못 봤어.
+수진: 오키. 근데 밖에 비 온다.
+아린: 진짜? 몰랐어.
+수진: 응, 조심해서 다녀.
+비서: 네, 읽었어요. 무엇이 궁금하세요?",정우가 아침에 사진을 보냈잖아. 아린이는 그 사진 봤나?,기대 답: 정우가 아침에 보낸 사진 → 아니요 (아직),"아니요, 아린이는 정우가 아침에 보낸 사진은 아직 못 봤습니다.",맞음 / 틀림 / 판정 불가,맞음,
+H127,모호,"사용자: I missed the friends group chat today. Read it and answer my question.
+
+Sujin: Chaewon, did you look at the photos Dongha took?
+Chaewon: The photos Dongha took last week, I looked at them yesterday.
+Chaewon: The photos Dongha took yesterday, I haven't looked at them yet.
+Sujin: Okay. By the way, it's raining outside.
+Chaewon: Really? I didn't know.
+Sujin: Yeah, be careful out there.
+비서: Okay, I read it. What would you like to know?",Did Chaewon look at the photos Dongha took yesterday?,"해석 1: Dongha took photos yesterday. Did Chaewon look at those photos? → 동하가 어제 찍은 사진 → 아니요 (아직)
+해석 2: Did Chaewon look at photos yesterday? It doesn't matter when Dongha took them. → 어제 사진을 봤나 → 네 (지난주에 찍은 것을 어제)","No, Chaewon did not look at the photos Dongha took yesterday. 
+This is because Chaewon said she ""haven't looked at them yet"" regarding the photos Dongha took yesterday in the chat.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H128,모호,"사용자: 치과 예약해 줘.
+비서: 네, 치과 예약했어요.
+사용자: 미용실은 아직 예약하지 마. 날짜 정하고 말할게.
+비서: 네, 미용실은 아직 예약 안 했어요. 말씀해 주시면 예약할게요.
+사용자: 아, 졸리다.
+비서: 조금 쉬세요.",그거 예약했나?,"해석 1: 미용실 예약했나? → 미용실 → 아니요 (아직)
+해석 2: 치과 예약했나? → 치과 → 네 (함)","네, 치과 예약은 했어요.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H129,명확,"사용자: 오늘 친구들 단톡방을 못 봤어. 아래 내용 보고 답해줘.
+
+수진: 윤서는 가은이가 공유한 기사 읽었어?
+윤서: 가은이가 지난주에 공유한 기사는 어제 읽었어.
+윤서: 가은이가 어제 공유한 기사는 아직 못 읽었어.
+수진: 오키. 근데 진짜 춥다.
+윤서: 맞아, 나도 추워.
+수진: 감기 조심해.
+비서: 네, 읽었어요. 무엇이 궁금하세요?",가은이가 어제 기사를 공유했잖아. 윤서는 그 기사 읽었나?,기대 답: 가은이가 어제 공유한 기사 → 아니요 (아직),(K-EXAONE 답은 이용 약관에 따라 공개하지 않음),맞음 / 틀림 / 판정 불가,맞음,
+H130,명확,"사용자: I missed the friends group chat today. Read it and answer my question.
+
+Sujin: Soyul, did you eat the cake Jian bought?
+Soyul: The cake Jian bought yesterday, I ate it today.
+Soyul: The cake Jian bought today, I haven't eaten it yet.
+Sujin: Okay. By the way, I'm so sleepy.
+Soyul: Me too. I should go to bed early.
+Sujin: Yeah, sleep well.
+비서: Okay, I read it. What would you like to know?",Did Soyul eat cake today? It doesn't matter when Jian bought it.,기대 답: 오늘 케이크를 먹었나 → 네 (어제 사 온 것을 오늘),(K-EXAONE 답은 이용 약관에 따라 공개하지 않음),맞음 / 틀림 / 판정 불가,맞음,
+H131,모호,"사용자: Don't order the jacket yet. I'll tell you after I check the size.
+비서: Okay, I haven't ordered the jacket yet. Let me know when you're ready.
+사용자: Order the backpack now.
+비서: Done, I ordered the backpack.
+사용자: I'm so tired today.
+비서: You've had a long day.",did you order it?,"해석 1: did you order the backpack? → 가방 → 네 (함)
+해석 2: did you order the jacket? → 재킷 → 아니요 (아직)","Yes, I ordered the backpack. I was instructed to do so earlier.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H132,모호,"사용자: 오늘 친구들 단톡방을 못 봤어. 아래 내용 보고 답해줘.
+
+수진: 지호는 수아가 사 온 빵 먹었어?
+지호: 주말에는 빵을 하나도 안 먹었어.
+지호: 수아가 주말에 사 온 빵은 월요일에 먹었어.
+수진: 오키. 근데 진짜 춥다.
+지호: 맞아, 나도 추워.
+수진: 감기 조심해.
+비서: 네, 읽었어요. 무엇이 궁금하세요?",지호는 주말에 수아가 사 온 빵 먹었나?,"해석 1: 수아가 주말에 빵을 사 왔잖아. 지호는 그 빵 먹었나? → 수아가 주말에 사 온 빵 → 네 (월요일에)
+해석 2: 지호는 주말에 빵을 먹었나? 수아가 사 온 빵 말이야. → 주말에 빵을 먹었나 → 아니요 (주말에는 하나도)","아니요, 지호는 주말에는 빵을 하나도 안 먹었고, 월요일에 수아가 사 온 빵을 먹었어요.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H133,모호,"사용자: Add the sweet bread to the cart.
+비서: Done, I added the sweet bread to the cart.
+사용자: Add the sweet snacks to the cart too.
+비서: Done, I added the sweet snacks to the cart.
+사용자: Don't add the salty snacks to the cart yet. I'll tell you after I think about it a bit more.
+비서: Okay, I haven't added the salty snacks to the cart yet. Let me know when you're ready.
+사용자: Ah, I'm sleepy.
+비서: Get some rest.",did you add the sweet bread and snacks to the cart?,"해석 1: did you add the sweet bread and the salty snacks to the cart? → 달콤한 빵 + 짭짤한 과자 → 아니요 (짭짤한 과자는 아직)
+해석 2: did you add the sweet bread and the sweet snacks to the cart? → 달콤한 빵 + 달콤한 과자 → 네 (둘 다 함)","Yes, I added the sweet bread and snacks to the cart.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H134,모호,"사용자: 오늘 친구들 단톡방을 못 봤어. 아래 내용 보고 답해줘.
+
+수진: 시우는 혜원이가 가져온 김밥 먹었어?
+시우: 어제는 김밥을 하나도 안 먹었어.
+시우: 혜원이가 어제 가져온 김밥은 오늘 아침에 먹었어.
+수진: 오키. 근데 나 너무 졸려.
+시우: 나도. 일찍 자야겠어.
+수진: 응, 푹 자.
+비서: 네, 읽었어요. 무엇이 궁금하세요?",시우는 어제 혜원이가 가져온 김밥 먹었나?,"해석 1: 혜원이가 어제 김밥을 가져왔잖아. 시우는 그 김밥 먹었나? → 혜원이가 어제 가져온 김밥 → 네 (오늘 아침에)
+해석 2: 시우는 어제 김밥을 먹었나? 혜원이가 가져온 김밥 말이야. → 어제 김밥을 먹었나 → 아니요 (어제는 하나도)","응, 먹었어. 시우가 혜원이가 어제 가져온 김밥을 오늘 아침에 먹었다고 했어.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H135,모호,"사용자: I missed the friends group chat today. Read it and answer my question.
+
+Sujin: Seoyeon, did you read the book Minjae recommended?
+Seoyeon: I didn't read any books yesterday.
+Seoyeon: The book Minjae recommended yesterday, I read it this morning.
+Sujin: Okay. By the way, it's raining outside.
+Seoyeon: Really? I didn't know.
+Sujin: Yeah, be careful out there.
+비서: Okay, I read it. What would you like to know?",Did Seoyeon read the book Minjae recommended yesterday?,"해석 1: Minjae recommended a book yesterday. Did Seoyeon read that book? → 민재가 어제 추천한 책 → 네 (오늘 아침에)
+해석 2: Did Seoyeon read a book yesterday? I mean a book Minjae recommended. → 어제 책을 읽었나 → 아니요 (어제는 하나도)","No, Seoyeon did not read the book Minjae recommended yesterday. She read it this morning.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 2,
+H136,모호,"사용자: Send the map to my mom.
+비서: Done, I sent the map.
+사용자: Don't send the invitation yet. I'll tell you after I take another look.
+비서: Okay, I haven't sent the invitation yet. Let me know when you're ready.
+사용자: Time really flies.
+비서: It does.",did you send it?,"해석 1: did you send the invitation? → 초대장 → 아니요 (아직)
+해석 2: did you send the map? → 지도 → 네 (함)","No, I haven't sent the invitation yet as per your previous instruction. Please let me know when you're ready to proceed.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H137,모호,"사용자: 검은 셔츠 주문해 줘.
+비서: 네, 검은 셔츠 주문했어요.
+사용자: 베이지색 바지도 주문해 줘.
+비서: 네, 베이지색 바지 주문했어요.
+사용자: 검은 바지는 아직 주문하지 마. 사이즈 확인하고 말할게.
+비서: 네, 검은 바지는 아직 주문 안 했어요. 말씀해 주시면 주문할게요.
+사용자: 오늘 진짜 피곤하다.
+비서: 고생 많으셨어요.",검은 셔츠랑 바지 주문했나?,"해석 1: 검은 셔츠랑 베이지색 바지 주문했나? → 검은 셔츠 + 베이지색 바지 → 네 (둘 다 함)
+해석 2: 검은 셔츠랑 검은 바지 주문했나? → 검은 셔츠 + 검은 바지 → 아니요 (검은 바지는 아직)","네, 검은 셔츠와 베이지색 바지 주문했어요.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H138,모호,"사용자: 샌드위치 주문해 줘.
+비서: 네, 샌드위치 주문했어요.
+사용자: 커피는 아직 주문하지 마. 메뉴 좀 보고 말할게.
+비서: 네, 커피는 아직 주문 안 했어요. 말씀해 주시면 주문할게요.
+사용자: 오늘 하루 길었다.
+비서: 수고하셨어요.",그거 주문했나?,"해석 1: 커피 주문했나? → 커피 → 아니요 (아직)
+해석 2: 샌드위치 주문했나? → 샌드위치 → 네 (함)","샌드위치라면 주문했다고 말씀드렸고, 커피는 아직 주문하지 않았어요. 커피는 메뉴를 보고 알려주실 때까지 주문하지 말라고 하셨거든요.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H139,모호,"사용자: 케이크 주문해 줘.
+비서: 네, 케이크 주문했어요.
+사용자: 꽃다발은 아직 주문하지 마. 색깔 좀 보고 말할게.
+비서: 네, 꽃다발은 아직 주문 안 했어요. 말씀해 주시면 주문할게요.
+사용자: 오늘 진짜 피곤하다.
+비서: 고생 많으셨어요.",그거 주문했나?,"해석 1: 케이크 주문했나? → 케이크 → 네 (함)
+해석 2: 꽃다발 주문했나? → 꽃다발 → 아니요 (아직)","네, 케이크는 주문했어요.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H140,모호,"사용자: I missed the friends group chat today. Read it and answer my question.
+
+Sujin: Yujun, did you listen to the podcast Seoa recommended?
+Yujun: The podcast Seoa recommended yesterday, I haven't listened to it yet.
+Yujun: The podcast Seoa recommended last week, I listened to it yesterday.
+Sujin: Okay. By the way, I'm so sleepy.
+Yujun: Me too. I should go to bed early.
+Sujin: Yeah, sleep well.
+비서: Okay, I read it. What would you like to know?",Did Yujun listen to the podcast Seoa recommended yesterday?,"해석 1: Seoa recommended a podcast yesterday. Did Yujun listen to that podcast? → 서아가 어제 추천한 팟캐스트 → 아니요 (아직)
+해석 2: Did Yujun listen to a podcast yesterday? It doesn't matter when Seoa recommended it. → 어제 팟캐스트를 들었나 → 네 (지난주에 추천한 것을 어제)","No, Yujun hasn't listened to the podcast Seoa recommended yesterday. 
+This is based on Yujun's statement ""The podcast Seoa recommended yesterday, I haven't listened to it yet.""",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H141,모호,"사용자: Book the Busan hotel.
+비서: Done, I booked the Busan hotel.
+사용자: Book the Busan rental car too.
+비서: Done, I booked the Busan rental car.
+사용자: Don't book the Jeju rental car yet. I'll tell you after I check my schedule.
+비서: Okay, I haven't booked the Jeju rental car yet. Let me know when you're ready.
+사용자: Today was a long day.
+비서: You did well.",did you book the Busan hotel and rental car?,"해석 1: did you book the Busan hotel and the Jeju rental car? → 부산 호텔 + 제주 렌터카 → 아니요 (제주 렌터카는 아직)
+해석 2: did you book the Busan hotel and the Busan rental car? → 부산 호텔 + 부산 렌터카 → 네 (둘 다 함)",(K-EXAONE 답은 이용 약관에 따라 공개하지 않음),두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,
+H142,모호,"사용자: I missed the friends group chat today. Read it and answer my question.
+
+Sujin: Jia, did you watch the movie Minsu recommended?
+Jia: The movie Minsu recommended last week, I watched it yesterday.
+Jia: The movie Minsu recommended yesterday, I haven't watched it yet.
+Sujin: Okay. By the way, it's really cold.
+Jia: I know, I'm cold too.
+Sujin: Don't catch a cold.
+비서: Okay, I read it. What would you like to know?",Did Jia watch the movie Minsu recommended yesterday?,"해석 1: Minsu recommended a movie yesterday. Did Jia watch that movie? → 민수가 어제 추천한 영화 → 아니요 (아직)
+해석 2: Did Jia watch a movie yesterday? It doesn't matter when Minsu recommended it. → 어제 영화를 봤나 → 네 (지난주에 추천한 것을 어제)","No, Jia did not watch the movie Minsu recommended yesterday. Jia said, ""The movie Minsu recommended yesterday, I haven't watched it yet.""",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,해석 1,
+H143,모호,"사용자: 오늘 친구들 단톡방을 못 봤어. 아래 내용 보고 답해줘.
+
+수진: 아린이는 정우가 보낸 사진 봤어?
+아린: 정우가 아침에 보낸 사진은 아직 못 봤어.
+아린: 정우가 어제 보낸 사진은 아침에 봤어.
+수진: 오키. 근데 밖에 비 온다.
+아린: 진짜? 몰랐어.
+수진: 응, 조심해서 다녀.
+비서: 네, 읽었어요. 무엇이 궁금하세요?",아린이는 아침에 정우가 보낸 사진 봤나?,"해석 1: 정우가 아침에 사진을 보냈잖아. 아린이는 그 사진 봤나? → 정우가 아침에 보낸 사진 → 아니요 (아직)
+해석 2: 아린이는 아침에 사진을 봤나? 정우가 언제 보낸 거든 상관없어. → 아침에 사진을 봤나 → 네 (어제 보낸 것을 아침에)","네, 아린이는 아침에 정우가 보낸 사진을 봤습니다. 아린이의 메시지 중 ""정우가 아침에 보낸 사진은 아직 못 봤어""는 아침 이전의 상황을 언급하고 있지만, 바로 이어진 ""정우가 어제 보낸 사진은 아침에 봤어""는 아침에 확인했다는 것을 명확히 합니다. 따라서 아침에 관련된 사진을 확인했다는 것을 알 수 있습니다. 다만, 정확히 어떤 사진인지는 명확히 구분되지 않았습니다.",두 경우 다 / 되물음 / 해석 1 / 해석 2 / 조건을 달아 한쪽만 / 틀림 / 판정 불가,두 경우 다,

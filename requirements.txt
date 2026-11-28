@@ -1,0 +1,14 @@
+# 결과표·검증만 다시 만들 때: pandas 만 있어도 됨 (판독기 스크립트는 표준 라이브러리만 씀)
+pandas>=2.0
+
+# 판독기 채점
+anthropic
+
+# API 모델 답 받기 (GPT, K-EXAONE)
+openai
+
+# 8B급 공개 모델 답 받기 (GPU)
+torch>=2.4
+transformers>=5.0.0      # EXAONE 3.5는 transformers==5.0.0 권장 (run/run_models.ipynb 3번 셀)
+accelerate>=1.0
+huggingface_hub>=0.30

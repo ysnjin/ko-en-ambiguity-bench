@@ -1,0 +1,109 @@
+{
+ "checks": [
+  {
+   "check": "스키마",
+   "target": "프롬프트 줄",
+   "logic": "필수 항목 10개가 모두 있는가",
+   "ok": 1080,
+   "total": 1080,
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "고유 ID",
+   "target": "프롬프트 줄",
+   "logic": "pid 중복이 없는가",
+   "ok": 1080,
+   "total": 1080,
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "12줄 대칭",
+   "target": "문항",
+   "logic": "언어 2 × 순서 2 × 질문 3 = 12조합이 모두 있는가",
+   "ok": 90,
+   "total": 90,
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "유형 균형",
+   "target": "문항",
+   "logic": "S·T·D 문항 수가 같은가",
+   "ok": 90,
+   "total": 90,
+   "pass": true,
+   "detail": "D 30 · S 30 · T 30"
+  },
+  {
+   "check": "최소쌍",
+   "target": "대화 (문항×언어×순서)",
+   "logic": "세 질문이 같은 대화를 쓰고 마지막 질문만 다른가",
+   "ok": 360,
+   "total": 360,
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "질문 삽입",
+   "target": "프롬프트 줄",
+   "logic": "마지막 사용자 발화가 question으로 끝나는가",
+   "ok": 1080,
+   "total": 1080,
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "순서 역균형",
+   "target": "문항×언어",
+   "logic": "순서 1·2의 대화가 길이는 같고 내용 배치는 다른가",
+   "ok": 180,
+   "total": 180,
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "한·영 병렬",
+   "target": "문항",
+   "logic": "한국어·영어 대화의 턴 수가 같은가",
+   "ok": 90,
+   "total": 90,
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "기대 답 분리",
+   "target": "대화",
+   "logic": "명확 1·2의 기대 답이 비어 있지 않고 서로 다른가",
+   "ok": 360,
+   "total": 360,
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "표기 검사",
+   "target": "프롬프트 줄",
+   "logic": "구동사 어순·문장 시작 대소문자·공백·물음표",
+   "ok": 1080,
+   "total": 1080,
+   "pass": true,
+   "detail": "걸린 문항: 없음"
+  }
+ ],
+ "extra": {
+  "en_question_field_lowercase": 360,
+  "en_lowercase_but_input_ok": 360,
+  "ambiguous_expected_unique": [
+   "모호: 되묻거나 두 경우를 다 말해야 함"
+  ],
+  "sha1": "8bbee0b6afa402fd45356a217a3ad49d884e76a3",
+  "n_prompts": 1080,
+  "n_items": 90,
+  "msg_len": {
+   "10": 360,
+   "4": 360,
+   "8": 360
+  }
+ }
+}

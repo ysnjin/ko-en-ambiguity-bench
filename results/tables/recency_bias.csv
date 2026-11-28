@@ -1,0 +1,7 @@
+﻿model,last_fact_pct_all,last_fact_pct_ko,last_fact_pct_en,n_one_side
+qwen,66.7,56.4,76.8,222
+llama,58.5,48.9,69.1,258
+kanana,62.7,59.1,65.8,284
+exaone,69.7,57.3,78.2,185
+kexaone,54.7,47.5,62.5,117
+gpt,58.2,56.8,59.6,91

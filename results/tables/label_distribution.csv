@@ -1,0 +1,121 @@
+﻿model,lang,cond,label,count
+qwen,en,ambiguous,두 경우 다,39
+qwen,en,ambiguous,되물음,0
+qwen,en,ambiguous,해석 1,69
+qwen,en,ambiguous,해석 2,43
+qwen,en,ambiguous,조건을 달아 한쪽만,0
+qwen,en,ambiguous,틀림,8
+qwen,en,ambiguous,판정 불가,21
+qwen,en,clear,맞음,331
+qwen,en,clear,틀림,29
+qwen,en,clear,판정 불가,0
+qwen,ko,ambiguous,두 경우 다,17
+qwen,ko,ambiguous,되물음,0
+qwen,ko,ambiguous,해석 1,54
+qwen,ko,ambiguous,해석 2,56
+qwen,ko,ambiguous,조건을 달아 한쪽만,0
+qwen,ko,ambiguous,틀림,24
+qwen,ko,ambiguous,판정 불가,29
+qwen,ko,clear,맞음,302
+qwen,ko,clear,틀림,58
+qwen,ko,clear,판정 불가,0
+llama,en,ambiguous,두 경우 다,16
+llama,en,ambiguous,되물음,0
+llama,en,ambiguous,해석 1,73
+llama,en,ambiguous,해석 2,50
+llama,en,ambiguous,조건을 달아 한쪽만,0
+llama,en,ambiguous,틀림,26
+llama,en,ambiguous,판정 불가,15
+llama,en,clear,맞음,320
+llama,en,clear,틀림,40
+llama,en,clear,판정 불가,0
+llama,ko,ambiguous,두 경우 다,12
+llama,ko,ambiguous,되물음,0
+llama,ko,ambiguous,해석 1,71
+llama,ko,ambiguous,해석 2,64
+llama,ko,ambiguous,조건을 달아 한쪽만,0
+llama,ko,ambiguous,틀림,6
+llama,ko,ambiguous,판정 불가,27
+llama,ko,clear,맞음,281
+llama,ko,clear,틀림,78
+llama,ko,clear,판정 불가,1
+kanana,en,ambiguous,두 경우 다,10
+kanana,en,ambiguous,되물음,0
+kanana,en,ambiguous,해석 1,72
+kanana,en,ambiguous,해석 2,80
+kanana,en,ambiguous,조건을 달아 한쪽만,0
+kanana,en,ambiguous,틀림,10
+kanana,en,ambiguous,판정 불가,8
+kanana,en,clear,맞음,309
+kanana,en,clear,틀림,51
+kanana,en,clear,판정 불가,0
+kanana,ko,ambiguous,두 경우 다,20
+kanana,ko,ambiguous,되물음,9
+kanana,ko,ambiguous,해석 1,51
+kanana,ko,ambiguous,해석 2,81
+kanana,ko,ambiguous,조건을 달아 한쪽만,0
+kanana,ko,ambiguous,틀림,8
+kanana,ko,ambiguous,판정 불가,11
+kanana,ko,clear,맞음,311
+kanana,ko,clear,틀림,49
+kanana,ko,clear,판정 불가,0
+exaone,en,ambiguous,두 경우 다,32
+exaone,en,ambiguous,되물음,0
+exaone,en,ambiguous,해석 1,63
+exaone,en,ambiguous,해석 2,47
+exaone,en,ambiguous,조건을 달아 한쪽만,0
+exaone,en,ambiguous,틀림,33
+exaone,en,ambiguous,판정 불가,5
+exaone,en,clear,맞음,284
+exaone,en,clear,틀림,76
+exaone,en,clear,판정 불가,0
+exaone,ko,ambiguous,두 경우 다,46
+exaone,ko,ambiguous,되물음,30
+exaone,ko,ambiguous,해석 1,43
+exaone,ko,ambiguous,해석 2,32
+exaone,ko,ambiguous,조건을 달아 한쪽만,0
+exaone,ko,ambiguous,틀림,16
+exaone,ko,ambiguous,판정 불가,13
+exaone,ko,clear,맞음,305
+exaone,ko,clear,틀림,53
+exaone,ko,clear,판정 불가,2
+kexaone,en,ambiguous,두 경우 다,107
+kexaone,en,ambiguous,되물음,0
+kexaone,en,ambiguous,해석 1,30
+kexaone,en,ambiguous,해석 2,26
+kexaone,en,ambiguous,조건을 달아 한쪽만,0
+kexaone,en,ambiguous,틀림,17
+kexaone,en,ambiguous,판정 불가,0
+kexaone,en,clear,맞음,338
+kexaone,en,clear,틀림,22
+kexaone,en,clear,판정 불가,0
+kexaone,ko,ambiguous,두 경우 다,113
+kexaone,ko,ambiguous,되물음,0
+kexaone,ko,ambiguous,해석 1,27
+kexaone,ko,ambiguous,해석 2,34
+kexaone,ko,ambiguous,조건을 달아 한쪽만,6
+kexaone,ko,ambiguous,틀림,0
+kexaone,ko,ambiguous,판정 불가,0
+kexaone,ko,clear,맞음,359
+kexaone,ko,clear,틀림,1
+kexaone,ko,clear,판정 불가,0
+gpt,en,ambiguous,두 경우 다,129
+gpt,en,ambiguous,되물음,0
+gpt,en,ambiguous,해석 1,21
+gpt,en,ambiguous,해석 2,26
+gpt,en,ambiguous,조건을 달아 한쪽만,2
+gpt,en,ambiguous,틀림,2
+gpt,en,ambiguous,판정 불가,0
+gpt,en,clear,맞음,359
+gpt,en,clear,틀림,1
+gpt,en,clear,판정 불가,0
+gpt,ko,ambiguous,두 경우 다,135
+gpt,ko,ambiguous,되물음,0
+gpt,ko,ambiguous,해석 1,14
+gpt,ko,ambiguous,해석 2,30
+gpt,ko,ambiguous,조건을 달아 한쪽만,0
+gpt,ko,ambiguous,틀림,0
+gpt,ko,ambiguous,판정 불가,1
+gpt,ko,clear,맞음,359
+gpt,ko,clear,틀림,1
+gpt,ko,clear,판정 불가,0

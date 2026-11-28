@@ -1,0 +1,22 @@
+# 키 (절대 올리지 않음)
+.env
+
+# K-EXAONE 답 원문 (EXAONE API 약관에 따라 공개하지 않음)
+results/replies/replies_kexaone*.csv
+
+# 파이썬 · 노트북 캐시
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 모델 가중치 · 캐시
+*.safetensors
+*.bin
+.cache/
+
+# 검증 다시 돌릴 때 생기는 확인용 폴더
+results/human/check/
+
+.DS_Store
+results/human/new_round/
+results/judge_work/dryrun.csv

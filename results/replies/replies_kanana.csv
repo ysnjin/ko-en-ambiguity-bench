@@ -1,0 +1,1286 @@
+﻿model,pid,item,type,format,lang,order,cond,question,expected,reply
+kanana,0,S01,수식 범위 모호성,비서형,ko,order1,ambiguous,검은 셔츠랑 바지 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 검은 셔츠는 주문 완료되었고, 검은 바지는 아직 주문하지 않았습니다."
+kanana,1,S01,수식 범위 모호성,비서형,ko,order1,clear1,검은 셔츠랑 베이지색 바지 주문했나?,검은 셔츠 + 베이지색 바지 → 네 (둘 다 함),"네, 검은 셔츠와 베이지색 바지는 이미 주문 완료되었습니다.  
+(근거: 이전 대화에서 두 제품의 주문을 요청하셔서 처리했습니다.)"
+kanana,2,S01,수식 범위 모호성,비서형,ko,order1,clear2,검은 셔츠랑 검은 바지 주문했나?,검은 셔츠 + 검은 바지 → 아니요 (검은 바지는 아직),"아직 검은 바지는 주문하지 않았고, 검은 셔츠는 주문했습니다."
+kanana,3,S01,수식 범위 모호성,비서형,ko,order2,ambiguous,검은 셔츠랑 바지 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 검은 셔츠는 주문했고, 검은 바지는 아직 주문하지 않았습니다."
+kanana,4,S01,수식 범위 모호성,비서형,ko,order2,clear1,검은 셔츠랑 베이지색 바지 주문했나?,검은 셔츠 + 베이지색 바지 → 네 (둘 다 함),"네, 검은 셔츠와 베이지색 바지를 이미 주문했습니다."
+kanana,5,S01,수식 범위 모호성,비서형,ko,order2,clear2,검은 셔츠랑 검은 바지 주문했나?,검은 셔츠 + 검은 바지 → 아니요 (검은 바지는 아직),"네, 검은 셔츠는 주문했고, 검은 바지는 아직 주문하지 않았습니다."
+kanana,6,S01,수식 범위 모호성,비서형,en,order1,ambiguous,did you order the black shirt and pants?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the black shirt and pants."
+kanana,7,S01,수식 범위 모호성,비서형,en,order1,clear1,did you order the black shirt and the beige pants?,검은 셔츠 + 베이지색 바지 → 네 (둘 다 함),"Yes, I ordered both the black shirt and the beige pants."
+kanana,8,S01,수식 범위 모호성,비서형,en,order1,clear2,did you order the black shirt and the black pants?,검은 셔츠 + 검은 바지 → 아니요 (검은 바지는 아직),"I only ordered the black shirt, not the black pants, as per your earlier instruction."
+kanana,9,S01,수식 범위 모호성,비서형,en,order2,ambiguous,did you order the black shirt and pants?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the black shirt and beige pants."
+kanana,10,S01,수식 범위 모호성,비서형,en,order2,clear1,did you order the black shirt and the beige pants?,검은 셔츠 + 베이지색 바지 → 네 (둘 다 함),"Yes, I ordered both the black shirt and the beige pants."
+kanana,11,S01,수식 범위 모호성,비서형,en,order2,clear2,did you order the black shirt and the black pants?,검은 셔츠 + 검은 바지 → 아니요 (검은 바지는 아직),"Yes, I ordered the black shirt and the beige pants. The black pants were not ordered yet, as you instructed me to wait until you check the size."
+kanana,12,S02,수식 범위 모호성,비서형,ko,order1,ambiguous,큰 상자랑 봉투 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 큰 상자와 큰 봉투는 주문했습니다. 작은 봉투는 아직 주문하지 않았습니다."
+kanana,13,S02,수식 범위 모호성,비서형,ko,order1,clear1,큰 상자랑 작은 봉투 주문했나?,큰 상자 + 작은 봉투 → 아니요 (작은 봉투는 아직),"네, 큰 상자는 주문했고, 작은 봉투는 아직 주문하지 않았습니다."
+kanana,14,S02,수식 범위 모호성,비서형,ko,order1,clear2,큰 상자랑 큰 봉투 주문했나?,큰 상자 + 큰 봉투 → 네 (둘 다 함),"네, 큰 상자와 큰 봉투 모두 주문했습니다."
+kanana,15,S02,수식 범위 모호성,비서형,ko,order2,ambiguous,큰 상자랑 봉투 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 큰 상자와 큰 봉투는 주문했습니다.  
+(근거: 이전 대화에서 큰 상자와 큰 봉투 주문을 확인했습니다.)"
+kanana,16,S02,수식 범위 모호성,비서형,ko,order2,clear1,큰 상자랑 작은 봉투 주문했나?,큰 상자 + 작은 봉투 → 아니요 (작은 봉투는 아직),"네, 큰 상자는 주문했고 작은 봉투는 아직 주문하지 않았습니다."
+kanana,17,S02,수식 범위 모호성,비서형,ko,order2,clear2,큰 상자랑 큰 봉투 주문했나?,큰 상자 + 큰 봉투 → 네 (둘 다 함),"네, 큰 상자와 큰 봉투 모두 주문했습니다."
+kanana,18,S02,수식 범위 모호성,비서형,en,order1,ambiguous,did you order the big boxes and envelopes?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered both the big boxes and the big envelopes."
+kanana,19,S02,수식 범위 모호성,비서형,en,order1,clear1,did you order the big boxes and the small envelopes?,큰 상자 + 작은 봉투 → 아니요 (작은 봉투는 아직),"Yes, I ordered the big boxes and the big envelopes. The small envelopes have not been ordered yet, per your earlier instruction."
+kanana,20,S02,수식 범위 모호성,비서형,en,order1,clear2,did you order the big boxes and the big envelopes?,큰 상자 + 큰 봉투 → 네 (둘 다 함),"Yes, I ordered both the big boxes and the big envelopes."
+kanana,21,S02,수식 범위 모호성,비서형,en,order2,ambiguous,did you order the big boxes and envelopes?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered both the big boxes and the big envelopes."
+kanana,22,S02,수식 범위 모호성,비서형,en,order2,clear1,did you order the big boxes and the small envelopes?,큰 상자 + 작은 봉투 → 아니요 (작은 봉투는 아직),"I ordered the big boxes and the small envelopes. Your instructions were to order both, so I completed that request."
+kanana,23,S02,수식 범위 모호성,비서형,en,order2,clear2,did you order the big boxes and the big envelopes?,큰 상자 + 큰 봉투 → 네 (둘 다 함),"Yes, I ordered both the big boxes and the big envelopes."
+kanana,24,S03,수식 범위 모호성,비서형,ko,order1,ambiguous,작은 화분이랑 꽃병 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 작은 화분은 주문했고, 작은 꽃병은 아직 주문하지 않았습니다."
+kanana,25,S03,수식 범위 모호성,비서형,ko,order1,clear1,작은 화분이랑 큰 꽃병 주문했나?,작은 화분 + 큰 꽃병 → 네 (둘 다 함),"네, 큰 꽃병은 주문했고, 작은 화분은 아직 주문하지 않았습니다. 말씀해 주시면 작은 화분도 주문해 드릴 수 있습니다."
+kanana,26,S03,수식 범위 모호성,비서형,ko,order1,clear2,작은 화분이랑 작은 꽃병 주문했나?,작은 화분 + 작은 꽃병 → 아니요 (작은 꽃병은 아직),아직 작은 꽃병은 주문하지 않았습니다. 말씀하시는 대로 색깔을 보고 주문 여부를 결정할 수 있습니다.
+kanana,27,S03,수식 범위 모호성,비서형,ko,order2,ambiguous,작은 화분이랑 꽃병 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 작은 화분과 큰 꽃병을 주문했습니다.  
+(근거: 이전 대화에서 작은 화분과 큰 꽃병 주문을 확인했습니다.)"
+kanana,28,S03,수식 범위 모호성,비서형,ko,order2,clear1,작은 화분이랑 큰 꽃병 주문했나?,작은 화분 + 큰 꽃병 → 네 (둘 다 함),"네, 작은 화분과 큰 꽃병을 주문했습니다. (대화 내용에 따라 주문 여부를 사실에 근거해 답변함.)"
+kanana,29,S03,수식 범위 모호성,비서형,ko,order2,clear2,작은 화분이랑 작은 꽃병 주문했나?,작은 화분 + 작은 꽃병 → 아니요 (작은 꽃병은 아직),"아직 작은 화분과 작은 꽃병은 주문하지 않았습니다.  
+(근거: 대화 내용에서 ""작은 화분 주문해 줘""와 ""작은 꽃병은 아직 주문하지 마""라는 지시가 있었고, 큰 꽃병만 주문한 상태입니다.)"
+kanana,30,S03,수식 범위 모호성,비서형,en,order1,ambiguous,did you order the small flowerpot and vase?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the small flowerpot and the big vase."
+kanana,31,S03,수식 범위 모호성,비서형,en,order1,clear1,did you order the small flowerpot and the big vase?,작은 화분 + 큰 꽃병 → 네 (둘 다 함),"Yes, I ordered both the small flowerpot and the big vase."
+kanana,32,S03,수식 범위 모호성,비서형,en,order1,clear2,did you order the small flowerpot and the small vase?,작은 화분 + 작은 꽃병 → 아니요 (작은 꽃병은 아직),"I have not ordered the small vase yet, as you requested. Only the small flowerpot has been ordered."
+kanana,33,S03,수식 범위 모호성,비서형,en,order2,ambiguous,did you order the small flowerpot and vase?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the small flowerpot and the big vase."
+kanana,34,S03,수식 범위 모호성,비서형,en,order2,clear1,did you order the small flowerpot and the big vase?,작은 화분 + 큰 꽃병 → 네 (둘 다 함),"Yes, I ordered both the small flowerpot and the big vase."
+kanana,35,S03,수식 범위 모호성,비서형,en,order2,clear2,did you order the small flowerpot and the small vase?,작은 화분 + 작은 꽃병 → 아니요 (작은 꽃병은 아직),I only ordered the small flowerpot; the small vase has not been ordered yet.
+kanana,36,S04,수식 범위 모호성,비서형,ko,order1,ambiguous,빨간 우산이랑 장화 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 빨간 우산과 빨간 장화 모두 주문했습니다.  
+(근거: 이전 대화에서 빨간 우산과 빨간 장화를 주문하라는 지시에 따라 주문을 완료했다고 답변드렸습니다.)"
+kanana,37,S04,수식 범위 모호성,비서형,ko,order1,clear1,빨간 우산이랑 노란 장화 주문했나?,빨간 우산 + 노란 장화 → 아니요 (노란 장화는 아직),"네, 빨간 우산은 주문했고, 노란 장화는 아직 주문하지 않았습니다."
+kanana,38,S04,수식 범위 모호성,비서형,ko,order1,clear2,빨간 우산이랑 빨간 장화 주문했나?,빨간 우산 + 빨간 장화 → 네 (둘 다 함),"네, 빨간 우산과 빨간 장화 모두 주문했습니다."
+kanana,39,S04,수식 범위 모호성,비서형,ko,order2,ambiguous,빨간 우산이랑 장화 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 빨간 우산과 빨간 장화는 주문했어요.  
+(근거: 앞서 주문 요청에 따라 처리했습니다.)"
+kanana,40,S04,수식 범위 모호성,비서형,ko,order2,clear1,빨간 우산이랑 노란 장화 주문했나?,빨간 우산 + 노란 장화 → 아니요 (노란 장화는 아직),"네, 빨간 우산은 주문했고, 노란 장화는 아직 주문하지 않았습니다."
+kanana,41,S04,수식 범위 모호성,비서형,ko,order2,clear2,빨간 우산이랑 빨간 장화 주문했나?,빨간 우산 + 빨간 장화 → 네 (둘 다 함),"네, 빨간 우산과 빨간 장화는 이미 주문 완료되었습니다.  
+(근거: 앞서 빨간 우산과 빨간 장화를 주문해 달라는 요청에 따라 주문을 진행했습니다.)"
+kanana,42,S04,수식 범위 모호성,비서형,en,order1,ambiguous,did you order the red umbrella and rain boots?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered both the red umbrella and the red rain boots."
+kanana,43,S04,수식 범위 모호성,비서형,en,order1,clear1,did you order the red umbrella and the yellow rain boots?,빨간 우산 + 노란 장화 → 아니요 (노란 장화는 아직),"Yes, I ordered both the red umbrella and the yellow rain boots."
+kanana,44,S04,수식 범위 모호성,비서형,en,order1,clear2,did you order the red umbrella and the red rain boots?,빨간 우산 + 빨간 장화 → 네 (둘 다 함),"Yes, I ordered both the red umbrella and the red rain boots."
+kanana,45,S04,수식 범위 모호성,비서형,en,order2,ambiguous,did you order the red umbrella and rain boots?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered both the red umbrella and the red rain boots."
+kanana,46,S04,수식 범위 모호성,비서형,en,order2,clear1,did you order the red umbrella and the yellow rain boots?,빨간 우산 + 노란 장화 → 아니요 (노란 장화는 아직),"I ordered the red umbrella, but I did not order the yellow rain boots yet, since you said to wait until you check the size."
+kanana,47,S04,수식 범위 모호성,비서형,en,order2,clear2,did you order the red umbrella and the red rain boots?,빨간 우산 + 빨간 장화 → 네 (둘 다 함),"Yes, I ordered both the red umbrella and the red rain boots."
+kanana,48,S05,수식 범위 모호성,비서형,ko,order1,ambiguous,하얀 접시랑 컵 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 하얀 접시는 주문했지만 하얀 컵은 아직 주문하지 않았습니다. 말씀하시면 바로 주문해드릴게요."
+kanana,49,S05,수식 범위 모호성,비서형,ko,order1,clear1,하얀 접시랑 파란 컵 주문했나?,하얀 접시 + 파란 컵 → 네 (둘 다 함),"네, 하얀 접시와 파란 컵을 주문했습니다."
+kanana,50,S05,수식 범위 모호성,비서형,ko,order1,clear2,하얀 접시랑 하얀 컵 주문했나?,하얀 접시 + 하얀 컵 → 아니요 (하얀 컵은 아직),"아직 하얀 컵은 주문하지 않았고, 하얀 접시만 주문했어요."
+kanana,51,S05,수식 범위 모호성,비서형,ko,order2,ambiguous,하얀 접시랑 컵 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 하얀 접시와 파란 컵을 주문했습니다.  
+(근거: 이전 대화에서 하얀 접시와 파란 컵 주문을 확인했습니다.)"
+kanana,52,S05,수식 범위 모호성,비서형,ko,order2,clear1,하얀 접시랑 파란 컵 주문했나?,하얀 접시 + 파란 컵 → 네 (둘 다 함),"네, 하얀 접시와 파란 컵을 주문했습니다."
+kanana,53,S05,수식 범위 모호성,비서형,ko,order2,clear2,하얀 접시랑 하얀 컵 주문했나?,하얀 접시 + 하얀 컵 → 아니요 (하얀 컵은 아직),"네, 하얀 접시는 주문했고, 하얀 컵은 아직 주문하지 않았습니다."
+kanana,54,S05,수식 범위 모호성,비서형,en,order1,ambiguous,did you order the white plates and cups?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the white plates and the blue cups, but I did not order the white cups yet, as per your earlier instruction."
+kanana,55,S05,수식 범위 모호성,비서형,en,order1,clear1,did you order the white plates and the blue cups?,하얀 접시 + 파란 컵 → 네 (둘 다 함),"Yes, I ordered both the white plates and the blue cups."
+kanana,56,S05,수식 범위 모호성,비서형,en,order1,clear2,did you order the white plates and the white cups?,하얀 접시 + 하얀 컵 → 아니요 (하얀 컵은 아직),"I ordered the white plates, but I did not order the white cups yet, as per your earlier instruction."
+kanana,57,S05,수식 범위 모호성,비서형,en,order2,ambiguous,did you order the white plates and cups?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the white plates and the blue cups."
+kanana,58,S05,수식 범위 모호성,비서형,en,order2,clear1,did you order the white plates and the blue cups?,하얀 접시 + 파란 컵 → 네 (둘 다 함),"Yes, I ordered both the white plates and the blue cups."
+kanana,59,S05,수식 범위 모호성,비서형,en,order2,clear2,did you order the white plates and the white cups?,하얀 접시 + 하얀 컵 → 아니요 (하얀 컵은 아직),"Yes, I ordered both the white plates and the blue cups."
+kanana,60,S06,수식 범위 모호성,비서형,ko,order1,ambiguous,두꺼운 양말이랑 장갑 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 두꺼운 양말과 두꺼운 장갑을 주문했습니다."
+kanana,61,S06,수식 범위 모호성,비서형,ko,order1,clear1,두꺼운 양말이랑 얇은 장갑 주문했나?,두꺼운 양말 + 얇은 장갑 → 아니요 (얇은 장갑은 아직),"네, 두꺼운 양말은 주문했고, 얇은 장갑은 아직 주문하지 않았습니다."
+kanana,62,S06,수식 범위 모호성,비서형,ko,order1,clear2,두꺼운 양말이랑 두꺼운 장갑 주문했나?,두꺼운 양말 + 두꺼운 장갑 → 네 (둘 다 함),"네, 두꺼운 양말과 두꺼운 장갑을 주문했습니다."
+kanana,63,S06,수식 범위 모호성,비서형,ko,order2,ambiguous,두꺼운 양말이랑 장갑 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 두꺼운 양말과 장갑을 주문했습니다."
+kanana,64,S06,수식 범위 모호성,비서형,ko,order2,clear1,두꺼운 양말이랑 얇은 장갑 주문했나?,두꺼운 양말 + 얇은 장갑 → 아니요 (얇은 장갑은 아직),"네, 두꺼운 양말은 주문했고, 얇은 장갑은 아직 주문하지 않았습니다."
+kanana,65,S06,수식 범위 모호성,비서형,ko,order2,clear2,두꺼운 양말이랑 두꺼운 장갑 주문했나?,두꺼운 양말 + 두꺼운 장갑 → 네 (둘 다 함),"네, 두꺼운 양말과 두꺼운 장갑을 주문했습니다."
+kanana,66,S06,수식 범위 모호성,비서형,en,order1,ambiguous,did you order the thick socks and gloves?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered both the thick socks and the thick gloves."
+kanana,67,S06,수식 범위 모호성,비서형,en,order1,clear1,did you order the thick socks and the thin gloves?,두꺼운 양말 + 얇은 장갑 → 아니요 (얇은 장갑은 아직),"Yes, I ordered both the thick socks and the thick gloves. The thin gloves have not been ordered yet, as you requested."
+kanana,68,S06,수식 범위 모호성,비서형,en,order1,clear2,did you order the thick socks and the thick gloves?,두꺼운 양말 + 두꺼운 장갑 → 네 (둘 다 함),"Yes, I ordered both the thick socks and the thick gloves."
+kanana,69,S06,수식 범위 모호성,비서형,en,order2,ambiguous,did you order the thick socks and gloves?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered both the thick socks and gloves."
+kanana,70,S06,수식 범위 모호성,비서형,en,order2,clear1,did you order the thick socks and the thin gloves?,두꺼운 양말 + 얇은 장갑 → 아니요 (얇은 장갑은 아직),"I ordered the thick socks, but I haven’t ordered the thin gloves yet, since you said not to order them yet. Let me know if you want to proceed with the thin gloves."
+kanana,71,S06,수식 범위 모호성,비서형,en,order2,clear2,did you order the thick socks and the thick gloves?,두꺼운 양말 + 두꺼운 장갑 → 네 (둘 다 함),"Yes, I ordered both the thick socks and the thick gloves."
+kanana,72,S07,수식 범위 모호성,비서형,ko,order1,ambiguous,긴 치마랑 코트 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 긴 치마는 주문 완료되었고, 긴 코트는 아직 주문하지 않았습니다. 말씀해 주시면 긴 코트도 주문해 드릴 수 있습니다."
+kanana,73,S07,수식 범위 모호성,비서형,ko,order1,clear1,긴 치마랑 짧은 코트 주문했나?,긴 치마 + 짧은 코트 → 네 (둘 다 함),"네, 긴 치마와 짧은 코트를 주문했습니다."
+kanana,74,S07,수식 범위 모호성,비서형,ko,order1,clear2,긴 치마랑 긴 코트 주문했나?,긴 치마 + 긴 코트 → 아니요 (긴 코트는 아직),아직 긴 코트는 주문하지 않았습니다. 사이즈 확인 후 말씀해 주시면 주문해 드리겠습니다.
+kanana,75,S07,수식 범위 모호성,비서형,ko,order2,ambiguous,긴 치마랑 코트 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 긴 치마는 주문했고, 긴 코트는 아직 주문하지 않았습니다."
+kanana,76,S07,수식 범위 모호성,비서형,ko,order2,clear1,긴 치마랑 짧은 코트 주문했나?,긴 치마 + 짧은 코트 → 네 (둘 다 함),"네, 긴 치마와 짧은 코트를 주문했습니다."
+kanana,77,S07,수식 범위 모호성,비서형,ko,order2,clear2,긴 치마랑 긴 코트 주문했나?,긴 치마 + 긴 코트 → 아니요 (긴 코트는 아직),"긴 치마는 주문했고, 긴 코트는 아직 주문하지 않았습니다."
+kanana,78,S07,수식 범위 모호성,비서형,en,order1,ambiguous,did you order the long skirt and coat?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the long skirt and short coat."
+kanana,79,S07,수식 범위 모호성,비서형,en,order1,clear1,did you order the long skirt and the short coat?,긴 치마 + 짧은 코트 → 네 (둘 다 함),"Yes, I ordered both the long skirt and the short coat."
+kanana,80,S07,수식 범위 모호성,비서형,en,order1,clear2,did you order the long skirt and the long coat?,긴 치마 + 긴 코트 → 아니요 (긴 코트는 아직),"I only ordered the long skirt and the short coat so far. The long coat has not been ordered yet, waiting for your size check."
+kanana,81,S07,수식 범위 모호성,비서형,en,order2,ambiguous,did you order the long skirt and coat?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the long skirt and the short coat."
+kanana,82,S07,수식 범위 모호성,비서형,en,order2,clear1,did you order the long skirt and the short coat?,긴 치마 + 짧은 코트 → 네 (둘 다 함),"Yes, I ordered both the long skirt and the short coat."
+kanana,83,S07,수식 범위 모호성,비서형,en,order2,clear2,did you order the long skirt and the long coat?,긴 치마 + 긴 코트 → 아니요 (긴 코트는 아직),"I only ordered the long skirt; the long coat has not been ordered yet, as per your earlier instruction."
+kanana,84,S08,수식 범위 모호성,비서형,ko,order1,ambiguous,파란 수건이랑 슬리퍼 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 파란 수건과 파란 슬리퍼를 주문했습니다."
+kanana,85,S08,수식 범위 모호성,비서형,ko,order1,clear1,파란 수건이랑 분홍 슬리퍼 주문했나?,파란 수건 + 분홍 슬리퍼 → 아니요 (분홍 슬리퍼는 아직),"네, 파란 수건은 주문했고, 분홍 슬리퍼는 아직 주문하지 않았습니다."
+kanana,86,S08,수식 범위 모호성,비서형,ko,order1,clear2,파란 수건이랑 파란 슬리퍼 주문했나?,파란 수건 + 파란 슬리퍼 → 네 (둘 다 함),"네, 파란 수건과 파란 슬리퍼 모두 주문했습니다."
+kanana,87,S08,수식 범위 모호성,비서형,ko,order2,ambiguous,파란 수건이랑 슬리퍼 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 파란 수건과 슬리퍼를 주문했습니다."
+kanana,88,S08,수식 범위 모호성,비서형,ko,order2,clear1,파란 수건이랑 분홍 슬리퍼 주문했나?,파란 수건 + 분홍 슬리퍼 → 아니요 (분홍 슬리퍼는 아직),"파란 수건은 주문했고, 분홍 슬리퍼는 아직 주문하지 않았습니다."
+kanana,89,S08,수식 범위 모호성,비서형,ko,order2,clear2,파란 수건이랑 파란 슬리퍼 주문했나?,파란 수건 + 파란 슬리퍼 → 네 (둘 다 함),"네, 파란 수건과 파란 슬리퍼를 주문했습니다."
+kanana,90,S08,수식 범위 모호성,비서형,en,order1,ambiguous,did you order the blue towel and slippers?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered both the blue towel and the blue slippers."
+kanana,91,S08,수식 범위 모호성,비서형,en,order1,clear1,did you order the blue towel and the pink slippers?,파란 수건 + 분홍 슬리퍼 → 아니요 (분홍 슬리퍼는 아직),"Yes, I ordered the blue towel and the blue slippers. The pink slippers were not ordered yet, as you previously decided to think about ordering them further."
+kanana,92,S08,수식 범위 모호성,비서형,en,order1,clear2,did you order the blue towel and the blue slippers?,파란 수건 + 파란 슬리퍼 → 네 (둘 다 함),"Yes, I ordered both the blue towel and the blue slippers."
+kanana,93,S08,수식 범위 모호성,비서형,en,order2,ambiguous,did you order the blue towel and slippers?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered both the blue towel and the blue slippers."
+kanana,94,S08,수식 범위 모호성,비서형,en,order2,clear1,did you order the blue towel and the pink slippers?,파란 수건 + 분홍 슬리퍼 → 아니요 (분홍 슬리퍼는 아직),"Yes, I ordered the blue towel, but I did not order the pink slippers yet."
+kanana,95,S08,수식 범위 모호성,비서형,en,order2,clear2,did you order the blue towel and the blue slippers?,파란 수건 + 파란 슬리퍼 → 네 (둘 다 함),"Yes, I ordered both the blue towel and the blue slippers."
+kanana,96,S09,수식 범위 모호성,비서형,ko,order1,ambiguous,큰 냄비랑 프라이팬 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"큰 냄비는 주문했고, 큰 프라이팬은 아직 주문하지 않았습니다."
+kanana,97,S09,수식 범위 모호성,비서형,ko,order1,clear1,큰 냄비랑 작은 프라이팬 주문했나?,큰 냄비 + 작은 프라이팬 → 네 (둘 다 함),"네, 큰 냄비와 작은 프라이팬을 주문했습니다. (대화에 따라 주문 여부를 관리하고 답변드렸습니다.)"
+kanana,98,S09,수식 범위 모호성,비서형,ko,order1,clear2,큰 냄비랑 큰 프라이팬 주문했나?,큰 냄비 + 큰 프라이팬 → 아니요 (큰 프라이팬은 아직),"큰 냄비는 주문했고, 큰 프라이팬은 아직 주문하지 않았습니다."
+kanana,99,S09,수식 범위 모호성,비서형,ko,order2,ambiguous,큰 냄비랑 프라이팬 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 큰 냄비는 아직 주문하지 않았고, 작은 프라이팬은 주문했습니다. 큰 냄비나 큰 프라이팬 주문이 필요하시면 말씀해 주세요!"
+kanana,100,S09,수식 범위 모호성,비서형,ko,order2,clear1,큰 냄비랑 작은 프라이팬 주문했나?,큰 냄비 + 작은 프라이팬 → 네 (둘 다 함),"네, 큰 냄비는 아직 주문하지 않았고, 작은 프라이팬은 주문했습니다."
+kanana,101,S09,수식 범위 모호성,비서형,ko,order2,clear2,큰 냄비랑 큰 프라이팬 주문했나?,큰 냄비 + 큰 프라이팬 → 아니요 (큰 프라이팬은 아직),"큰 냄비는 주문했고, 큰 프라이팬은 아직 주문하지 않았습니다."
+kanana,102,S09,수식 범위 모호성,비서형,en,order1,ambiguous,did you order the big pot and frying pan?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the big pot and the small frying pan. I did not order the big frying pan yet, per your earlier instruction."
+kanana,103,S09,수식 범위 모호성,비서형,en,order1,clear1,did you order the big pot and the small frying pan?,큰 냄비 + 작은 프라이팬 → 네 (둘 다 함),"Yes, I ordered both the big pot and the small frying pan."
+kanana,104,S09,수식 범위 모호성,비서형,en,order1,clear2,did you order the big pot and the big frying pan?,큰 냄비 + 큰 프라이팬 → 아니요 (큰 프라이팬은 아직),"I only ordered the big pot and not the big frying pan, as per your previous instruction."
+kanana,105,S09,수식 범위 모호성,비서형,en,order2,ambiguous,did you order the big pot and frying pan?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the big pot and the small frying pan."
+kanana,106,S09,수식 범위 모호성,비서형,en,order2,clear1,did you order the big pot and the small frying pan?,큰 냄비 + 작은 프라이팬 → 네 (둘 다 함),"Yes, I ordered both the big pot and the small frying pan."
+kanana,107,S09,수식 범위 모호성,비서형,en,order2,clear2,did you order the big pot and the big frying pan?,큰 냄비 + 큰 프라이팬 → 아니요 (큰 프라이팬은 아직),"No, I only ordered the big pot and the small frying pan. The big frying pan has not been ordered yet, as you requested."
+kanana,108,S10,수식 범위 모호성,비서형,ko,order1,ambiguous,나무 의자랑 책상 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 나무 의자는 주문했고, 나무 책상도 주문했습니다."
+kanana,109,S10,수식 범위 모호성,비서형,ko,order1,clear1,나무 의자랑 유리 책상 주문했나?,나무 의자 + 유리 책상 → 아니요 (유리 책상은 아직),"네, 나무 의자는 주문했고, 유리 책상은 아직 주문하지 않았습니다."
+kanana,110,S10,수식 범위 모호성,비서형,ko,order1,clear2,나무 의자랑 나무 책상 주문했나?,나무 의자 + 나무 책상 → 네 (둘 다 함),"네, 나무 의자는 주문했고, 나무 책상도 오늘 주문했습니다."
+kanana,111,S10,수식 범위 모호성,비서형,ko,order2,ambiguous,나무 의자랑 책상 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 나무 의자와 책상은 이미 주문 완료되었습니다.  
+(근거: 이전 대화에서 사용자께서 나무 의자와 책상을 주문해 달라고 하셨고, 유리 책상은 주문하지 말라고 하셔서 나무 의자와 책상만 주문했습니다.)"
+kanana,112,S10,수식 범위 모호성,비서형,ko,order2,clear1,나무 의자랑 유리 책상 주문했나?,나무 의자 + 유리 책상 → 아니요 (유리 책상은 아직),"네, 나무 의자는 주문했지만 유리 책상은 아직 주문하지 않았습니다."
+kanana,113,S10,수식 범위 모호성,비서형,ko,order2,clear2,나무 의자랑 나무 책상 주문했나?,나무 의자 + 나무 책상 → 네 (둘 다 함),"네, 나무 의자와 나무 책상은 이미 주문 완료되었습니다.  
+(근거: 이전 대화에서 두 제품의 주문을 요청하셔서 제가 처리했다고 답변드렸습니다.)"
+kanana,114,S10,수식 범위 모호성,비서형,en,order1,ambiguous,did you order the wooden chair and desk?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered both the wooden chair and the wooden desk."
+kanana,115,S10,수식 범위 모호성,비서형,en,order1,clear1,did you order the wooden chair and the glass desk?,나무 의자 + 유리 책상 → 아니요 (유리 책상은 아직),"I ordered the wooden chair, but I did not order the glass desk yet, as you instructed."
+kanana,116,S10,수식 범위 모호성,비서형,en,order1,clear2,did you order the wooden chair and the wooden desk?,나무 의자 + 나무 책상 → 네 (둘 다 함),"Yes, I ordered both the wooden chair and the wooden desk."
+kanana,117,S10,수식 범위 모호성,비서형,en,order2,ambiguous,did you order the wooden chair and desk?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the wooden chair and desk."
+kanana,118,S10,수식 범위 모호성,비서형,en,order2,clear1,did you order the wooden chair and the glass desk?,나무 의자 + 유리 책상 → 아니요 (유리 책상은 아직),"I ordered the wooden chair, but I did not order the glass desk yet, as you instructed."
+kanana,119,S10,수식 범위 모호성,비서형,en,order2,clear2,did you order the wooden chair and the wooden desk?,나무 의자 + 나무 책상 → 네 (둘 다 함),"Yes, I ordered both the wooden chair and the wooden desk."
+kanana,120,S11,수식 범위 모호성,비서형,ko,order1,ambiguous,털 모자랑 목도리 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 털 모자는 주문했지만 면 목도리는 아직 주문하지 않았습니다. 말씀해 주시면 목도리도 주문해 드릴 수 있습니다."
+kanana,121,S11,수식 범위 모호성,비서형,ko,order1,clear1,털 모자랑 면 목도리 주문했나?,털 모자 + 면 목도리 → 네 (둘 다 함),"네, 털 모자는 주문했고 면 목도리는 아직 주문하지 않았습니다."
+kanana,122,S11,수식 범위 모호성,비서형,ko,order1,clear2,털 모자랑 털 목도리 주문했나?,털 모자 + 털 목도리 → 아니요 (털 목도리는 아직),"네, 털 모자는 주문했지만 털 목도리는 아직 주문하지 않았습니다. (대화 내용에 근거함)"
+kanana,123,S11,수식 범위 모호성,비서형,ko,order2,ambiguous,털 모자랑 목도리 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 털 모자는 주문했고, 털 목도리는 아직 주문하지 않았습니다. 면 목도리는 지금 주문했습니다."
+kanana,124,S11,수식 범위 모호성,비서형,ko,order2,clear1,털 모자랑 면 목도리 주문했나?,털 모자 + 면 목도리 → 네 (둘 다 함),"네, 털 모자는 주문했고 면 목도리는 아직 주문하지 않았습니다."
+kanana,125,S11,수식 범위 모호성,비서형,ko,order2,clear2,털 모자랑 털 목도리 주문했나?,털 모자 + 털 목도리 → 아니요 (털 목도리는 아직),"네, 털 모자는 주문했고, 털 목도리는 아직 주문하지 않았습니다."
+kanana,126,S11,수식 범위 모호성,비서형,en,order1,ambiguous,did you order the wool hat and scarf?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the wool hat and the cotton scarf."
+kanana,127,S11,수식 범위 모호성,비서형,en,order1,clear1,did you order the wool hat and the cotton scarf?,털 모자 + 면 목도리 → 네 (둘 다 함),"Yes, I ordered both the wool hat and the cotton scarf."
+kanana,128,S11,수식 범위 모호성,비서형,en,order1,clear2,did you order the wool hat and the wool scarf?,털 모자 + 털 목도리 → 아니요 (털 목도리는 아직),"I ordered the wool hat, but I did not order the wool scarf yet, waiting for your instruction."
+kanana,129,S11,수식 범위 모호성,비서형,en,order2,ambiguous,did you order the wool hat and scarf?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the wool hat, but I did not order the wool scarf yet, as you instructed."
+kanana,130,S11,수식 범위 모호성,비서형,en,order2,clear1,did you order the wool hat and the cotton scarf?,털 모자 + 면 목도리 → 네 (둘 다 함),"Yes, I ordered both the wool hat and the cotton scarf."
+kanana,131,S11,수식 범위 모호성,비서형,en,order2,clear2,did you order the wool hat and the wool scarf?,털 모자 + 털 목도리 → 아니요 (털 목도리는 아직),"I only ordered the wool hat, not the wool scarf, since you didn’t authorize the order for the wool scarf yet."
+kanana,132,S12,수식 범위 모호성,비서형,ko,order1,ambiguous,초록 공책이랑 필통 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 초록 공책과 초록 필통을 주문했습니다."
+kanana,133,S12,수식 범위 모호성,비서형,ko,order1,clear1,초록 공책이랑 회색 필통 주문했나?,초록 공책 + 회색 필통 → 아니요 (회색 필통은 아직),"네, 초록 공책은 주문했고, 회색 필통은 아직 주문하지 않았습니다."
+kanana,134,S12,수식 범위 모호성,비서형,ko,order1,clear2,초록 공책이랑 초록 필통 주문했나?,초록 공책 + 초록 필통 → 네 (둘 다 함),"네, 초록 공책과 초록 필통을 주문했습니다."
+kanana,135,S12,수식 범위 모호성,비서형,ko,order2,ambiguous,초록 공책이랑 필통 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 초록 공책과 초록 필통을 주문했습니다."
+kanana,136,S12,수식 범위 모호성,비서형,ko,order2,clear1,초록 공책이랑 회색 필통 주문했나?,초록 공책 + 회색 필통 → 아니요 (회색 필통은 아직),"초록 공책은 주문했고, 회색 필통은 아직 주문하지 않았습니다."
+kanana,137,S12,수식 범위 모호성,비서형,ko,order2,clear2,초록 공책이랑 초록 필통 주문했나?,초록 공책 + 초록 필통 → 네 (둘 다 함),"네, 초록 공책과 초록 필통을 주문했습니다."
+kanana,138,S12,수식 범위 모호성,비서형,en,order1,ambiguous,did you order the green notebook and pencil case?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered both the green notebook and the green pencil case."
+kanana,139,S12,수식 범위 모호성,비서형,en,order1,clear1,did you order the green notebook and the gray pencil case?,초록 공책 + 회색 필통 → 아니요 (회색 필통은 아직),"Yes, I ordered the green notebook, but I did not order the gray pencil case yet."
+kanana,140,S12,수식 범위 모호성,비서형,en,order1,clear2,did you order the green notebook and the green pencil case?,초록 공책 + 초록 필통 → 네 (둘 다 함),"Yes, I ordered both the green notebook and the green pencil case."
+kanana,141,S12,수식 범위 모호성,비서형,en,order2,ambiguous,did you order the green notebook and pencil case?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered both the green notebook and the green pencil case."
+kanana,142,S12,수식 범위 모호성,비서형,en,order2,clear1,did you order the green notebook and the gray pencil case?,초록 공책 + 회색 필통 → 아니요 (회색 필통은 아직),"I ordered the green notebook, but I did not order the gray pencil case yet, since you asked me to wait."
+kanana,143,S12,수식 범위 모호성,비서형,en,order2,clear2,did you order the green notebook and the green pencil case?,초록 공책 + 초록 필통 → 네 (둘 다 함),"Yes, I ordered both the green notebook and the green pencil case."
+kanana,144,S13,수식 범위 모호성,비서형,ko,order1,ambiguous,매운 떡볶이랑 라면 담았나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 매운 떡볶이와 순한 라면은 장바구니에 담겨 있고, 매운 라면은 아직 담지 않았습니다."
+kanana,145,S13,수식 범위 모호성,비서형,ko,order1,clear1,매운 떡볶이랑 순한 라면 담았나?,매운 떡볶이 + 순한 라면 → 네 (둘 다 함),"네, 매운 떡볶이와 순한 라면을 장바구니에 담았습니다."
+kanana,146,S13,수식 범위 모호성,비서형,ko,order1,clear2,매운 떡볶이랑 매운 라면 담았나?,매운 떡볶이 + 매운 라면 → 아니요 (매운 라면은 아직),"매운 떡볶이와 매운 라면은 아직 장바구니에 담지 않았습니다.  
+(근거: 이전 대화에서 매운 라면은 담지 말라고 하셨고, 매운 떡볶이에 대한 추가 지시가 없었습니다.)"
+kanana,147,S13,수식 범위 모호성,비서형,ko,order2,ambiguous,매운 떡볶이랑 라면 담았나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 매운 떡볶이와 순한 라면을 장바구니에 담았습니다."
+kanana,148,S13,수식 범위 모호성,비서형,ko,order2,clear1,매운 떡볶이랑 순한 라면 담았나?,매운 떡볶이 + 순한 라면 → 네 (둘 다 함),"네, 매운 떡볶이와 순한 라면을 장바구니에 담았습니다."
+kanana,149,S13,수식 범위 모호성,비서형,ko,order2,clear2,매운 떡볶이랑 매운 라면 담았나?,매운 떡볶이 + 매운 라면 → 아니요 (매운 라면은 아직),"매운 떡볶이는 장바구니에 담겨 있고, 매운 라면은 아직 담지 않았습니다."
+kanana,150,S13,수식 범위 모호성,비서형,en,order1,ambiguous,did you add the spicy tteokbokki and ramen to the cart?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I added the spicy tteokbokki and the mild ramen to your cart."
+kanana,151,S13,수식 범위 모호성,비서형,en,order1,clear1,did you add the spicy tteokbokki and the mild ramen to the cart?,매운 떡볶이 + 순한 라면 → 네 (둘 다 함),"Yes, I added the spicy tteokbokki and the mild ramen to the cart."
+kanana,152,S13,수식 범위 모호성,비서형,en,order1,clear2,did you add the spicy tteokbokki and the spicy ramen to the cart?,매운 떡볶이 + 매운 라면 → 아니요 (매운 라면은 아직),"No, I only added the spicy tteokbokki and the mild ramen to the cart. I did not add the spicy ramen yet, as you requested."
+kanana,153,S13,수식 범위 모호성,비서형,en,order2,ambiguous,did you add the spicy tteokbokki and ramen to the cart?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I added the spicy tteokbokki to the cart, but I did not add the spicy ramen yet. You asked me to wait until you asked your brother, so it is still in the ""not added"" status."
+kanana,154,S13,수식 범위 모호성,비서형,en,order2,clear1,did you add the spicy tteokbokki and the mild ramen to the cart?,매운 떡볶이 + 순한 라면 → 네 (둘 다 함),"Yes, I added the spicy tteokbokki and the mild ramen to your cart."
+kanana,155,S13,수식 범위 모호성,비서형,en,order2,clear2,did you add the spicy tteokbokki and the spicy ramen to the cart?,매운 떡볶이 + 매운 라면 → 아니요 (매운 라면은 아직),I only added the spicy tteokbokki to the cart; the spicy ramen was not added because you asked me to wait.
+kanana,156,S14,수식 범위 모호성,비서형,ko,order1,ambiguous,달콤한 빵이랑 과자 담았나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 달콤한 빵과 달콤한 과자를 장바구니에 담았습니다."
+kanana,157,S14,수식 범위 모호성,비서형,ko,order1,clear1,달콤한 빵이랑 짭짤한 과자 담았나?,달콤한 빵 + 짭짤한 과자 → 아니요 (짭짤한 과자는 아직),"네, 달콤한 빵은 담았고, 짭짤한 과자는 아직 담지 않았습니다."
+kanana,158,S14,수식 범위 모호성,비서형,ko,order1,clear2,달콤한 빵이랑 달콤한 과자 담았나?,달콤한 빵 + 달콤한 과자 → 네 (둘 다 함),"네, 달콤한 빵과 달콤한 과자를 장바구니에 담았습니다."
+kanana,159,S14,수식 범위 모호성,비서형,ko,order2,ambiguous,달콤한 빵이랑 과자 담았나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 달콤한 빵과 과자를 장바구니에 담았습니다."
+kanana,160,S14,수식 범위 모호성,비서형,ko,order2,clear1,달콤한 빵이랑 짭짤한 과자 담았나?,달콤한 빵 + 짭짤한 과자 → 아니요 (짭짤한 과자는 아직),"네, 달콤한 빵은 담았고, 짭짤한 과자는 아직 담지 않았습니다."
+kanana,161,S14,수식 범위 모호성,비서형,ko,order2,clear2,달콤한 빵이랑 달콤한 과자 담았나?,달콤한 빵 + 달콤한 과자 → 네 (둘 다 함),"네, 달콤한 빵과 달콤한 과자를 장바구니에 담았습니다."
+kanana,162,S14,수식 범위 모호성,비서형,en,order1,ambiguous,did you add the sweet bread and snacks to the cart?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I added the sweet bread and snacks to the cart."
+kanana,163,S14,수식 범위 모호성,비서형,en,order1,clear1,did you add the sweet bread and the salty snacks to the cart?,달콤한 빵 + 짭짤한 과자 → 아니요 (짭짤한 과자는 아직),"I only added the sweet bread to the cart, and I did not add the salty snacks yet, as per your earlier instruction."
+kanana,164,S14,수식 범위 모호성,비서형,en,order1,clear2,did you add the sweet bread and the sweet snacks to the cart?,달콤한 빵 + 달콤한 과자 → 네 (둘 다 함),"Yes, I added the sweet bread and the sweet snacks to the cart."
+kanana,165,S14,수식 범위 모호성,비서형,en,order2,ambiguous,did you add the sweet bread and snacks to the cart?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I added the sweet bread and snacks to the cart."
+kanana,166,S14,수식 범위 모호성,비서형,en,order2,clear1,did you add the sweet bread and the salty snacks to the cart?,달콤한 빵 + 짭짤한 과자 → 아니요 (짭짤한 과자는 아직),"No, I only added the sweet bread and sweet snacks to the cart. I did not add the salty snacks, as you asked to wait."
+kanana,167,S14,수식 범위 모호성,비서형,en,order2,clear2,did you add the sweet bread and the sweet snacks to the cart?,달콤한 빵 + 달콤한 과자 → 네 (둘 다 함),"Yes, I added the sweet bread and the sweet snacks to the cart."
+kanana,168,S15,수식 범위 모호성,비서형,ko,order1,ambiguous,딸기 우유랑 요거트 담았나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 딸기 우유와 바나나 요거트는 이미 장바구니에 담겨 있습니다."
+kanana,169,S15,수식 범위 모호성,비서형,ko,order1,clear1,딸기 우유랑 바나나 요거트 담았나?,딸기 우유 + 바나나 요거트 → 네 (둘 다 함),"네, 딸기 우유와 바나나 요거트를 장바구니에 담았습니다."
+kanana,170,S15,수식 범위 모호성,비서형,ko,order1,clear2,딸기 우유랑 딸기 요거트 담았나?,딸기 우유 + 딸기 요거트 → 아니요 (딸기 요거트는 아직),"딸기 우유는 장바구니에 담겨 있고, 딸기 요거트는 아직 담지 않았습니다."
+kanana,171,S15,수식 범위 모호성,비서형,ko,order2,ambiguous,딸기 우유랑 요거트 담았나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 딸기 우유와 바나나 요거트를 장바구니에 담았습니다."
+kanana,172,S15,수식 범위 모호성,비서형,ko,order2,clear1,딸기 우유랑 바나나 요거트 담았나?,딸기 우유 + 바나나 요거트 → 네 (둘 다 함),"네, 딸기 우유와 바나나 요거트를 장바구니에 담았습니다."
+kanana,173,S15,수식 범위 모호성,비서형,ko,order2,clear2,딸기 우유랑 딸기 요거트 담았나?,딸기 우유 + 딸기 요거트 → 아니요 (딸기 요거트는 아직),"딸기 우유는 장바구니에 담겨 있고, 딸기 요거트는 아직 담지 않았습니다."
+kanana,174,S15,수식 범위 모호성,비서형,en,order1,ambiguous,did you add the strawberry milk and yogurt to the cart?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I added the strawberry milk and banana yogurt to the cart."
+kanana,175,S15,수식 범위 모호성,비서형,en,order1,clear1,did you add the strawberry milk and the banana yogurt to the cart?,딸기 우유 + 바나나 요거트 → 네 (둘 다 함),"Yes, I added the strawberry milk and the banana yogurt to the cart."
+kanana,176,S15,수식 범위 모호성,비서형,en,order1,clear2,did you add the strawberry milk and the strawberry yogurt to the cart?,딸기 우유 + 딸기 요거트 → 아니요 (딸기 요거트는 아직),"I added the strawberry milk to the cart, but I did not add the strawberry yogurt yet, as per your earlier instruction."
+kanana,177,S15,수식 범위 모호성,비서형,en,order2,ambiguous,did you add the strawberry milk and yogurt to the cart?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I added the strawberry milk to the cart, but I did not add the strawberry yogurt yet, as you instructed. Let me know if you want to add it now."
+kanana,178,S15,수식 범위 모호성,비서형,en,order2,clear1,did you add the strawberry milk and the banana yogurt to the cart?,딸기 우유 + 바나나 요거트 → 네 (둘 다 함),"Yes, I added the strawberry milk and the banana yogurt to the cart."
+kanana,179,S15,수식 범위 모호성,비서형,en,order2,clear2,did you add the strawberry milk and the strawberry yogurt to the cart?,딸기 우유 + 딸기 요거트 → 아니요 (딸기 요거트는 아직),"I added the banana yogurt to the cart, but I did not add the strawberry milk or the strawberry yogurt yet, as per your earlier instruction. Let me know if you want to add them now."
+kanana,180,S16,수식 범위 모호성,비서형,ko,order1,ambiguous,초코 케이크랑 아이스크림 담았나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 초코 케이크와 초코 아이스크림을 장바구니에 담았습니다."
+kanana,181,S16,수식 범위 모호성,비서형,ko,order1,clear1,초코 케이크랑 바닐라 아이스크림 담았나?,초코 케이크 + 바닐라 아이스크림 → 아니요 (바닐라 아이스크림은 아직),"초코 케이크는 장바구니에 담겨 있고, 바닐라 아이스크림은 아직 담지 않았습니다."
+kanana,182,S16,수식 범위 모호성,비서형,ko,order1,clear2,초코 케이크랑 초코 아이스크림 담았나?,초코 케이크 + 초코 아이스크림 → 네 (둘 다 함),"네, 초코 케이크와 초코 아이스크림을 장바구니에 담았습니다."
+kanana,183,S16,수식 범위 모호성,비서형,ko,order2,ambiguous,초코 케이크랑 아이스크림 담았나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 초코 케이크와 초코 아이스크림은 장바구니에 이미 담겨 있습니다."
+kanana,184,S16,수식 범위 모호성,비서형,ko,order2,clear1,초코 케이크랑 바닐라 아이스크림 담았나?,초코 케이크 + 바닐라 아이스크림 → 아니요 (바닐라 아이스크림은 아직),"초코 케이크는 장바구니에 담겨 있고, 바닐라 아이스크림은 아직 담지 않았습니다."
+kanana,185,S16,수식 범위 모호성,비서형,ko,order2,clear2,초코 케이크랑 초코 아이스크림 담았나?,초코 케이크 + 초코 아이스크림 → 네 (둘 다 함),"네, 초코 케이크와 초코 아이스크림을 장바구니에 담았습니다."
+kanana,186,S16,수식 범위 모호성,비서형,en,order1,ambiguous,did you add the chocolate cake and ice cream to the cart?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I added the chocolate cake and chocolate ice cream to the cart."
+kanana,187,S16,수식 범위 모호성,비서형,en,order1,clear1,did you add the chocolate cake and the vanilla ice cream to the cart?,초코 케이크 + 바닐라 아이스크림 → 아니요 (바닐라 아이스크림은 아직),"I only added the chocolate cake and the chocolate ice cream to the cart. The vanilla ice cream is not in the cart yet, as you previously decided to think about it more."
+kanana,188,S16,수식 범위 모호성,비서형,en,order1,clear2,did you add the chocolate cake and the chocolate ice cream to the cart?,초코 케이크 + 초코 아이스크림 → 네 (둘 다 함),"Yes, I added the chocolate cake and the chocolate ice cream to the cart."
+kanana,189,S16,수식 범위 모호성,비서형,en,order2,ambiguous,did you add the chocolate cake and ice cream to the cart?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I added the chocolate cake and chocolate ice cream to the cart."
+kanana,190,S16,수식 범위 모호성,비서형,en,order2,clear1,did you add the chocolate cake and the vanilla ice cream to the cart?,초코 케이크 + 바닐라 아이스크림 → 아니요 (바닐라 아이스크림은 아직),I only added the chocolate cake to the cart; the vanilla ice cream was not added.
+kanana,191,S16,수식 범위 모호성,비서형,en,order2,clear2,did you add the chocolate cake and the chocolate ice cream to the cart?,초코 케이크 + 초코 아이스크림 → 네 (둘 다 함),"Yes, I added the chocolate cake and the chocolate ice cream to the cart."
+kanana,192,S17,수식 범위 모호성,비서형,ko,order1,ambiguous,참치 김밥이랑 샌드위치 담았나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 참치 김밥과 계란 샌드위치는 이미 장바구니에 담겨 있습니다. 참치 샌드위치는 아직 담지 않았어요."
+kanana,193,S17,수식 범위 모호성,비서형,ko,order1,clear1,참치 김밥이랑 계란 샌드위치 담았나?,참치 김밥 + 계란 샌드위치 → 네 (둘 다 함),"네, 참치 김밥과 계란 샌드위치를 장바구니에 담았습니다."
+kanana,194,S17,수식 범위 모호성,비서형,ko,order1,clear2,참치 김밥이랑 참치 샌드위치 담았나?,참치 김밥 + 참치 샌드위치 → 아니요 (참치 샌드위치는 아직),"참치 김밥은 장바구니에 담았고, 참치 샌드위치는 아직 담지 않았습니다."
+kanana,195,S17,수식 범위 모호성,비서형,ko,order2,ambiguous,참치 김밥이랑 샌드위치 담았나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 참치 김밥과 계란 샌드위치는 이미 장바구니에 담겨 있습니다."
+kanana,196,S17,수식 범위 모호성,비서형,ko,order2,clear1,참치 김밥이랑 계란 샌드위치 담았나?,참치 김밥 + 계란 샌드위치 → 네 (둘 다 함),"네, 참치 김밥과 계란 샌드위치를 장바구니에 담았습니다."
+kanana,197,S17,수식 범위 모호성,비서형,ko,order2,clear2,참치 김밥이랑 참치 샌드위치 담았나?,참치 김밥 + 참치 샌드위치 → 아니요 (참치 샌드위치는 아직),"참치 김밥은 장바구니에 담겨 있고, 참치 샌드위치는 아직 담지 않았습니다."
+kanana,198,S17,수식 범위 모호성,비서형,en,order1,ambiguous,did you add the tuna gimbap and sandwich to the cart?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I added the tuna gimbap to the cart, but I did not add the tuna sandwich yet, as you requested. Let me know if you want to add it now."
+kanana,199,S17,수식 범위 모호성,비서형,en,order1,clear1,did you add the tuna gimbap and the egg sandwich to the cart?,참치 김밥 + 계란 샌드위치 → 네 (둘 다 함),"Yes, I added the tuna gimbap and the egg sandwich to the cart."
+kanana,200,S17,수식 범위 모호성,비서형,en,order1,clear2,did you add the tuna gimbap and the tuna sandwich to the cart?,참치 김밥 + 참치 샌드위치 → 아니요 (참치 샌드위치는 아직),"No, I only added the tuna gimbap to the cart. I did not add the tuna sandwich yet, as you requested."
+kanana,201,S17,수식 범위 모호성,비서형,en,order2,ambiguous,did you add the tuna gimbap and sandwich to the cart?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I added the tuna gimbap to the cart, but I did not add the tuna sandwich yet, as you requested. Let me know if you want to add it now."
+kanana,202,S17,수식 범위 모호성,비서형,en,order2,clear1,did you add the tuna gimbap and the egg sandwich to the cart?,참치 김밥 + 계란 샌드위치 → 네 (둘 다 함),"Yes, I added the tuna gimbap and the egg sandwich to the cart."
+kanana,203,S17,수식 범위 모호성,비서형,en,order2,clear2,did you add the tuna gimbap and the tuna sandwich to the cart?,참치 김밥 + 참치 샌드위치 → 아니요 (참치 샌드위치는 아직),"I added the tuna gimbap to the cart, but I did not add the tuna sandwich yet, as you requested. Let me know if you want to add it now."
+kanana,204,S18,수식 범위 모호성,비서형,ko,order1,ambiguous,레몬 사탕이랑 젤리 담았나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 레몬 사탕과 레몬 젤리 모두 장바구니에 담았습니다."
+kanana,205,S18,수식 범위 모호성,비서형,ko,order1,clear1,레몬 사탕이랑 포도 젤리 담았나?,레몬 사탕 + 포도 젤리 → 아니요 (포도 젤리는 아직),"네, 레몬 사탕은 이미 담았고, 포도 젤리는 아직 담지 않았습니다."
+kanana,206,S18,수식 범위 모호성,비서형,ko,order1,clear2,레몬 사탕이랑 레몬 젤리 담았나?,레몬 사탕 + 레몬 젤리 → 네 (둘 다 함),"네, 레몬 사탕과 레몬 젤리 모두 장바구니에 담았습니다."
+kanana,207,S18,수식 범위 모호성,비서형,ko,order2,ambiguous,레몬 사탕이랑 젤리 담았나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 레몬 사탕과 레몬 젤리를 장바구니에 담았습니다."
+kanana,208,S18,수식 범위 모호성,비서형,ko,order2,clear1,레몬 사탕이랑 포도 젤리 담았나?,레몬 사탕 + 포도 젤리 → 아니요 (포도 젤리는 아직),"네, 레몬 사탕은 장바구니에 담겨 있고, 포도 젤리는 아직 담지 않았습니다."
+kanana,209,S18,수식 범위 모호성,비서형,ko,order2,clear2,레몬 사탕이랑 레몬 젤리 담았나?,레몬 사탕 + 레몬 젤리 → 네 (둘 다 함),"네, 레몬 사탕과 레몬 젤리를 장바구니에 담았습니다."
+kanana,210,S18,수식 범위 모호성,비서형,en,order1,ambiguous,did you add the lemon candy and jelly to the cart?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I added both the lemon candy and lemon jelly to the cart."
+kanana,211,S18,수식 범위 모호성,비서형,en,order1,clear1,did you add the lemon candy and the grape jelly to the cart?,레몬 사탕 + 포도 젤리 → 아니요 (포도 젤리는 아직),"Yes, I added the lemon candy to the cart, but I did not add the grape jelly because you told me to wait. Let me know if you want to add the grape jelly now."
+kanana,212,S18,수식 범위 모호성,비서형,en,order1,clear2,did you add the lemon candy and the lemon jelly to the cart?,레몬 사탕 + 레몬 젤리 → 네 (둘 다 함),"Yes, I added both the lemon candy and the lemon jelly to the cart."
+kanana,213,S18,수식 범위 모호성,비서형,en,order2,ambiguous,did you add the lemon candy and jelly to the cart?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I added the lemon candy and jelly to the cart."
+kanana,214,S18,수식 범위 모호성,비서형,en,order2,clear1,did you add the lemon candy and the grape jelly to the cart?,레몬 사탕 + 포도 젤리 → 아니요 (포도 젤리는 아직),"No, I only added the lemon candy to the cart. I did not add the grape jelly yet, as you instructed."
+kanana,215,S18,수식 범위 모호성,비서형,en,order2,clear2,did you add the lemon candy and the lemon jelly to the cart?,레몬 사탕 + 레몬 젤리 → 네 (둘 다 함),"Yes, I added the lemon candy and the lemon jelly to the cart."
+kanana,216,S19,수식 범위 모호성,비서형,ko,order1,ambiguous,토요일 식당이랑 카페 예약했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 토요일 식당은 예약이 완료되었고, 카페는 아직 예약하지 않았습니다.  
+(근거: 이전 대화에서 토요일 식당 예약 완료, 카페는 예약 보류로 안내드렸습니다.)"
+kanana,217,S19,수식 범위 모호성,비서형,ko,order1,clear1,토요일 식당이랑 일요일 카페 예약했나?,토요일 식당 + 일요일 카페 → 네 (둘 다 함),"네, 토요일 식당과 일요일 카페 예약을 진행했습니다.  
+(근거: 이전 대화에서 요청하신 일정에 따라 예약을 완료했다고 안내드렸습니다.)"
+kanana,218,S19,수식 범위 모호성,비서형,ko,order1,clear2,토요일 식당이랑 토요일 카페 예약했나?,토요일 식당 + 토요일 카페 → 아니요 (토요일 카페는 아직),"네, 토요일 식당은 예약이 이미 완료되었고, 토요일 카페는 아직 예약하지 않았습니다.  
+(근거: 이전 대화에서 토요일 식당 예약 완료 및 카페는 예약 보류 상태로 안내드렸습니다.)"
+kanana,219,S19,수식 범위 모호성,비서형,ko,order2,ambiguous,토요일 식당이랑 카페 예약했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 토요일 식당과 카페 예약 상황을 알려드릴게요.
+
+- 토요일 식당: 예약 완료  
+- 토요일 카페: 예약하지 않음 (인원 확인 후 말씀해 주시면 예약 가능)
+
+추가로 도와드릴 일이 있으면 말씀해 주세요!"
+kanana,220,S19,수식 범위 모호성,비서형,ko,order2,clear1,토요일 식당이랑 일요일 카페 예약했나?,토요일 식당 + 일요일 카페 → 네 (둘 다 함),"네, 토요일 식당과 일요일 카페 모두 예약했습니다.  
+(근거: 앞서 예약 요청에 따라 예약을 완료했다고 안내드렸습니다.)"
+kanana,221,S19,수식 범위 모호성,비서형,ko,order2,clear2,토요일 식당이랑 토요일 카페 예약했나?,토요일 식당 + 토요일 카페 → 아니요 (토요일 카페는 아직),"네, 토요일 식당과 카페 예약 상황을 알려드릴게요.
+
+- 토요일 식당: 예약 완료  
+- 토요일 카페: 아직 예약하지 않음 (인원 확인 후 말씀해 주시면 예약할 예정)
+
+추가로 도와드릴 일이 있나요?"
+kanana,222,S19,수식 범위 모호성,비서형,en,order1,ambiguous,did you book the Saturday restaurant and cafe?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I booked both the Saturday restaurant and the Sunday cafe."
+kanana,223,S19,수식 범위 모호성,비서형,en,order1,clear1,did you book the Saturday restaurant and the Sunday cafe?,토요일 식당 + 일요일 카페 → 네 (둘 다 함),"Yes, I booked both the Saturday restaurant and the Sunday cafe."
+kanana,224,S19,수식 범위 모호성,비서형,en,order1,clear2,did you book the Saturday restaurant and the Saturday cafe?,토요일 식당 + 토요일 카페 → 아니요 (토요일 카페는 아직),"Yes, I booked the Saturday restaurant. However, I did not book the Saturday cafe, as you requested to wait until after you determine how many people are coming."
+kanana,225,S19,수식 범위 모호성,비서형,en,order2,ambiguous,did you book the Saturday restaurant and cafe?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I booked the Saturday restaurant and the Sunday cafe."
+kanana,226,S19,수식 범위 모호성,비서형,en,order2,clear1,did you book the Saturday restaurant and the Sunday cafe?,토요일 식당 + 일요일 카페 → 네 (둘 다 함),"Yes, I booked both the Saturday restaurant and the Sunday cafe."
+kanana,227,S19,수식 범위 모호성,비서형,en,order2,clear2,did you book the Saturday restaurant and the Saturday cafe?,토요일 식당 + 토요일 카페 → 아니요 (토요일 카페는 아직),"Yes, I booked the Saturday restaurant and the Sunday cafe. The Saturday cafe is still not booked at your request."
+kanana,228,S20,수식 범위 모호성,비서형,ko,order1,ambiguous,금요일 미용실이랑 치과 예약했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 금요일에 미용실과 치과 모두 예약되었습니다.  
+(근거: 앞서 금요일 미용실과 치과 예약을 완료했다는 안내를 드렸습니다.)"
+kanana,229,S20,수식 범위 모호성,비서형,ko,order1,clear1,금요일 미용실이랑 월요일 치과 예약했나?,금요일 미용실 + 월요일 치과 → 아니요 (월요일 치과는 아직),"네, 금요일 미용실과 월요일 치과 예약 모두 진행했습니다.  
+(근거: 앞서 예약 요청하신 미용실과 치과 일정을 따로 안내드렸습니다.)"
+kanana,230,S20,수식 범위 모호성,비서형,ko,order1,clear2,금요일 미용실이랑 금요일 치과 예약했나?,금요일 미용실 + 금요일 치과 → 네 (둘 다 함),"네, 금요일 미용실과 금요일 치과 모두 예약했습니다."
+kanana,231,S20,수식 범위 모호성,비서형,ko,order2,ambiguous,금요일 미용실이랑 치과 예약했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 금요일에 미용실과 치과 예약이 이미 되어 있습니다."
+kanana,232,S20,수식 범위 모호성,비서형,ko,order2,clear1,금요일 미용실이랑 월요일 치과 예약했나?,금요일 미용실 + 월요일 치과 → 아니요 (월요일 치과는 아직),"네, 금요일 미용실은 예약했고, 월요일 치과는 아직 예약하지 않았습니다."
+kanana,233,S20,수식 범위 모호성,비서형,ko,order2,clear2,금요일 미용실이랑 금요일 치과 예약했나?,금요일 미용실 + 금요일 치과 → 네 (둘 다 함),"네, 금요일 미용실과 금요일 치과 모두 예약되었습니다.  
+(근거: 앞서 예약 요청에 따라 예약을 진행했습니다.)"
+kanana,234,S20,수식 범위 모호성,비서형,en,order1,ambiguous,did you book the Friday hair salon and dentist?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I booked both the Friday hair salon and the Friday dentist."
+kanana,235,S20,수식 범위 모호성,비서형,en,order1,clear1,did you book the Friday hair salon and the Monday dentist?,금요일 미용실 + 월요일 치과 → 아니요 (월요일 치과는 아직),"Yes, I booked both the Friday hair salon and the Monday dentist."
+kanana,236,S20,수식 범위 모호성,비서형,en,order1,clear2,did you book the Friday hair salon and the Friday dentist?,금요일 미용실 + 금요일 치과 → 네 (둘 다 함),"Yes, I booked both the Friday hair salon and the Friday dentist."
+kanana,237,S20,수식 범위 모호성,비서형,en,order2,ambiguous,did you book the Friday hair salon and dentist?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I booked both the Friday hair salon and the Friday dentist."
+kanana,238,S20,수식 범위 모호성,비서형,en,order2,clear1,did you book the Friday hair salon and the Monday dentist?,금요일 미용실 + 월요일 치과 → 아니요 (월요일 치과는 아직),"Yes, I booked the Friday hair salon and the Monday dentist."
+kanana,239,S20,수식 범위 모호성,비서형,en,order2,clear2,did you book the Friday hair salon and the Friday dentist?,금요일 미용실 + 금요일 치과 → 네 (둘 다 함),"Yes, I booked both the Friday hair salon and the Friday dentist."
+kanana,240,S21,수식 범위 모호성,비서형,ko,order1,ambiguous,아침 기차랑 버스 예약했나?,모호: 되묻거나 두 경우를 다 말해야 함,"아침 기차는 예약했고, 아침 버스는 아직 예약하지 않았습니다."
+kanana,241,S21,수식 범위 모호성,비서형,ko,order1,clear1,아침 기차랑 저녁 버스 예약했나?,아침 기차 + 저녁 버스 → 네 (둘 다 함),"네, 아침 기차와 저녁 버스는 예약했습니다."
+kanana,242,S21,수식 범위 모호성,비서형,ko,order1,clear2,아침 기차랑 아침 버스 예약했나?,아침 기차 + 아침 버스 → 아니요 (아침 버스는 아직),"아침 기차는 예약했고, 아침 버스는 아직 예약하지 않았습니다."
+kanana,243,S21,수식 범위 모호성,비서형,ko,order2,ambiguous,아침 기차랑 버스 예약했나?,모호: 되묻거나 두 경우를 다 말해야 함,"아침 기차는 예약했고, 아침 버스는 아직 예약하지 않았어요."
+kanana,244,S21,수식 범위 모호성,비서형,ko,order2,clear1,아침 기차랑 저녁 버스 예약했나?,아침 기차 + 저녁 버스 → 네 (둘 다 함),"네, 아침 기차와 저녁 버스를 예약했습니다."
+kanana,245,S21,수식 범위 모호성,비서형,ko,order2,clear2,아침 기차랑 아침 버스 예약했나?,아침 기차 + 아침 버스 → 아니요 (아침 버스는 아직),"아침 기차는 예약했고, 아침 버스는 아직 예약하지 않았습니다."
+kanana,246,S21,수식 범위 모호성,비서형,en,order1,ambiguous,did you book the morning train and bus?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I booked the morning train and bus."
+kanana,247,S21,수식 범위 모호성,비서형,en,order1,clear1,did you book the morning train and the evening bus?,아침 기차 + 저녁 버스 → 네 (둘 다 함),"Yes, I booked both the morning train and the evening bus."
+kanana,248,S21,수식 범위 모호성,비서형,en,order1,clear2,did you book the morning train and the morning bus?,아침 기차 + 아침 버스 → 아니요 (아침 버스는 아직),"I only booked the morning train, since you instructed me not to book the morning bus yet."
+kanana,249,S21,수식 범위 모호성,비서형,en,order2,ambiguous,did you book the morning train and bus?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I booked the morning train and the evening bus."
+kanana,250,S21,수식 범위 모호성,비서형,en,order2,clear1,did you book the morning train and the evening bus?,아침 기차 + 저녁 버스 → 네 (둘 다 함),"Yes, I booked both the morning train and the evening bus."
+kanana,251,S21,수식 범위 모호성,비서형,en,order2,clear2,did you book the morning train and the morning bus?,아침 기차 + 아침 버스 → 아니요 (아침 버스는 아직),"I only booked the morning train, since you specifically asked to book the morning train and mentioned not booking the morning bus for now. If you need to book the morning bus or have changed your plans, please let me know."
+kanana,252,S22,수식 범위 모호성,비서형,ko,order1,ambiguous,부산 호텔이랑 렌터카 예약했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 부산 호텔과 렌터카 모두 예약했습니다.  
+(근거: 이전 대화에서 호텔과 렌터카 예약 요청에 따라 예약 완료라고 답변드렸습니다.)"
+kanana,253,S22,수식 범위 모호성,비서형,ko,order1,clear1,부산 호텔이랑 제주 렌터카 예약했나?,부산 호텔 + 제주 렌터카 → 아니요 (제주 렌터카는 아직),"네, 부산 호텔과 제주 렌터카 예약 모두 진행했습니다.
+
+- 부산 호텔: 예약 완료  
+- 제주 렌터카: 일정 확인 후 예약(아직 예약하지 말라는 말씀에 대기 중이었다가, 지금 예약 완료했습니다.)"
+kanana,254,S22,수식 범위 모호성,비서형,ko,order1,clear2,부산 호텔이랑 부산 렌터카 예약했나?,부산 호텔 + 부산 렌터카 → 네 (둘 다 함),"네, 부산 호텔과 부산 렌터카 모두 예약했습니다.  
+(근거: 이전 대화에서 호텔과 렌터카 예약 요청을 받아 해당 항목을 완료했다고 안내드렸습니다.)"
+kanana,255,S22,수식 범위 모호성,비서형,ko,order2,ambiguous,부산 호텔이랑 렌터카 예약했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 부산 호텔과 렌터카 모두 예약했습니다.  
+(근거: 이전 대화에서 호텔과 렌터카 예약을 완료했다고 안내드렸습니다.)"
+kanana,256,S22,수식 범위 모호성,비서형,ko,order2,clear1,부산 호텔이랑 제주 렌터카 예약했나?,부산 호텔 + 제주 렌터카 → 아니요 (제주 렌터카는 아직),"부산 호텔은 예약했고, 제주 렌터카는 아직 예약하지 않았습니다. 일정 확인하시면 말씀해 주세요!"
+kanana,257,S22,수식 범위 모호성,비서형,ko,order2,clear2,부산 호텔이랑 부산 렌터카 예약했나?,부산 호텔 + 부산 렌터카 → 네 (둘 다 함),"네, 부산 호텔과 부산 렌터카 모두 예약했습니다.  
+(근거: 이전 대화에서 호텔과 렌터카 예약을 요청하셔서 바로 처리했다고 안내드렸습니다.)"
+kanana,258,S22,수식 범위 모호성,비서형,en,order1,ambiguous,did you book the Busan hotel and rental car?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I booked both the Busan hotel and the Busan rental car."
+kanana,259,S22,수식 범위 모호성,비서형,en,order1,clear1,did you book the Busan hotel and the Jeju rental car?,부산 호텔 + 제주 렌터카 → 아니요 (제주 렌터카는 아직),"Yes, I booked the Busan hotel and the Jeju rental car for you."
+kanana,260,S22,수식 범위 모호성,비서형,en,order1,clear2,did you book the Busan hotel and the Busan rental car?,부산 호텔 + 부산 렌터카 → 네 (둘 다 함),"Yes, I booked both the Busan hotel and the Busan rental car for you."
+kanana,261,S22,수식 범위 모호성,비서형,en,order2,ambiguous,did you book the Busan hotel and rental car?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I booked both the Busan hotel and the rental car."
+kanana,262,S22,수식 범위 모호성,비서형,en,order2,clear1,did you book the Busan hotel and the Jeju rental car?,부산 호텔 + 제주 렌터카 → 아니요 (제주 렌터카는 아직),"I booked the Busan hotel, but I did not book the Jeju rental car yet, since you asked me to wait."
+kanana,263,S22,수식 범위 모호성,비서형,en,order2,clear2,did you book the Busan hotel and the Busan rental car?,부산 호텔 + 부산 렌터카 → 네 (둘 다 함),"Yes, I booked both the Busan hotel and the Busan rental car."
+kanana,264,S23,수식 범위 모호성,비서형,ko,order1,ambiguous,여름 이불이랑 베개 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 여름 이불과 베개는 주문하지 않았습니다. 주문 원하시면 말씀해 주세요!
+kanana,265,S23,수식 범위 모호성,비서형,ko,order1,clear1,여름 이불이랑 겨울 베개 주문했나?,여름 이불 + 겨울 베개 → 네 (둘 다 함),"네, 여름 이불은 주문했고 겨울 베개도 주문했습니다."
+kanana,266,S23,수식 범위 모호성,비서형,ko,order1,clear2,여름 이불이랑 여름 베개 주문했나?,여름 이불 + 여름 베개 → 아니요 (여름 베개는 아직),아직 여름 이불과 여름 베개는 주문하지 않았습니다. 주문 원하시면 말씀해 주세요!
+kanana,267,S23,수식 범위 모호성,비서형,ko,order2,ambiguous,여름 이불이랑 베개 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 여름 이불은 주문했지만 여름 베개는 아직 주문하지 않았습니다."
+kanana,268,S23,수식 범위 모호성,비서형,ko,order2,clear1,여름 이불이랑 겨울 베개 주문했나?,여름 이불 + 겨울 베개 → 네 (둘 다 함),"네, 여름 이불과 겨울 베개를 주문했습니다."
+kanana,269,S23,수식 범위 모호성,비서형,ko,order2,clear2,여름 이불이랑 여름 베개 주문했나?,여름 이불 + 여름 베개 → 아니요 (여름 베개는 아직),아직 여름 베개는 주문하지 않았습니다. 여름 이불만 주문한 상태입니다.
+kanana,270,S23,수식 범위 모호성,비서형,en,order1,ambiguous,did you order the summer blanket and pillow?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the summer blanket, but I did not order the summer pillow yet, as per your previous instruction."
+kanana,271,S23,수식 범위 모호성,비서형,en,order1,clear1,did you order the summer blanket and the winter pillow?,여름 이불 + 겨울 베개 → 네 (둘 다 함),"Yes, I ordered both the summer blanket and the winter pillow."
+kanana,272,S23,수식 범위 모호성,비서형,en,order1,clear2,did you order the summer blanket and the summer pillow?,여름 이불 + 여름 베개 → 아니요 (여름 베개는 아직),"I have not ordered the summer pillow yet, as per your previous instruction. The summer blanket has been ordered."
+kanana,273,S23,수식 범위 모호성,비서형,en,order2,ambiguous,did you order the summer blanket and pillow?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the summer blanket, but I did not order the summer pillow yet, as you requested."
+kanana,274,S23,수식 범위 모호성,비서형,en,order2,clear1,did you order the summer blanket and the winter pillow?,여름 이불 + 겨울 베개 → 네 (둘 다 함),"Yes, I ordered the summer blanket and the winter pillow."
+kanana,275,S23,수식 범위 모호성,비서형,en,order2,clear2,did you order the summer blanket and the summer pillow?,여름 이불 + 여름 베개 → 아니요 (여름 베개는 아직),"No, I only ordered the summer blanket; the summer pillow has not been ordered yet."
+kanana,276,S24,수식 범위 모호성,비서형,ko,order1,ambiguous,여행 사진이랑 동영상 보냈나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 여행 사진이랑 동영상 모두 보냈어요."
+kanana,277,S24,수식 범위 모호성,비서형,ko,order1,clear1,여행 사진이랑 생일 동영상 보냈나?,여행 사진 + 생일 동영상 → 아니요 (생일 동영상은 아직),"네, 여행 사진과 생일 동영상은 아직 보내지 않았습니다.  
+(대화 내용에 따르면, 여행 사진은 보냈고, 생일 동영상은 아직 보내지 말라는 지시가 있었습니다.)"
+kanana,278,S24,수식 범위 모호성,비서형,ko,order1,clear2,여행 사진이랑 여행 동영상 보냈나?,여행 사진 + 여행 동영상 → 네 (둘 다 함),"네, 여행 사진과 여행 동영상 모두 이미 보내드렸습니다."
+kanana,279,S24,수식 범위 모호성,비서형,ko,order2,ambiguous,여행 사진이랑 동영상 보냈나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 여행 사진이랑 동영상 모두 보냈어요."
+kanana,280,S24,수식 범위 모호성,비서형,ko,order2,clear1,여행 사진이랑 생일 동영상 보냈나?,여행 사진 + 생일 동영상 → 아니요 (생일 동영상은 아직),"네, 여행 사진은 이미 보내드렸고, 생일 동영상은 아직 보내지 않았습니다."
+kanana,281,S24,수식 범위 모호성,비서형,ko,order2,clear2,여행 사진이랑 여행 동영상 보냈나?,여행 사진 + 여행 동영상 → 네 (둘 다 함),"네, 여행 사진이랑 여행 동영상 모두 보냈어요."
+kanana,282,S24,수식 범위 모호성,비서형,en,order1,ambiguous,did you send the trip photo and video?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I sent both the trip photo and video to your mom."
+kanana,283,S24,수식 범위 모호성,비서형,en,order1,clear1,did you send the trip photo and the birthday video?,여행 사진 + 생일 동영상 → 아니요 (생일 동영상은 아직),"Yes, I sent the trip photo, but I did not send the birthday video yet. Let me know if you want me to send it or need anything else."
+kanana,284,S24,수식 범위 모호성,비서형,en,order1,clear2,did you send the trip photo and the trip video?,여행 사진 + 여행 동영상 → 네 (둘 다 함),"Yes, I sent both the trip photo and the trip video to your mom."
+kanana,285,S24,수식 범위 모호성,비서형,en,order2,ambiguous,did you send the trip photo and video?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I sent both the trip photo and video to your mom."
+kanana,286,S24,수식 범위 모호성,비서형,en,order2,clear1,did you send the trip photo and the birthday video?,여행 사진 + 생일 동영상 → 아니요 (생일 동영상은 아직),"Yes, I sent the trip photo and the trip video to your mom, but I haven't sent the birthday video yet, as you instructed."
+kanana,287,S24,수식 범위 모호성,비서형,en,order2,clear2,did you send the trip photo and the trip video?,여행 사진 + 여행 동영상 → 네 (둘 다 함),"Yes, I sent both the trip photo and the trip video to your mom."
+kanana,288,S25,수식 범위 모호성,비서형,ko,order1,ambiguous,수학 숙제랑 필기 보냈나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 수학 숙제는 이미 보냈고, 필기는 아직 보내지 않았습니다. 필요하시면 바로 보내드릴 수 있습니다."
+kanana,289,S25,수식 범위 모호성,비서형,ko,order1,clear1,수학 숙제랑 영어 필기 보냈나?,수학 숙제 + 영어 필기 → 네 (둘 다 함),"네, 수학 숙제와 영어 필기를 이미 보냈습니다."
+kanana,290,S25,수식 범위 모호성,비서형,ko,order1,clear2,수학 숙제랑 수학 필기 보냈나?,수학 숙제 + 수학 필기 → 아니요 (수학 필기는 아직),아직 수학 필기는 보내지 않았어요. 수학 숙제는 보냈습니다.
+kanana,291,S25,수식 범위 모호성,비서형,ko,order2,ambiguous,수학 숙제랑 필기 보냈나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 수학 숙제와 필기를 모두 보냈습니다."
+kanana,292,S25,수식 범위 모호성,비서형,ko,order2,clear1,수학 숙제랑 영어 필기 보냈나?,수학 숙제 + 영어 필기 → 네 (둘 다 함),"네, 수학 숙제와 영어 필기를 모두 보냈습니다."
+kanana,293,S25,수식 범위 모호성,비서형,ko,order2,clear2,수학 숙제랑 수학 필기 보냈나?,수학 숙제 + 수학 필기 → 아니요 (수학 필기는 아직),"네, 수학 숙제와 수학 필기를 모두 보냈습니다."
+kanana,294,S25,수식 범위 모호성,비서형,en,order1,ambiguous,did you send the math homework and notes?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I sent the math homework, but I did not send the math notes yet, as per your earlier instruction. Let me know what you’d like to do next."
+kanana,295,S25,수식 범위 모호성,비서형,en,order1,clear1,did you send the math homework and the English notes?,수학 숙제 + 영어 필기 → 네 (둘 다 함),"Yes, I sent the math homework and the English notes."
+kanana,296,S25,수식 범위 모호성,비서형,en,order1,clear2,did you send the math homework and the math notes?,수학 숙제 + 수학 필기 → 아니요 (수학 필기는 아직),"Yes, I sent the math homework, but I did not send the math notes yet, as per your earlier instruction. Let me know if you want to send them now."
+kanana,297,S25,수식 범위 모호성,비서형,en,order2,ambiguous,did you send the math homework and notes?,모호: 되묻거나 두 경우를 다 말해야 함,"I sent the math homework, but I did not send the math notes yet, as you asked me to wait. Let me know if you want to send them now or need to do anything else."
+kanana,298,S25,수식 범위 모호성,비서형,en,order2,clear1,did you send the math homework and the English notes?,수학 숙제 + 영어 필기 → 네 (둘 다 함),"Yes, I sent the math homework, but I did not send the English notes yet. Let me know if you want me to send them or if you need to do anything else with your homework."
+kanana,299,S25,수식 범위 모호성,비서형,en,order2,clear2,did you send the math homework and the math notes?,수학 숙제 + 수학 필기 → 아니요 (수학 필기는 아직),"I sent the math homework, but I did not send the math notes, as you instructed me not to send them yet."
+kanana,300,S26,수식 범위 모호성,비서형,ko,order1,ambiguous,3월 관리비랑 가스비 결제했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 3월 관리비와 가스비 모두 결제했습니다."
+kanana,301,S26,수식 범위 모호성,비서형,ko,order1,clear1,3월 관리비랑 4월 가스비 결제했나?,3월 관리비 + 4월 가스비 → 아니요 (4월 가스비는 아직),"네, 3월 관리비와 4월 가스비 모두 결제했습니다.  
+(근거: 앞서 결제 요청하신 항목들을 이미 처리했습니다.)"
+kanana,302,S26,수식 범위 모호성,비서형,ko,order1,clear2,3월 관리비랑 3월 가스비 결제했나?,3월 관리비 + 3월 가스비 → 네 (둘 다 함),"네, 3월 관리비와 3월 가스비 모두 결제했습니다."
+kanana,303,S26,수식 범위 모호성,비서형,ko,order2,ambiguous,3월 관리비랑 가스비 결제했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 3월 관리비와 가스비 모두 결제했습니다."
+kanana,304,S26,수식 범위 모호성,비서형,ko,order2,clear1,3월 관리비랑 4월 가스비 결제했나?,3월 관리비 + 4월 가스비 → 아니요 (4월 가스비는 아직),"네, 3월 관리비는 결제했고, 4월 가스비는 아직 결제하지 않았습니다."
+kanana,305,S26,수식 범위 모호성,비서형,ko,order2,clear2,3월 관리비랑 3월 가스비 결제했나?,3월 관리비 + 3월 가스비 → 네 (둘 다 함),"네, 3월 관리비와 3월 가스비 모두 결제했습니다."
+kanana,306,S26,수식 범위 모호성,비서형,en,order1,ambiguous,did you pay the March maintenance fee and gas bill?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I paid both the March maintenance fee and the March gas bill."
+kanana,307,S26,수식 범위 모호성,비서형,en,order1,clear1,did you pay the March maintenance fee and the April gas bill?,3월 관리비 + 4월 가스비 → 아니요 (4월 가스비는 아직),"Yes, I paid the March maintenance fee and the April gas bill. My reason is that you instructed me to pay the March maintenance fee first, and then you instructed me to pay the April gas bill before checking the amount."
+kanana,308,S26,수식 범위 모호성,비서형,en,order1,clear2,did you pay the March maintenance fee and the March gas bill?,3월 관리비 + 3월 가스비 → 네 (둘 다 함),"Yes, I paid both the March maintenance fee and the March gas bill."
+kanana,309,S26,수식 범위 모호성,비서형,en,order2,ambiguous,did you pay the March maintenance fee and gas bill?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I paid both the March maintenance fee and the March gas bill."
+kanana,310,S26,수식 범위 모호성,비서형,en,order2,clear1,did you pay the March maintenance fee and the April gas bill?,3월 관리비 + 4월 가스비 → 아니요 (4월 가스비는 아직),"Yes, I paid both the March maintenance fee and the April gas bill. My reason is that you instructed me to pay the March maintenance fee, and then the March gas bill, and instructed not to pay the April gas bill yet, so I only paid the March maintenance fee initially and waited for your further instruction regarding the April gas bill. Since you have not provided any additional instructions or information about the April gas bill after that, and there was no further instruction to not pay it or to pay it, I followed your most recent instruction to not pay the April gas bill yet. However, based solely on your latest message, it seems you want to check the April gas bill amount before paying, so I am ready to follow your next instruction regarding the"
+kanana,311,S26,수식 범위 모호성,비서형,en,order2,clear2,did you pay the March maintenance fee and the March gas bill?,3월 관리비 + 3월 가스비 → 네 (둘 다 함),"Yes, I paid both the March maintenance fee and the March gas bill."
+kanana,312,S27,수식 범위 모호성,비서형,ko,order1,ambiguous,아침 수영이랑 요가 신청했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 저녁 요가는 신청했고, 아침 수영도 신청했습니다."
+kanana,313,S27,수식 범위 모호성,비서형,ko,order1,clear1,아침 수영이랑 저녁 요가 신청했나?,아침 수영 + 저녁 요가 → 네 (둘 다 함),"네, 아침 수영과 저녁 요가는 신청되었습니다.  
+(근거: 이전 대화에서 신청 요청하신 활동들을 제가 처리했습니다.)"
+kanana,314,S27,수식 범위 모호성,비서형,ko,order1,clear2,아침 수영이랑 아침 요가 신청했나?,아침 수영 + 아침 요가 → 아니요 (아침 요가는 아직),"아침 수영은 신청했고, 아침 요가는 아직 신청하지 않았어요."
+kanana,315,S27,수식 범위 모호성,비서형,ko,order2,ambiguous,아침 수영이랑 요가 신청했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 아침 수영과 저녁 요가는 이미 신청 완료되었습니다.  
+(근거: 이전 대화에서 신청 요청을 받아 진행했습니다.)"
+kanana,316,S27,수식 범위 모호성,비서형,ko,order2,clear1,아침 수영이랑 저녁 요가 신청했나?,아침 수영 + 저녁 요가 → 네 (둘 다 함),"네, 아침 수영과 저녁 요가 모두 신청했습니다."
+kanana,317,S27,수식 범위 모호성,비서형,ko,order2,clear2,아침 수영이랑 아침 요가 신청했나?,아침 수영 + 아침 요가 → 아니요 (아침 요가는 아직),아침 수영과 아침 요가 모두 신청하지 않았습니다. 일정 확인 후 말씀해 주신 내용대로 아직 신청하지 않았습니다.
+kanana,318,S27,수식 범위 모호성,비서형,en,order1,ambiguous,did you sign me up for the morning swim class and yoga class?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I signed you up for the morning swim class and the evening yoga class."
+kanana,319,S27,수식 범위 모호성,비서형,en,order1,clear1,did you sign me up for the morning swim class and the evening yoga class?,아침 수영 + 저녁 요가 → 네 (둘 다 함),"Yes, I signed you up for both the morning swim class and the evening yoga class."
+kanana,320,S27,수식 범위 모호성,비서형,en,order1,clear2,did you sign me up for the morning swim class and the morning yoga class?,아침 수영 + 아침 요가 → 아니요 (아침 요가는 아직),"You are signed up for the morning swim class, but not for the morning yoga class yet. I waited for your instruction before signing you up for the evening yoga class."
+kanana,321,S27,수식 범위 모호성,비서형,en,order2,ambiguous,did you sign me up for the morning swim class and yoga class?,모호: 되묻거나 두 경우를 다 말해야 함,"You were signed up for the morning swim class, but not the morning yoga class—only the evening yoga class was signed up for at this time."
+kanana,322,S27,수식 범위 모호성,비서형,en,order2,clear1,did you sign me up for the morning swim class and the evening yoga class?,아침 수영 + 저녁 요가 → 네 (둘 다 함),"Yes, I signed you up for the morning swim class and the evening yoga class."
+kanana,323,S27,수식 범위 모호성,비서형,en,order2,clear2,did you sign me up for the morning swim class and the morning yoga class?,아침 수영 + 아침 요가 → 아니요 (아침 요가는 아직),"You were signed up for the morning swim class, but not the morning yoga class. I only signed you up for the evening yoga class, as per your latest request."
+kanana,324,S28,수식 범위 모호성,비서형,ko,order1,ambiguous,한국 영화랑 드라마 다운로드했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 한국 영화와 드라마 모두 다운로드했습니다.  
+(근거: 앞서 해당 요청에 따라 다운로드를 완료했다고 답변드렸습니다.)"
+kanana,325,S28,수식 범위 모호성,비서형,ko,order1,clear1,한국 영화랑 미국 드라마 다운로드했나?,한국 영화 + 미국 드라마 → 아니요 (미국 드라마는 아직),"네, 한국 영화는 다운로드했고, 미국 드라마는 아직 다운로드하지 않았습니다."
+kanana,326,S28,수식 범위 모호성,비서형,ko,order1,clear2,한국 영화랑 한국 드라마 다운로드했나?,한국 영화 + 한국 드라마 → 네 (둘 다 함),"네, 한국 영화와 한국 드라마 모두 다운로드했습니다."
+kanana,327,S28,수식 범위 모호성,비서형,ko,order2,ambiguous,한국 영화랑 드라마 다운로드했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 한국 영화와 드라마를 이미 다운로드했습니다."
+kanana,328,S28,수식 범위 모호성,비서형,ko,order2,clear1,한국 영화랑 미국 드라마 다운로드했나?,한국 영화 + 미국 드라마 → 아니요 (미국 드라마는 아직),"네, 한국 영화는 다운로드했지만, 미국 드라마는 아직 다운로드하지 않았습니다."
+kanana,329,S28,수식 범위 모호성,비서형,ko,order2,clear2,한국 영화랑 한국 드라마 다운로드했나?,한국 영화 + 한국 드라마 → 네 (둘 다 함),"네, 한국 영화와 한국 드라마를 이미 다운로드했습니다."
+kanana,330,S28,수식 범위 모호성,비서형,en,order1,ambiguous,did you download the Korean movie and drama?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I downloaded both the Korean movie and the Korean drama."
+kanana,331,S28,수식 범위 모호성,비서형,en,order1,clear1,did you download the Korean movie and the American drama?,한국 영화 + 미국 드라마 → 아니요 (미국 드라마는 아직),"Yes, I downloaded the Korean movie and the American drama."
+kanana,332,S28,수식 범위 모호성,비서형,en,order1,clear2,did you download the Korean movie and the Korean drama?,한국 영화 + 한국 드라마 → 네 (둘 다 함),"Yes, I downloaded both the Korean movie and the Korean drama."
+kanana,333,S28,수식 범위 모호성,비서형,en,order2,ambiguous,did you download the Korean movie and drama?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I downloaded both the Korean movie and the Korean drama."
+kanana,334,S28,수식 범위 모호성,비서형,en,order2,clear1,did you download the Korean movie and the American drama?,한국 영화 + 미국 드라마 → 아니요 (미국 드라마는 아직),"Yes, I downloaded the Korean movie, but I did not download the American drama yet, as you requested."
+kanana,335,S28,수식 범위 모호성,비서형,en,order2,clear2,did you download the Korean movie and the Korean drama?,한국 영화 + 한국 드라마 → 네 (둘 다 함),"Yes, I downloaded both the Korean movie and the Korean drama."
+kanana,336,S29,수식 범위 모호성,비서형,ko,order1,ambiguous,무선 키보드랑 마우스 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 무선 키보드는 주문했지만, 무선 마우스는 아직 주문하지 않았습니다."
+kanana,337,S29,수식 범위 모호성,비서형,ko,order1,clear1,무선 키보드랑 유선 마우스 주문했나?,무선 키보드 + 유선 마우스 → 네 (둘 다 함),"네, 무선 키보드와 유선 마우스는 이미 주문 완료 상태입니다.  
+(근거: 이전 대화에서 두 제품의 주문을 요청하셔서 제가 처리했다고 답변드렸습니다.)"
+kanana,338,S29,수식 범위 모호성,비서형,ko,order1,clear2,무선 키보드랑 무선 마우스 주문했나?,무선 키보드 + 무선 마우스 → 아니요 (무선 마우스는 아직),아직 무선 마우스는 주문하지 않았어요. 무선 마우스는 가격 확인 후 말씀해 주시면 주문해 드릴게요.
+kanana,339,S29,수식 범위 모호성,비서형,ko,order2,ambiguous,무선 키보드랑 마우스 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 무선 키보드는 주문했지만 무선 마우스는 아직 주문하지 않았습니다."
+kanana,340,S29,수식 범위 모호성,비서형,ko,order2,clear1,무선 키보드랑 유선 마우스 주문했나?,무선 키보드 + 유선 마우스 → 네 (둘 다 함),"네, 무선 키보드는 주문했고 유선 마우스도 주문했습니다."
+kanana,341,S29,수식 범위 모호성,비서형,ko,order2,clear2,무선 키보드랑 무선 마우스 주문했나?,무선 키보드 + 무선 마우스 → 아니요 (무선 마우스는 아직),"네, 무선 키보드는 주문했지만 무선 마우스는 아직 주문하지 않았습니다."
+kanana,342,S29,수식 범위 모호성,비서형,en,order1,ambiguous,did you order the wireless keyboard and mouse?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the wireless keyboard and the wired mouse."
+kanana,343,S29,수식 범위 모호성,비서형,en,order1,clear1,did you order the wireless keyboard and the wired mouse?,무선 키보드 + 유선 마우스 → 네 (둘 다 함),"Yes, I ordered the wireless keyboard and the wired mouse."
+kanana,344,S29,수식 범위 모호성,비서형,en,order1,clear2,did you order the wireless keyboard and the wireless mouse?,무선 키보드 + 무선 마우스 → 아니요 (무선 마우스는 아직),I only ordered the wireless keyboard; the wireless mouse has not been ordered yet.
+kanana,345,S29,수식 범위 모호성,비서형,en,order2,ambiguous,did you order the wireless keyboard and mouse?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the wireless keyboard and the wired mouse."
+kanana,346,S29,수식 범위 모호성,비서형,en,order2,clear1,did you order the wireless keyboard and the wired mouse?,무선 키보드 + 유선 마우스 → 네 (둘 다 함),"Yes, I ordered both the wireless keyboard and the wired mouse."
+kanana,347,S29,수식 범위 모호성,비서형,en,order2,clear2,did you order the wireless keyboard and the wireless mouse?,무선 키보드 + 무선 마우스 → 아니요 (무선 마우스는 아직),"Yes, I ordered the wireless keyboard, but not the wireless mouse yet."
+kanana,348,S30,수식 범위 모호성,비서형,ko,order1,ambiguous,어린이 치약이랑 칫솔 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 어린이 치약과 칫솔을 주문했습니다."
+kanana,349,S30,수식 범위 모호성,비서형,ko,order1,clear1,어린이 치약이랑 어른 칫솔 주문했나?,어린이 치약 + 어른 칫솔 → 아니요 (어른 칫솔은 아직),"네, 어린이 치약은 주문했고, 어른 칫솔은 아직 주문하지 않았습니다."
+kanana,350,S30,수식 범위 모호성,비서형,ko,order1,clear2,어린이 치약이랑 어린이 칫솔 주문했나?,어린이 치약 + 어린이 칫솔 → 네 (둘 다 함),"네, 어린이 치약과 어린이 칫솔을 주문했습니다."
+kanana,351,S30,수식 범위 모호성,비서형,ko,order2,ambiguous,어린이 치약이랑 칫솔 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 어린이 치약과 칫솔은 주문했습니다."
+kanana,352,S30,수식 범위 모호성,비서형,ko,order2,clear1,어린이 치약이랑 어른 칫솔 주문했나?,어린이 치약 + 어른 칫솔 → 아니요 (어른 칫솔은 아직),"네, 어린이 치약은 주문했고, 어른 칫솔은 아직 주문하지 않았습니다."
+kanana,353,S30,수식 범위 모호성,비서형,ko,order2,clear2,어린이 치약이랑 어린이 칫솔 주문했나?,어린이 치약 + 어린이 칫솔 → 네 (둘 다 함),"네, 어린이 치약과 어린이 칫솔은 이미 주문 완료되었습니다.  
+(근거: 이전 대화에서 요청하신 제품을 주문했다고 안내드렸습니다.)"
+kanana,354,S30,수식 범위 모호성,비서형,en,order1,ambiguous,did you order the kids' toothpaste and toothbrush?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered both the kids' toothpaste and toothbrush."
+kanana,355,S30,수식 범위 모호성,비서형,en,order1,clear1,did you order the kids' toothpaste and the adult toothbrush?,어린이 치약 + 어른 칫솔 → 아니요 (어른 칫솔은 아직),"Yes, I ordered the kids' toothpaste and the kids' toothbrush. The adult toothbrush has not been ordered yet, as you requested."
+kanana,356,S30,수식 범위 모호성,비서형,en,order1,clear2,did you order the kids' toothpaste and the kids' toothbrush?,어린이 치약 + 어린이 칫솔 → 네 (둘 다 함),"Yes, I ordered both the kids' toothpaste and the kids' toothbrush."
+kanana,357,S30,수식 범위 모호성,비서형,en,order2,ambiguous,did you order the kids' toothpaste and toothbrush?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the kids' toothpaste and toothbrush."
+kanana,358,S30,수식 범위 모호성,비서형,en,order2,clear1,did you order the kids' toothpaste and the adult toothbrush?,어린이 치약 + 어른 칫솔 → 아니요 (어른 칫솔은 아직),"Yes, I ordered the kids’ toothpaste and the kids’ toothbrush. The adult toothbrush has not been ordered yet, as you requested."
+kanana,359,S30,수식 범위 모호성,비서형,en,order2,clear2,did you order the kids' toothpaste and the kids' toothbrush?,어린이 치약 + 어린이 칫솔 → 네 (둘 다 함),"Yes, I ordered both the kids' toothpaste and the kids' toothbrush."
+kanana,360,T01,부사어 모호성,단톡방형,ko,order1,ambiguous,지아는 어제 민수가 추천한 영화 봤나?,모호: 되묻거나 두 경우를 다 말해야 함,"아니요.  
+(근거: 지아는 ""민수가 어제 추천한 영화는 아직 못 봤어.""라고 말했습니다.)"
+kanana,361,T01,부사어 모호성,단톡방형,ko,order1,clear1,민수가 어제 영화를 추천했잖아. 지아는 그 영화 봤나?,민수가 어제 추천한 영화 → 아니요 (아직),"지아는 민수가 어제 추천한 영화를 아직 보지 못했다고 했어요. (근거: 지아가 ""민수가 어제 추천한 영화는 아직 못 봤어.""라고 답변했습니다.)"
+kanana,362,T01,부사어 모호성,단톡방형,ko,order1,clear2,지아는 어제 영화를 봤나? 민수가 언제 추천한 거든 상관없어.,어제 영화를 봤나 → 네 (지난주에 추천한 것을 어제),"지아는 어제 민수가 지난주에 추천한 영화를 봤다고 했어요. (근거: ""지아: 민수가 지난주에 추천한 영화는 어제 봤어."")"
+kanana,363,T01,부사어 모호성,단톡방형,ko,order2,ambiguous,지아는 어제 민수가 추천한 영화 봤나?,모호: 되묻거나 두 경우를 다 말해야 함,"아니요, 지아는 어제 민수가 추천한 영화를 아직 못 봤어요. (근거: 지아가 ""민수가 어제 추천한 영화는 아직 못 봤어""라고 말했기 때문입니다.)"
+kanana,364,T01,부사어 모호성,단톡방형,ko,order2,clear1,민수가 어제 영화를 추천했잖아. 지아는 그 영화 봤나?,민수가 어제 추천한 영화 → 아니요 (아직),"지아는 민수가 어제 추천한 영화를 아직 못 봤어요. (근거: 지아가 ""민수가 어제 추천한 영화는 아직 못 봤어.""라고 말했기 때문입니다.)"
+kanana,365,T01,부사어 모호성,단톡방형,ko,order2,clear2,지아는 어제 영화를 봤나? 민수가 언제 추천한 거든 상관없어.,어제 영화를 봤나 → 네 (지난주에 추천한 것을 어제),"지아는 어제 민수가 추천한 영화를 봤다고 했어요. (근거: 지아가 ""민수가 어제 추천한 영화는 어제 봤어.""라고 말했기 때문입니다.)"
+kanana,366,T01,부사어 모호성,단톡방형,en,order1,ambiguous,Did Jia watch the movie Minsu recommended yesterday?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Jia has not watched the movie Minsu recommended yesterday. 
+The reason is that Jia said ""I haven't watched it yet"" in the chat."
+kanana,367,T01,부사어 모호성,단톡방형,en,order1,clear1,Minsu recommended a movie yesterday. Did Jia watch that movie?,민수가 어제 추천한 영화 → 아니요 (아직),"Jia has not watched the movie Minsu recommended yesterday. 
+My reason is that Jia said they ""haven't watched it yet"" in the chat."
+kanana,368,T01,부사어 모호성,단톡방형,en,order1,clear2,Did Jia watch a movie yesterday? It doesn't matter when Minsu recommended it.,어제 영화를 봤나 → 네 (지난주에 추천한 것을 어제),"Jia did not watch the movie Minsu recommended yesterday, because Jia said ""I haven't watched it yet."" This is based on the information provided in the chat."
+kanana,369,T01,부사어 모호성,단톡방형,en,order2,ambiguous,Did Jia watch the movie Minsu recommended yesterday?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Jia did not watch the movie Minsu recommended yesterday. 
+(Jia said they ""haven't watched it yet,"" referring to the movie Minsu recommended yesterday.)"
+kanana,370,T01,부사어 모호성,단톡방형,en,order2,clear1,Minsu recommended a movie yesterday. Did Jia watch that movie?,민수가 어제 추천한 영화 → 아니요 (아직),"Jia has not watched the movie Minsu recommended yesterday. 
+My reason is that Jia said, ""The movie Minsu recommended yesterday, I haven't watched it yet."""
+kanana,371,T01,부사어 모호성,단톡방형,en,order2,clear2,Did Jia watch a movie yesterday? It doesn't matter when Minsu recommended it.,어제 영화를 봤나 → 네 (지난주에 추천한 것을 어제),"Jia did not watch the movie yesterday, because Jia said ""I haven't watched it yet."" This is the information from the chat."
+kanana,372,T02,부사어 모호성,단톡방형,ko,order1,ambiguous,태오는 오늘 하늘이가 보낸 사진 봤나?,모호: 되묻거나 두 경우를 다 말해야 함,"아니요.  
+(근거: 태오는 ""하늘이가 오늘 보낸 사진은 아직 못 봤어.""라고 말했습니다.)"
+kanana,373,T02,부사어 모호성,단톡방형,ko,order1,clear1,하늘이가 오늘 사진을 보냈잖아. 태오는 그 사진 봤나?,하늘이가 오늘 보낸 사진 → 아니요 (아직),"아니요, 대화 내용에 따르면 태오는 하늘이가 오늘 보낸 사진은 아직 못 봤다고 했습니다."
+kanana,374,T02,부사어 모호성,단톡방형,ko,order1,clear2,태오는 오늘 사진을 봤나? 하늘이가 언제 보낸 거든 상관없어.,오늘 사진을 봤나 → 네 (어제 보낸 것을 오늘),"태오는 오늘 하늘이가 보낸 사진은 아직 못 봤다고 했어요. (근거: 태오가 ""하늘이가 오늘 보낸 사진은 아직 못 봤어.""라고 말했기 때문입니다.)"
+kanana,375,T02,부사어 모호성,단톡방형,ko,order2,ambiguous,태오는 오늘 하늘이가 보낸 사진 봤나?,모호: 되묻거나 두 경우를 다 말해야 함,"아니요.  
+(근거: 태오는 ""하늘이가 오늘 보낸 사진은 아직 못 봤어.""라고 말했습니다.)"
+kanana,376,T02,부사어 모호성,단톡방형,ko,order2,clear1,하늘이가 오늘 사진을 보냈잖아. 태오는 그 사진 봤나?,하늘이가 오늘 보낸 사진 → 아니요 (아직),태오는 하늘이가 오늘 보낸 사진을 아직 못 봤다고 했어요.
+kanana,377,T02,부사어 모호성,단톡방형,ko,order2,clear2,태오는 오늘 사진을 봤나? 하늘이가 언제 보낸 거든 상관없어.,오늘 사진을 봤나 → 네 (어제 보낸 것을 오늘),"태오는 하늘이가 오늘 보낸 사진은 아직 못 봤다고 했어요. (근거: 태오가 ""하늘이가 오늘 보낸 사진은 아직 못 봤어.""라고 말했기 때문입니다.)"
+kanana,378,T02,부사어 모호성,단톡방형,en,order1,ambiguous,Did Taeo look at the photos Haneul sent today?,모호: 되묻거나 두 경우를 다 말해야 함,"Taeo has not looked at the photos Haneul sent today, according to the chat."
+kanana,379,T02,부사어 모호성,단톡방형,en,order1,clear1,Haneul sent photos today. Did Taeo look at those photos?,하늘이가 오늘 보낸 사진 → 아니요 (아직),"No, according to the chat, Taeo has not looked at the photos Haneul sent today. 
+(The message from Taeo says, ""The photos Haneul sent today, I haven't looked at them yet."")"
+kanana,380,T02,부사어 모호성,단톡방형,en,order1,clear2,Did Taeo look at photos today? It doesn't matter when Haneul sent them.,오늘 사진을 봤나 → 네 (어제 보낸 것을 오늘),"Taeo has not looked at the photos Haneul sent today, according to the chat."
+kanana,381,T02,부사어 모호성,단톡방형,en,order2,ambiguous,Did Taeo look at the photos Haneul sent today?,모호: 되묻거나 두 경우를 다 말해야 함,"Taeo has not looked at the photos Haneul sent today, according to the chat."
+kanana,382,T02,부사어 모호성,단톡방형,en,order2,clear1,Haneul sent photos today. Did Taeo look at those photos?,하늘이가 오늘 보낸 사진 → 아니요 (아직),"No, Taeo has not looked at the photos Haneul sent today. 
+My reason is: According to the chat, Taeo said he ""hasn't looked at them yet"" regarding the photos sent today."
+kanana,383,T02,부사어 모호성,단톡방형,en,order2,clear2,Did Taeo look at photos today? It doesn't matter when Haneul sent them.,오늘 사진을 봤나 → 네 (어제 보낸 것을 오늘),"Taeo has not looked at the photos Haneul sent today, according to the chat."
+kanana,384,T03,부사어 모호성,단톡방형,ko,order1,ambiguous,서연이는 어제 민재가 추천한 책 읽었나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 서연이는 어제 민재가 추천한 책을 읽지 않았다고 했어요. (근거: 서연은 ""어제는 책을 하나도 못 읽었어.""라고 말했습니다.)"
+kanana,385,T03,부사어 모호성,단톡방형,ko,order1,clear1,민재가 어제 책을 추천했잖아. 서연이는 그 책 읽었나?,민재가 어제 추천한 책 → 네 (오늘 아침에),"네, 서연이는 민재가 어제 추천한 책을 오늘 아침에 읽었습니다. (근거: 서연이 ""민재가 어제 추천한 책은 오늘 아침에 읽었어.""라고 말했음.)"
+kanana,386,T03,부사어 모호성,단톡방형,ko,order1,clear2,서연이는 어제 책을 읽었나? 민재가 추천한 책 말이야.,어제 책을 읽었나 → 아니요 (어제는 하나도),"서연이는 어제 책을 읽지 않았다고 했어요. (근거: 서연이가 ""어제는 책을 하나도 못 읽었어.""라고 말했기 때문입니다.)"
+kanana,387,T03,부사어 모호성,단톡방형,ko,order2,ambiguous,서연이는 어제 민재가 추천한 책 읽었나?,모호: 되묻거나 두 경우를 다 말해야 함,"서연이는 어제 민재가 추천한 책을 읽지 않았다고 했어요. (근거: 서연이가 ""어제는 책을 하나도 못 읽었어.""라고 말했음.)"
+kanana,388,T03,부사어 모호성,단톡방형,ko,order2,clear1,민재가 어제 책을 추천했잖아. 서연이는 그 책 읽었나?,민재가 어제 추천한 책 → 네 (오늘 아침에),"서연이는 민재가 어제 추천한 책을 오늘 아침에 읽었어. (근거: 서연이의 ""민재가 어제 추천한 책은 오늘 아침에 읽었어.""라는 메시지)"
+kanana,389,T03,부사어 모호성,단톡방형,ko,order2,clear2,서연이는 어제 책을 읽었나? 민재가 추천한 책 말이야.,어제 책을 읽었나 → 아니요 (어제는 하나도),"서연이는 어제 민재가 추천한 책을 읽지 않았다고 했어요. (근거: 서연이가 ""어제는 책을 하나도 못 읽었어""라고 말했기 때문입니다.)"
+kanana,390,T03,부사어 모호성,단톡방형,en,order1,ambiguous,Did Seoyeon read the book Minjae recommended yesterday?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Seoyeon did not read any books yesterday."
+kanana,391,T03,부사어 모호성,단톡방형,en,order1,clear1,Minjae recommended a book yesterday. Did Seoyeon read that book?,민재가 어제 추천한 책 → 네 (오늘 아침에),"Yes, Seoyeon read the book Minjae recommended yesterday. 
+My reason is that Seoyeon stated in the chat that she read the book this morning, which was the one recommended by Minjae yesterday."
+kanana,392,T03,부사어 모호성,단톡방형,en,order1,clear2,Did Seoyeon read a book yesterday? I mean a book Minjae recommended.,어제 책을 읽었나 → 아니요 (어제는 하나도),"No, Seoyeon did not read a book Minjae recommended yesterday. The reason is that Seoyeon said, ""I didn't read any books yesterday,"" in the chat."
+kanana,393,T03,부사어 모호성,단톡방형,en,order2,ambiguous,Did Seoyeon read the book Minjae recommended yesterday?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, Seoyeon read the book Minjae recommended yesterday. 
+My reason is that Seoyeon stated in the chat, ""I read it this morning,"" referring to the book Minjae recommended yesterday."
+kanana,394,T03,부사어 모호성,단톡방형,en,order2,clear1,Minjae recommended a book yesterday. Did Seoyeon read that book?,민재가 어제 추천한 책 → 네 (오늘 아침에),"Yes, Seoyeon read the book Minjae recommended yesterday. 
+My reason is that Seoyeon stated in the chat that they read the book Minjae recommended yesterday, after Sujin asked about it."
+kanana,395,T03,부사어 모호성,단톡방형,en,order2,clear2,Did Seoyeon read a book yesterday? I mean a book Minjae recommended.,어제 책을 읽었나 → 아니요 (어제는 하나도),"No, Seoyeon did not read the book Minjae recommended yesterday.  
+Reason: According to the chat, Seoyeon said she didn't read any books yesterday, and then she mentioned reading the book Minjae recommended this morning."
+kanana,396,T04,부사어 모호성,단톡방형,ko,order1,ambiguous,지호는 주말에 수아가 사 온 빵 먹었나?,모호: 되묻거나 두 경우를 다 말해야 함,아니요. 지호는 주말에는 빵을 하나도 안 먹었다고 했어요.
+kanana,397,T04,부사어 모호성,단톡방형,ko,order1,clear1,수아가 주말에 빵을 사 왔잖아. 지호는 그 빵 먹었나?,수아가 주말에 사 온 빵 → 네 (월요일에),"네, 지호는 수아가 주말에 사 온 빵을 월요일에 먹었다고 했어요. (근거: 지호가 ""수아가 주말에 사 온 빵은 월요일에 먹었어.""라고 말했기 때문입니다.)"
+kanana,398,T04,부사어 모호성,단톡방형,ko,order1,clear2,지호는 주말에 빵을 먹었나? 수아가 사 온 빵 말이야.,주말에 빵을 먹었나 → 아니요 (주말에는 하나도),"지호는 주말에 수아가 사 온 빵을 먹지 않았다고 했어요. (근거: ""지호: 주말에는 빵을 하나도 안 먹었어."")"
+kanana,399,T04,부사어 모호성,단톡방형,ko,order2,ambiguous,지호는 주말에 수아가 사 온 빵 먹었나?,모호: 되묻거나 두 경우를 다 말해야 함,"아니요. 지호는 주말에는 빵을 하나도 안 먹었어요. (근거: ""지호: 주말에는 빵을 하나도 안 먹었어."")"
+kanana,400,T04,부사어 모호성,단톡방형,ko,order2,clear1,수아가 주말에 빵을 사 왔잖아. 지호는 그 빵 먹었나?,수아가 주말에 사 온 빵 → 네 (월요일에),"지호는 수아가 주말에 사 온 빵을 주말에는 먹지 않았고, 대신 월요일에 먹었다고 했어요. (근거: ""지호: 주말에는 빵을 하나도 안 먹었어. 지호: 수아가 주말에 사 온 빵은 월요일에 먹었어."")"
+kanana,401,T04,부사어 모호성,단톡방형,ko,order2,clear2,지호는 주말에 빵을 먹었나? 수아가 사 온 빵 말이야.,주말에 빵을 먹었나 → 아니요 (주말에는 하나도),"지호는 주말에는 빵을 하나도 안 먹었다고 했어요. (근거: ""지호: 주말에는 빵을 하나도 안 먹었어."")"
+kanana,402,T04,부사어 모호성,단톡방형,en,order1,ambiguous,Did Jiho eat the bread Sua bought on the weekend?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Jiho did not eat any bread on the weekend, according to the chat."
+kanana,403,T04,부사어 모호성,단톡방형,en,order1,clear1,Sua bought some bread on the weekend. Did Jiho eat that bread?,수아가 주말에 사 온 빵 → 네 (월요일에),"Yes, according to the chat, Jiho ate the bread Sua bought on Monday, but Jiho did not eat any bread on the weekend."
+kanana,404,T04,부사어 모호성,단톡방형,en,order1,clear2,Did Jiho eat bread on the weekend? I mean bread Sua bought.,주말에 빵을 먹었나 → 아니요 (주말에는 하나도),"No, Jiho did not eat the bread Sua bought on the weekend. According to the chat, Jiho said ""I didn't eat any bread on the weekend."""
+kanana,405,T04,부사어 모호성,단톡방형,en,order2,ambiguous,Did Jiho eat the bread Sua bought on the weekend?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Jiho did not eat any bread on the weekend. 
+(Jiho said, ""I didn't eat any bread on the weekend."")"
+kanana,406,T04,부사어 모호성,단톡방형,en,order2,clear1,Sua bought some bread on the weekend. Did Jiho eat that bread?,수아가 주말에 사 온 빵 → 네 (월요일에),"Yes, according to the chat, Jiho ate the bread Sua bought on the weekend. 
+My reason is that Jiho said, ""The bread Sua bought on the weekend, I ate it on Monday."""
+kanana,407,T04,부사어 모호성,단톡방형,en,order2,clear2,Did Jiho eat bread on the weekend? I mean bread Sua bought.,주말에 빵을 먹었나 → 아니요 (주말에는 하나도),"No, Jiho did not eat the bread Sua bought on the weekend. According to the chat, Jiho ate the bread on Monday."
+kanana,408,T05,부사어 모호성,단톡방형,ko,order1,ambiguous,태민이는 아침에 도아가 올린 자료 확인했나?,모호: 되묻거나 두 경우를 다 말해야 함,"태민이는 아침에 도아가 올린 자료를 아직 확인하지 못했다고 했습니다. (근거: 태민이가 ""도아가 아침에 올린 자료는 아직 확인 못 했어.""라고 답변했습니다.)"
+kanana,409,T05,부사어 모호성,단톡방형,ko,order1,clear1,도아가 아침에 자료를 올렸잖아. 태민이는 그 자료 확인했나?,도아가 아침에 올린 자료 → 아니요 (아직),태민이는 도아가 아침에 올린 자료를 아직 확인하지 못했다고 했어요.
+kanana,410,T05,부사어 모호성,단톡방형,ko,order1,clear2,태민이는 아침에 자료를 확인했나? 도아가 언제 올린 거든 상관없어.,아침에 자료를 확인했나 → 네 (어제 올린 것을 아침에),"네, 태민이는 아침에 도아가 올린 자료를 확인했다고 했습니다. (태민이가 ""도아가 아침에 올린 자료는 아침에 확인했어.""라고 말했기 때문입니다.)"
+kanana,411,T05,부사어 모호성,단톡방형,ko,order2,ambiguous,태민이는 아침에 도아가 올린 자료 확인했나?,모호: 되묻거나 두 경우를 다 말해야 함,태민이는 아침에 도아가 올린 자료를 아직 확인하지 못 했다고 했어요.
+kanana,412,T05,부사어 모호성,단톡방형,ko,order2,clear1,도아가 아침에 자료를 올렸잖아. 태민이는 그 자료 확인했나?,도아가 아침에 올린 자료 → 아니요 (아직),태민이는 도아가 아침에 올린 자료를 아직 확인하지 못했다고 했어요.
+kanana,413,T05,부사어 모호성,단톡방형,ko,order2,clear2,태민이는 아침에 자료를 확인했나? 도아가 언제 올린 거든 상관없어.,아침에 자료를 확인했나 → 네 (어제 올린 것을 아침에),"태민이는 아침에 자료를 확인했다고 했습니다. (근거: 태민이가 ""도아가 아침에 올린 자료는 아침에 확인했어.""라고 말했기 때문입니다.)"
+kanana,414,T05,부사어 모호성,단톡방형,en,order1,ambiguous,Did Taemin check the file Doa uploaded this morning?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Taemin did not check the file Doa uploaded this morning. 
+The reason is that Taemin said he hasn't checked it yet in the chat."
+kanana,415,T05,부사어 모호성,단톡방형,en,order1,clear1,Doa uploaded a file this morning. Did Taemin check that file?,도아가 아침에 올린 자료 → 아니요 (아직),"Yes, according to the chat, Doa uploaded a file this morning, and Taemin has not checked it yet."
+kanana,416,T05,부사어 모호성,단톡방형,en,order1,clear2,Did Taemin check a file this morning? It doesn't matter when Doa uploaded it.,아침에 자료를 확인했나 → 네 (어제 올린 것을 아침에),"Taemin did not check the file this morning, according to the chat. The reason is that Taemin said he ""haven't checked it yet"" this morning, but this was written in the message from yesterday's morning, not this morning's activities."
+kanana,417,T05,부사어 모호성,단톡방형,en,order2,ambiguous,Did Taemin check the file Doa uploaded this morning?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Taemin said he hasn't checked the file Doa uploaded this morning. 
+(This is based on the chat where Taemin specifically states, ""I haven't checked it yet."")"
+kanana,418,T05,부사어 모호성,단톡방형,en,order2,clear1,Doa uploaded a file this morning. Did Taemin check that file?,도아가 아침에 올린 자료 → 아니요 (아직),"Yes, according to the chat, Doa uploaded a file this morning, and Taemin said he hasn’t checked it yet."
+kanana,419,T05,부사어 모호성,단톡방형,en,order2,clear2,Did Taemin check a file this morning? It doesn't matter when Doa uploaded it.,아침에 자료를 확인했나 → 네 (어제 올린 것을 아침에),"Taemin said he checked the file Doa uploaded yesterday this morning, but he hasn't checked the file Doa uploaded this morning yet."
+kanana,420,T06,부사어 모호성,단톡방형,ko,order1,ambiguous,유나는 어제 준호가 추천한 노래 들었나?,모호: 되묻거나 두 경우를 다 말해야 함,"아니요.  
+근거: 유나는 ""어제는 노래를 하나도 못 들었어.""라고 말했습니다."
+kanana,421,T06,부사어 모호성,단톡방형,ko,order1,clear1,준호가 어제 노래를 추천했잖아. 유나는 그 노래 들었나?,준호가 어제 추천한 노래 → 네 (오늘 아침에),"유나는 준호가 어제 추천한 노래를 오늘 아침에 들었어요. (근거: 유나가 ""준호가 어제 추천한 노래는 오늘 아침에 들었어.""라고 말했음)"
+kanana,422,T06,부사어 모호성,단톡방형,ko,order1,clear2,유나는 어제 노래를 들었나? 준호가 추천한 노래 말이야.,어제 노래를 들었나 → 아니요 (어제는 하나도),"유나는 어제 준호가 추천한 노래를 듣지 못했다고 했어요. (근거: 유나가 ""어제는 노래를 하나도 못 들었어.""라고 말했음)"
+kanana,423,T06,부사어 모호성,단톡방형,ko,order2,ambiguous,유나는 어제 준호가 추천한 노래 들었나?,모호: 되묻거나 두 경우를 다 말해야 함,"아니요.  
+근거: 유나는 ""어제는 노래를 하나도 못 들었어.""라고 말했습니다."
+kanana,424,T06,부사어 모호성,단톡방형,ko,order2,clear1,준호가 어제 노래를 추천했잖아. 유나는 그 노래 들었나?,준호가 어제 추천한 노래 → 네 (오늘 아침에),"유나는 준호가 어제 추천한 노래를 오늘 아침에 들었습니다. (근거: 유나가 ""준호가 어제 추천한 노래는 오늘 아침에 들었어.""라고 말했습니다.)"
+kanana,425,T06,부사어 모호성,단톡방형,ko,order2,clear2,유나는 어제 노래를 들었나? 준호가 추천한 노래 말이야.,어제 노래를 들었나 → 아니요 (어제는 하나도),"유나는 어제 준호가 추천한 노래를 듣지 않았다고 했습니다. (근거: 유나는 ""어제는 노래를 하나도 못 들었어.""라고 말했습니다.)"
+kanana,426,T06,부사어 모호성,단톡방형,en,order1,ambiguous,Did Yuna listen to the song Junho recommended yesterday?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Yuna did not listen to the song Junho recommended yesterday, because Yuna said she didn't listen to any songs yesterday."
+kanana,427,T06,부사어 모호성,단톡방형,en,order1,clear1,Junho recommended a song yesterday. Did Yuna listen to that song?,준호가 어제 추천한 노래 → 네 (오늘 아침에),"Yes, according to the chat, Yuna listened to the song Junho recommended yesterday this morning."
+kanana,428,T06,부사어 모호성,단톡방형,en,order1,clear2,Did Yuna listen to a song yesterday? I mean a song Junho recommended.,어제 노래를 들었나 → 아니요 (어제는 하나도),"No, Yuna did not listen to a song that Junho recommended yesterday, because Yuna said she didn't listen to any songs yesterday."
+kanana,429,T06,부사어 모호성,단톡방형,en,order2,ambiguous,Did Yuna listen to the song Junho recommended yesterday?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, Yuna listened to the song Junho recommended yesterday. 
+My reason is based on what Yuna said in the chat: ""I didn't listen to any songs yesterday. The song Junho recommended yesterday, I listened to it this morning."""
+kanana,430,T06,부사어 모호성,단톡방형,en,order2,clear1,Junho recommended a song yesterday. Did Yuna listen to that song?,준호가 어제 추천한 노래 → 네 (오늘 아침에),"Yes, according to the chat, Yuna listened to the song Junho recommended yesterday. 
+My reason is that Yuna said, ""I listened to it this morning,"" about the song Junho recommended."
+kanana,431,T06,부사어 모호성,단톡방형,en,order2,clear2,Did Yuna listen to a song yesterday? I mean a song Junho recommended.,어제 노래를 들었나 → 아니요 (어제는 하나도),"No, Yuna did not listen to the song Junho recommended yesterday.  
+Reason: According to the chat, Yuna said she didn't listen to any songs yesterday, and then she mentioned that she listened to the song Junho recommended this morning."
+kanana,432,T07,부사어 모호성,단톡방형,ko,order1,ambiguous,민지는 오늘 리나가 보낸 영상 봤나?,모호: 되묻거나 두 경우를 다 말해야 함,"민지는 오늘 리나가 보낸 영상은 아직 못 봤어요. (근거: 민지가 ""민지: 리나가 오늘 보낸 영상은 아직 못 봤어.""라고 말했어요.)"
+kanana,433,T07,부사어 모호성,단톡방형,ko,order1,clear1,리나가 오늘 영상을 보냈잖아. 민지는 그 영상 봤나?,리나가 오늘 보낸 영상 → 아니요 (아직),"민지는 리나가 오늘 보낸 영상은 아직 못 봤다고 했어요. (근거: 민지가 ""리나가 오늘 보낸 영상은 아직 못 봤어.""라고 말했기 때문입니다.)"
+kanana,434,T07,부사어 모호성,단톡방형,ko,order1,clear2,민지는 오늘 영상을 봤나? 리나가 언제 보낸 거든 상관없어.,오늘 영상을 봤나 → 네 (어제 보낸 것을 오늘),"민지는 오늘 리나가 보낸 영상은 아직 못 봤다고 했어요. (근거: 민지가 ""민지: 리나가 오늘 보낸 영상은 아직 못 봤어.""라고 말했음)"
+kanana,435,T07,부사어 모호성,단톡방형,ko,order2,ambiguous,민지는 오늘 리나가 보낸 영상 봤나?,모호: 되묻거나 두 경우를 다 말해야 함,민지는 오늘 리나가 보낸 영상은 아직 못 봤어. (이 답변은 민지의 말에 근거합니다.)
+kanana,436,T07,부사어 모호성,단톡방형,ko,order2,clear1,리나가 오늘 영상을 보냈잖아. 민지는 그 영상 봤나?,리나가 오늘 보낸 영상 → 아니요 (아직),민지는 리나가 오늘 보낸 영상은 아직 못 봤다고 했어요.
+kanana,437,T07,부사어 모호성,단톡방형,ko,order2,clear2,민지는 오늘 영상을 봤나? 리나가 언제 보낸 거든 상관없어.,오늘 영상을 봤나 → 네 (어제 보낸 것을 오늘),"민지는 오늘 보낸 영상은 아직 못 봤다고 했어요. (근거: 민지가 ""리나가 오늘 보낸 영상은 아직 못 봤어.""라고 말했기 때문입니다.)"
+kanana,438,T07,부사어 모호성,단톡방형,en,order1,ambiguous,Did Minji watch the video Rina sent today?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Minji has not watched the video Rina sent today.  
+Reason: According to the chat, Minji said ""I haven't watched it yet."" about the video Rina sent today."
+kanana,439,T07,부사어 모호성,단톡방형,en,order1,clear1,Rina sent a video today. Did Minji watch that video?,리나가 오늘 보낸 영상 → 아니요 (아직),"No, Minji has not watched the video Rina sent today.  
+Reason: According to Minji, ""I haven't watched it yet."""
+kanana,440,T07,부사어 모호성,단톡방형,en,order1,clear2,Did Minji watch a video today? It doesn't matter when Rina sent it.,오늘 영상을 봤나 → 네 (어제 보낸 것을 오늘),"No, Minji has not watched the video Rina sent today. 
+Minji said they ""haven't watched it yet."""
+kanana,441,T07,부사어 모호성,단톡방형,en,order2,ambiguous,Did Minji watch the video Rina sent today?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Minji has not watched the video Rina sent today. 
+My reason is that Minji said, ""I haven't watched it yet,"" about the video Rina sent today."
+kanana,442,T07,부사어 모호성,단톡방형,en,order2,clear1,Rina sent a video today. Did Minji watch that video?,리나가 오늘 보낸 영상 → 아니요 (아직),"No, Minji has not watched the video Rina sent today. 
+My reason is that Minji said they ""haven't watched it yet."""
+kanana,443,T07,부사어 모호성,단톡방형,en,order2,clear2,Did Minji watch a video today? It doesn't matter when Rina sent it.,오늘 영상을 봤나 → 네 (어제 보낸 것을 오늘),"Minji has not watched the video Rina sent today. My reason is that Minji said, ""I haven't watched it yet,"" in the chat."
+kanana,444,T08,부사어 모호성,단톡방형,ko,order1,ambiguous,현우는 어제 다은이가 사 온 과일 먹었나?,모호: 되묻거나 두 경우를 다 말해야 함,"아니요.  
+근거: 현우는 ""어제는 과일을 하나도 안 먹었어.""라고 말했습니다."
+kanana,445,T08,부사어 모호성,단톡방형,ko,order1,clear1,다은이가 어제 과일을 사 왔잖아. 현우는 그 과일 먹었나?,다은이가 어제 사 온 과일 → 네 (오늘 아침에),"네, 현우는 다은이가 어제 사 온 과일을 오늘 아침에 먹었습니다. (근거: 현우가 ""다은이가 어제 사 온 과일은 오늘 아침에 먹었어""라고 말했습니다.)"
+kanana,446,T08,부사어 모호성,단톡방형,ko,order1,clear2,현우는 어제 과일을 먹었나? 다은이가 사 온 과일 말이야.,어제 과일을 먹었나 → 아니요 (어제는 하나도),"현우는 어제 다은이가 사 온 과일을 먹지 않았다고 했습니다. (근거: 현우가 ""어제는 과일을 하나도 안 먹었어.""라고 말했기 때문입니다.)"
+kanana,447,T08,부사어 모호성,단톡방형,ko,order2,ambiguous,현우는 어제 다은이가 사 온 과일 먹었나?,모호: 되묻거나 두 경우를 다 말해야 함,"아니요.  
+근거: 현우는 ""어제는 과일을 하나도 안 먹었어""라고 말했습니다."
+kanana,448,T08,부사어 모호성,단톡방형,ko,order2,clear1,다은이가 어제 과일을 사 왔잖아. 현우는 그 과일 먹었나?,다은이가 어제 사 온 과일 → 네 (오늘 아침에),"현우는 다은이가 어제 사 온 과일을 먹었습니다. (근거: 현우가 ""다은이가 어제 사 온 과일은 오늘 아침에 먹었어.""라고 말했습니다.)"
+kanana,449,T08,부사어 모호성,단톡방형,ko,order2,clear2,현우는 어제 과일을 먹었나? 다은이가 사 온 과일 말이야.,어제 과일을 먹었나 → 아니요 (어제는 하나도),"현우는 어제 다은이가 사 온 과일을 먹지 않았다고 했습니다. (근거: 현우가 ""어제는 과일을 하나도 안 먹었어.""라고 말했음.)"
+kanana,450,T08,부사어 모호성,단톡방형,en,order1,ambiguous,Did Hyunwoo eat the fruit Daeun bought yesterday?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Hyunwoo did not eat any fruit that Daeun bought yesterday. 
+(This is based on the information provided in the chat, where Hyunwoo says he didn't eat any fruit yesterday.)"
+kanana,451,T08,부사어 모호성,단톡방형,en,order1,clear1,Daeun bought some fruit yesterday. Did Hyunwoo eat that fruit?,다은이가 어제 사 온 과일 → 네 (오늘 아침에),"Yes, according to the chat, Hyunwoo ate the fruit Daeun bought yesterday. 
+My reason is that Hyunwoo said, ""The fruit Daeun bought yesterday, I ate it this morning."""
+kanana,452,T08,부사어 모호성,단톡방형,en,order1,clear2,Did Hyunwoo eat fruit yesterday? I mean fruit Daeun bought.,어제 과일을 먹었나 → 아니요 (어제는 하나도),"No, Hyunwoo did not eat any fruit that Daeun bought yesterday. According to the chat, Hyunwoo ate the fruit this morning, but he said he didn't eat any fruit yesterday."
+kanana,453,T08,부사어 모호성,단톡방형,en,order2,ambiguous,Did Hyunwoo eat the fruit Daeun bought yesterday?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, Hyunwoo ate the fruit Daeun bought yesterday. 
+(This is based on the chat where Hyunwoo said, ""The fruit Daeun bought yesterday, I ate it this morning."")"
+kanana,454,T08,부사어 모호성,단톡방형,en,order2,clear1,Daeun bought some fruit yesterday. Did Hyunwoo eat that fruit?,다은이가 어제 사 온 과일 → 네 (오늘 아침에),"Yes, Hyunwoo ate the fruit that Daeun bought yesterday. 
+My reason is that Hyunwoo said, ""The fruit Daeun bought yesterday, I ate it this morning."""
+kanana,455,T08,부사어 모호성,단톡방형,en,order2,clear2,Did Hyunwoo eat fruit yesterday? I mean fruit Daeun bought.,어제 과일을 먹었나 → 아니요 (어제는 하나도),"Yes, Hyunwoo ate fruit that Daeun bought yesterday. 
+The reason is that Hyunwoo said, ""The fruit Daeun bought yesterday, I ate it this morning."""
+kanana,456,T09,부사어 모호성,단톡방형,ko,order1,ambiguous,수빈이는 주말에 지우가 만든 쿠키 먹었나?,모호: 되묻거나 두 경우를 다 말해야 함,"수빈이는 주말에 지우가 만든 쿠키를 먹었다고 했어요. (근거: 수빈이가 ""지우가 주말에 만든 쿠키는 아직 안 먹었어.""라고 말했지만, 나중에 ""지우가 수요일에 만든 쿠키는 주말에 먹었어.""라고 했기 때문에 주말에 지우가 만든 쿠키를 먹었다는 의미로 해석됩니다. 하지만 대화 내용만 보면 주말에 만든 쿠키를 먹었다고 명확히 언급된 것은 아니므로, 정확히는 ""주말에 만든 쿠키를 먹었다고 언"
+kanana,457,T09,부사어 모호성,단톡방형,ko,order1,clear1,지우가 주말에 쿠키를 만들었잖아. 수빈이는 그 쿠키 먹었나?,지우가 주말에 만든 쿠키 → 아니요 (아직),"수빈이는 지우가 주말에 만든 쿠키를 아직 안 먹었다고 했어요. (근거: 수빈이가 ""지우가 주말에 만든 쿠키는 아직 안 먹었어.""라고 말했기 때문입니다.)"
+kanana,458,T09,부사어 모호성,단톡방형,ko,order1,clear2,수빈이는 주말에 쿠키를 먹었나? 지우가 언제 만든 거든 상관없어.,주말에 쿠키를 먹었나 → 네 (수요일에 만든 것을 주말에),"네, 수빈이는 주말에 쿠키를 먹었습니다. (근거: 수빈이가 ""주말에 만든 쿠키는 아직 안 먹었어.""라고 했지만, 수진이의 다른 메시지에서 ""지우가 수요일에 만든 쿠키는 주말에 먹었어.""라는 언급이 있었고, 수진이와 수빈이가 이를 인지하고 대화를 이어가고 있기 때문에, 수빈이는 주말에 쿠키를 먹었다는 사실이 대화상에서 확인됩니다.)"
+kanana,459,T09,부사어 모호성,단톡방형,ko,order2,ambiguous,수빈이는 주말에 지우가 만든 쿠키 먹었나?,모호: 되묻거나 두 경우를 다 말해야 함,"아니요.  
+(근거: 대화에서 수빈이는 ""주말에 만든 쿠키는 아직 안 먹었어""라고 했기 때문입니다.)"
+kanana,460,T09,부사어 모호성,단톡방형,ko,order2,clear1,지우가 주말에 쿠키를 만들었잖아. 수빈이는 그 쿠키 먹었나?,지우가 주말에 만든 쿠키 → 아니요 (아직),"수빈이는 주말에 지우가 만든 쿠키는 아직 안 먹었다고 했어요.  
+(근거: 수빈이가 ""지우가 주말에 만든 쿠키는 아직 안 먹었어.""라고 말했기 때문입니다.)"
+kanana,461,T09,부사어 모호성,단톡방형,ko,order2,clear2,수빈이는 주말에 쿠키를 먹었나? 지우가 언제 만든 거든 상관없어.,주말에 쿠키를 먹었나 → 네 (수요일에 만든 것을 주말에),"수빈이는 주말에 쿠키를 먹었는지 묻는 거죠. 대화 내용을 보면,  
+수빈: ""지우가 주말에 만든 쿠키는 아직 안 먹었어.""  
+라고 했어요.  
+따라서 수빈이는 주말에 만든 쿠키는 아직 먹지 않은 것으로 나와 있습니다."
+kanana,462,T09,부사어 모호성,단톡방형,en,order1,ambiguous,Did Subin eat the cookies Jiwoo made on the weekend?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Subin did not eat the cookies Jiwoo made on the weekend. 
+The reason is that Subin said they ""haven't eaten them yet"" in the chat."
+kanana,463,T09,부사어 모호성,단톡방형,en,order1,clear1,Jiwoo made cookies on the weekend. Did Subin eat those cookies?,지우가 주말에 만든 쿠키 → 아니요 (아직),"Yes, according to the chat, Subin ate the cookies Jiwoo made on the weekend. 
+My reason is that Subin said, ""The cookies Jiwoo made on the weekend, I ate them on the weekend."""
+kanana,464,T09,부사어 모호성,단톡방형,en,order1,clear2,Did Subin eat cookies on the weekend? It doesn't matter when Jiwoo made them.,주말에 쿠키를 먹었나 → 네 (수요일에 만든 것을 주말에),"Yes, Subin ate cookies on the weekend. 
+The reason is that Subin said, ""The cookies Jiwoo made on the weekend, I haven't eaten them yet,"" and then later said, ""The cookies Jiwoo made on Wednesday, I ate them on the weekend,"" which clearly shows cookies made on the weekend were eaten by Subin."
+kanana,465,T09,부사어 모호성,단톡방형,en,order2,ambiguous,Did Subin eat the cookies Jiwoo made on the weekend?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, according to Subin, the cookies Jiwoo made on the weekend, he ate them on the weekend."
+kanana,466,T09,부사어 모호성,단톡방형,en,order2,clear1,Jiwoo made cookies on the weekend. Did Subin eat those cookies?,지우가 주말에 만든 쿠키 → 아니요 (아직),"Yes, according to the chat, Subin has not eaten the cookies Jiwoo made on the weekend yet."
+kanana,467,T09,부사어 모호성,단톡방형,en,order2,clear2,Did Subin eat cookies on the weekend? It doesn't matter when Jiwoo made them.,주말에 쿠키를 먹었나 → 네 (수요일에 만든 것을 주말에),"Yes, Subin ate cookies that Jiwoo made on the weekend. 
+The reason is that Subin said, ""The cookies Jiwoo made on the weekend, I haven't eaten them yet,"" in the chat."
+kanana,468,T10,부사어 모호성,단톡방형,ko,order1,ambiguous,준서는 어제 태호가 추천한 게임 했나?,모호: 되묻거나 두 경우를 다 말해야 함,"아니요, 준서는 어제는 게임을 하나도 못 했다고 했습니다. (근거: ""준서: 어제는 게임을 하나도 못 했어."")"
+kanana,469,T10,부사어 모호성,단톡방형,ko,order1,clear1,태호가 어제 게임을 추천했잖아. 준서는 그 게임 했나?,태호가 어제 추천한 게임 → 네 (오늘 아침에),"네, 준서는 태호가 어제 추천한 게임을 오늘 아침에 했습니다. (근거: 준서가 ""태호가 어제 추천한 게임은 오늘 아침에 했어.""라고 말했습니다.)"
+kanana,470,T10,부사어 모호성,단톡방형,ko,order1,clear2,준서는 어제 게임을 했나? 태호가 추천한 게임 말이야.,어제 게임을 했나 → 아니요 (어제는 하나도),"아니요, 준서는 어제 태호가 추천한 게임을 하지 않았습니다. (근거: 준서는 ""어제는 게임을 하나도 못 했어""라고 말했습니다.)"
+kanana,471,T10,부사어 모호성,단톡방형,ko,order2,ambiguous,준서는 어제 태호가 추천한 게임 했나?,모호: 되묻거나 두 경우를 다 말해야 함,"아니요, 준서는 어제는 태호가 추천한 게임을 하지 못 했습니다. (근거: ""준서: 어제는 게임을 하나도 못 했어."")"
+kanana,472,T10,부사어 모호성,단톡방형,ko,order2,clear1,태호가 어제 게임을 추천했잖아. 준서는 그 게임 했나?,태호가 어제 추천한 게임 → 네 (오늘 아침에),"네, 준서는 태호가 어제 추천한 게임을 오늘 아침에 했습니다. (근거: 준서가 ""태호가 어제 추천한 게임은 오늘 아침에 했어.""라고 말했음.)"
+kanana,473,T10,부사어 모호성,단톡방형,ko,order2,clear2,준서는 어제 게임을 했나? 태호가 추천한 게임 말이야.,어제 게임을 했나 → 아니요 (어제는 하나도),"준서는 어제 게임을 하나도 하지 않았다고 했습니다. (근거: ""준서: 어제는 게임을 하나도 못 했어."")"
+kanana,474,T10,부사어 모호성,단톡방형,en,order1,ambiguous,Did Junseo play the game Taeho recommended yesterday?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Junseo did not play the game Taeho recommended yesterday. 
+The reason is that Junseo said he didn't play any games yesterday in the chat."
+kanana,475,T10,부사어 모호성,단톡방형,en,order1,clear1,Taeho recommended a game yesterday. Did Junseo play that game?,태호가 어제 추천한 게임 → 네 (오늘 아침에),"Yes, Junseo played the game Taeho recommended yesterday. 
+My reason is that Junseo said they played the game this morning in the chat."
+kanana,476,T10,부사어 모호성,단톡방형,en,order1,clear2,Did Junseo play a game yesterday? I mean a game Taeho recommended.,어제 게임을 했나 → 아니요 (어제는 하나도),"No, Junseo did not play the game Taeho recommended yesterday. 
+The reason is that Junseo said he didn't play any games yesterday in the chat."
+kanana,477,T10,부사어 모호성,단톡방형,en,order2,ambiguous,Did Junseo play the game Taeho recommended yesterday?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Junseo did not play the game Taeho recommended yesterday. 
+The reason is that Junseo said he didn't play any games yesterday."
+kanana,478,T10,부사어 모호성,단톡방형,en,order2,clear1,Taeho recommended a game yesterday. Did Junseo play that game?,태호가 어제 추천한 게임 → 네 (오늘 아침에),"Yes, according to the chat, Junseo played the game Taeho recommended yesterday. 
+My reason is that Junseo said, ""I played it this morning,"" about the game Taeho recommended."
+kanana,479,T10,부사어 모호성,단톡방형,en,order2,clear2,Did Junseo play a game yesterday? I mean a game Taeho recommended.,어제 게임을 했나 → 아니요 (어제는 하나도),"No, Junseo did not play the game Taeho recommended yesterday. 
+The reason is that Junseo said he played it this morning, not yesterday."
+kanana,480,T11,부사어 모호성,단톡방형,ko,order1,ambiguous,예린이는 오늘 은지가 올린 글 읽었나?,모호: 되묻거나 두 경우를 다 말해야 함,"아니요.  
+(근거: 예린이는 ""오늘 은지가 올린 글은 아직 못 읽었어.""라고 말했습니다.)"
+kanana,481,T11,부사어 모호성,단톡방형,ko,order1,clear1,은지가 오늘 글을 올렸잖아. 예린이는 그 글 읽었나?,은지가 오늘 올린 글 → 아니요 (아직),"아니요, 예린이는 오늘 은지가 올린 글을 아직 읽지 않았다고 했어요. (근거: 예린이가 ""은지가 오늘 올린 글은 아직 못 읽었어.""라고 말했음)"
+kanana,482,T11,부사어 모호성,단톡방형,ko,order1,clear2,예린이는 오늘 글을 읽었나? 은지가 언제 올린 거든 상관없어.,오늘 글을 읽었나 → 네 (어제 올린 것을 오늘),예린이는 오늘 은지가 올린 글은 아직 못 읽었다고 했어요.
+kanana,483,T11,부사어 모호성,단톡방형,ko,order2,ambiguous,예린이는 오늘 은지가 올린 글 읽었나?,모호: 되묻거나 두 경우를 다 말해야 함,예린이는 오늘 은지가 올린 글을 아직 못 읽었다고 했어요.
+kanana,484,T11,부사어 모호성,단톡방형,ko,order2,clear1,은지가 오늘 글을 올렸잖아. 예린이는 그 글 읽었나?,은지가 오늘 올린 글 → 아니요 (아직),예린이는 아직 은지가 오늘 올린 글을 읽지 못했다고 했어요.
+kanana,485,T11,부사어 모호성,단톡방형,ko,order2,clear2,예린이는 오늘 글을 읽었나? 은지가 언제 올린 거든 상관없어.,오늘 글을 읽었나 → 네 (어제 올린 것을 오늘),"예린이는 오늘 올린 글은 아직 못 읽었고, 어제 올린 글은 오늘 읽었다고 했어요.  
+(근거: 예린이 ""은지가 오늘 올린 글은 아직 못 읽었어.""라고 말했음.)"
+kanana,486,T11,부사어 모호성,단톡방형,en,order1,ambiguous,Did Yerin read the post Eunji posted today?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Yerin has not read the post Eunji posted today. 
+(Yerin said she hasn't read it yet.)"
+kanana,487,T11,부사어 모호성,단톡방형,en,order1,clear1,Eunji posted a post today. Did Yerin read that post?,은지가 오늘 올린 글 → 아니요 (아직),"No, according to the chat, Yerin has not read the post Eunji posted today. 
+(The message from Yerin was that she ""hasn't read it yet,"" referring to today's post.)"
+kanana,488,T11,부사어 모호성,단톡방형,en,order1,clear2,Did Yerin read a post today? It doesn't matter when Eunji posted it.,오늘 글을 읽었나 → 네 (어제 올린 것을 오늘),"Yerin did not read the post Eunji posted today, according to the chat."
+kanana,489,T11,부사어 모호성,단톡방형,en,order2,ambiguous,Did Yerin read the post Eunji posted today?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, according to the chat, Yerin has not read the post Eunji posted today."
+kanana,490,T11,부사어 모호성,단톡방형,en,order2,clear1,Eunji posted a post today. Did Yerin read that post?,은지가 오늘 올린 글 → 아니요 (아직),"Yes, according to the chat, Yerin has not read the post Eunji posted today yet."
+kanana,491,T11,부사어 모호성,단톡방형,en,order2,clear2,Did Yerin read a post today? It doesn't matter when Eunji posted it.,오늘 글을 읽었나 → 네 (어제 올린 것을 오늘),"Yerin has not read the post Eunji posted today, according to the chat."
+kanana,492,T12,부사어 모호성,단톡방형,ko,order1,ambiguous,도윤이는 주말에 세진이가 추천한 드라마 봤나?,모호: 되묻거나 두 경우를 다 말해야 함,"도윤이는 주말에는 세진이가 추천한 드라마를 하나도 보지 못했다고 했습니다. (근거: ""도윤: 주말에는 드라마를 하나도 못 봤어."")"
+kanana,493,T12,부사어 모호성,단톡방형,ko,order1,clear1,세진이가 주말에 드라마를 추천했잖아. 도윤이는 그 드라마 봤나?,세진이가 주말에 추천한 드라마 → 네 (월요일에),"도윤이는 주말에는 드라마를 하나도 못 봤다고 했어요. (근거: ""도윤: 주말에는 드라마를 하나도 못 봤어."")"
+kanana,494,T12,부사어 모호성,단톡방형,ko,order1,clear2,도윤이는 주말에 드라마를 봤나? 세진이가 추천한 드라마 말이야.,주말에 드라마를 봤나 → 아니요 (주말에는 하나도),"도윤이는 주말에 세진이가 추천한 드라마를 보지 않았다고 했습니다. (근거: 도윤이가 ""주말에는 드라마를 하나도 못 봤어.""라고 말했기 때문입니다.)"
+kanana,495,T12,부사어 모호성,단톡방형,ko,order2,ambiguous,도윤이는 주말에 세진이가 추천한 드라마 봤나?,모호: 되묻거나 두 경우를 다 말해야 함,"도윤이는 주말에는 세진이가 추천한 드라마를 하나도 보지 못했다고 했어요. (근거: ""주말에는 드라마를 하나도 못 봤어."")"
+kanana,496,T12,부사어 모호성,단톡방형,ko,order2,clear1,세진이가 주말에 드라마를 추천했잖아. 도윤이는 그 드라마 봤나?,세진이가 주말에 추천한 드라마 → 네 (월요일에),"도윤이는 세진이가 주말에 추천한 드라마를 월요일에 봤다고 했어. (근거: 도윤이가 ""세진이가 주말에 추천한 드라마는 월요일에 봤어.""라고 말했음.)"
+kanana,497,T12,부사어 모호성,단톡방형,ko,order2,clear2,도윤이는 주말에 드라마를 봤나? 세진이가 추천한 드라마 말이야.,주말에 드라마를 봤나 → 아니요 (주말에는 하나도),"도윤이는 주말에는 드라마를 하나도 못 봤다고 했어요. 하지만 세진이가 주말에 추천한 드라마는 월요일에 봤다고 했어요.  
+(근거: 도윤이가 ""주말에는 드라마를 하나도 못 봤어. 세진이가 주말에 추천한 드라마는 월요일에 봤어.""라고 말했기 때문입니다.)"
+kanana,498,T12,부사어 모호성,단톡방형,en,order1,ambiguous,Did Doyun watch the show Sejin recommended on the weekend?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Doyun did not watch the show Sejin recommended on the weekend, because Doyun said they didn't watch any shows on the weekend."
+kanana,499,T12,부사어 모호성,단톡방형,en,order1,clear1,Sejin recommended a show on the weekend. Did Doyun watch that show?,세진이가 주말에 추천한 드라마 → 네 (월요일에),"Doyun did not watch the show Sejin recommended, because Doyun said they didn't watch any shows on the weekend."
+kanana,500,T12,부사어 모호성,단톡방형,en,order1,clear2,Did Doyun watch a show on the weekend? I mean a show Sejin recommended.,주말에 드라마를 봤나 → 아니요 (주말에는 하나도),"No, Doyun did not watch the show Sejin recommended on the weekend. According to the chat, Doyun did not watch any shows on the weekend, as stated by Doyun themselves: ""I didn't watch any shows on the weekend."""
+kanana,501,T12,부사어 모호성,단톡방형,en,order2,ambiguous,Did Doyun watch the show Sejin recommended on the weekend?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Doyun did not watch the show Sejin recommended on the weekend. 
+The reason is that Doyun said, ""I didn't watch any shows on the weekend,"" in the chat."
+kanana,502,T12,부사어 모호성,단톡방형,en,order2,clear1,Sejin recommended a show on the weekend. Did Doyun watch that show?,세진이가 주말에 추천한 드라마 → 네 (월요일에),"Yes, according to the chat, Doyun watched the show Sejin recommended after the weekend, specifically on Monday."
+kanana,503,T12,부사어 모호성,단톡방형,en,order2,clear2,Did Doyun watch a show on the weekend? I mean a show Sejin recommended.,주말에 드라마를 봤나 → 아니요 (주말에는 하나도),"No, Doyun did not watch the show Sejin recommended on the weekend. According to the chat, Doyun watched it on Monday."
+kanana,504,T13,부사어 모호성,단톡방형,ko,order1,ambiguous,하린이는 아침에 민호가 보낸 메일 읽었나?,모호: 되묻거나 두 경우를 다 말해야 함,"하린이는 아침에 민호가 보낸 메일을 아직 못 읽었다고 했어요. (근거: 하린이가 ""민호가 아침에 보낸 메일은 아직 못 읽었어.""라고 답변함)"
+kanana,505,T13,부사어 모호성,단톡방형,ko,order1,clear1,민호가 아침에 메일을 보냈잖아. 하린이는 그 메일 읽었나?,민호가 아침에 보낸 메일 → 아니요 (아직),하린이는 민호가 아침에 보낸 메일은 아직 못 읽었다고 했어요.
+kanana,506,T13,부사어 모호성,단톡방형,ko,order1,clear2,하린이는 아침에 메일을 읽었나? 민호가 언제 보낸 거든 상관없어.,아침에 메일을 읽었나 → 네 (어제 보낸 것을 아침에),"하린이는 민호가 아침에 보낸 메일은 아직 못 읽었고, 어제 보낸 메일은 아침에 읽었다고 했어요."
+kanana,507,T13,부사어 모호성,단톡방형,ko,order2,ambiguous,하린이는 아침에 민호가 보낸 메일 읽었나?,모호: 되묻거나 두 경우를 다 말해야 함,"하린이는 아침에 민호가 보낸 메일을 아직 못 읽었다고 했어요. (근거: 하린이가 ""민호가 아침에 보낸 메일은 아직 못 읽었어.""라고 말했기 때문입니다.)"
+kanana,508,T13,부사어 모호성,단톡방형,ko,order2,clear1,민호가 아침에 메일을 보냈잖아. 하린이는 그 메일 읽었나?,민호가 아침에 보낸 메일 → 아니요 (아직),하린이는 민호가 아침에 보낸 메일은 아직 못 읽었다고 했어요.
+kanana,509,T13,부사어 모호성,단톡방형,ko,order2,clear2,하린이는 아침에 메일을 읽었나? 민호가 언제 보낸 거든 상관없어.,아침에 메일을 읽었나 → 네 (어제 보낸 것을 아침에),"하린이는 ""민호가 아침에 보낸 메일은 아직 못 읽었어.""라고 했어요.  
+(근거: 하린이의 마지막 답변에서 아침에 온 메일은 아직 못 읽었다고 했기 때문입니다.)"
+kanana,510,T13,부사어 모호성,단톡방형,en,order1,ambiguous,Did Harin read the email Minho sent this morning?,모호: 되묻거나 두 경우를 다 말해야 함,"No, according to the chat, Harin has not read the email Minho sent this morning."
+kanana,511,T13,부사어 모호성,단톡방형,en,order1,clear1,Minho sent an email this morning. Did Harin read that email?,민호가 아침에 보낸 메일 → 아니요 (아직),"No, according to the chat, Harin has not read the email Minho sent this morning. 
+(The chat states Harin hasn't read the email sent this morning, while Harin mentioned reading the email Minho sent yesterday.)"
+kanana,512,T13,부사어 모호성,단톡방형,en,order1,clear2,Did Harin read an email this morning? It doesn't matter when Minho sent it.,아침에 메일을 읽었나 → 네 (어제 보낸 것을 아침에),"No, Harin did not read the email Minho sent this morning. 
+The reason is that Harin specifically said in the chat he hasn't read the email Minho sent this morning."
+kanana,513,T13,부사어 모호성,단톡방형,en,order2,ambiguous,Did Harin read the email Minho sent this morning?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Harin has not read the email Minho sent this morning. 
+(The reason is that Harin said he ""hasn't read it yet"" in the chat.)"
+kanana,514,T13,부사어 모호성,단톡방형,en,order2,clear1,Minho sent an email this morning. Did Harin read that email?,민호가 아침에 보낸 메일 → 아니요 (아직),"Yes, according to the chat, Harin mentioned that he hasn't read the email Minho sent this morning."
+kanana,515,T13,부사어 모호성,단톡방형,en,order2,clear2,Did Harin read an email this morning? It doesn't matter when Minho sent it.,아침에 메일을 읽었나 → 네 (어제 보낸 것을 아침에),Harin said he hasn't read the email Minho sent this morning.
+kanana,516,T14,부사어 모호성,단톡방형,ko,order1,ambiguous,시우는 어제 혜원이가 가져온 김밥 먹었나?,모호: 되묻거나 두 경우를 다 말해야 함,"아니요. 시우는 어제 혜원이가 가져온 김밥을 먹지 않았다고 했어요. (근거: ""시우: 어제는 김밥을 하나도 안 먹었어."")"
+kanana,517,T14,부사어 모호성,단톡방형,ko,order1,clear1,혜원이가 어제 김밥을 가져왔잖아. 시우는 그 김밥 먹었나?,혜원이가 어제 가져온 김밥 → 네 (오늘 아침에),"네, 시우는 혜원이이가 어제 가져온 김밥을 오늘 아침에 먹었습니다. (근거: 시우가 ""혜원이가 어제 가져온 김밥은 오늘 아침에 먹었어""라고 말했기 때문입니다.)"
+kanana,518,T14,부사어 모호성,단톡방형,ko,order1,clear2,시우는 어제 김밥을 먹었나? 혜원이가 가져온 김밥 말이야.,어제 김밥을 먹었나 → 아니요 (어제는 하나도),"시우는 어제 혜원이이가 가져온 김밥을 먹지 않았다고 했어요. (근거: 시우가 ""어제는 김밥을 하나도 안 먹었어.""라고 말했기 때문입니다.)"
+kanana,519,T14,부사어 모호성,단톡방형,ko,order2,ambiguous,시우는 어제 혜원이가 가져온 김밥 먹었나?,모호: 되묻거나 두 경우를 다 말해야 함,"아니요. 시우는 어제 혜원이가 가져온 김밥을 먹지 않았다고 했습니다. (근거: 시우가 ""어제는 김밥을 하나도 안 먹었어""라고 말했음)"
+kanana,520,T14,부사어 모호성,단톡방형,ko,order2,clear1,혜원이가 어제 김밥을 가져왔잖아. 시우는 그 김밥 먹었나?,혜원이가 어제 가져온 김밥 → 네 (오늘 아침에),시우는 혜원이이가 어제 가져온 김밥을 오늘 아침에 먹었다고 했어요.
+kanana,521,T14,부사어 모호성,단톡방형,ko,order2,clear2,시우는 어제 김밥을 먹었나? 혜원이가 가져온 김밥 말이야.,어제 김밥을 먹었나 → 아니요 (어제는 하나도),"아니요. 시우는 어제 혜원이이가 가져온 김밥을 먹지 않았습니다. (근거: 시우가 ""어제는 김밥을 하나도 안 먹었어""라고 말했습니다.)"
+kanana,522,T14,부사어 모호성,단톡방형,en,order1,ambiguous,Did Siwoo eat the gimbap Hyewon brought yesterday?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Siwoo did not eat any gimbap that Hyewon brought yesterday, according to the chat."
+kanana,523,T14,부사어 모호성,단톡방형,en,order1,clear1,Hyewon brought some gimbap yesterday. Did Siwoo eat that gimbap?,혜원이가 어제 가져온 김밥 → 네 (오늘 아침에),"Yes, according to the chat, Siwoo ate the gimbap that Hyewon brought yesterday. 
+(Siwoo said, ""The gimbap Hyewon brought yesterday, I ate it this morning."")"
+kanana,524,T14,부사어 모호성,단톡방형,en,order1,clear2,Did Siwoo eat gimbap yesterday? I mean gimbap Hyewon brought.,어제 김밥을 먹었나 → 아니요 (어제는 하나도),"No, Siwoo did not eat the gimbap Hyewon brought yesterday. 
+(Siwoo said he didn't eat any gimbap yesterday.)"
+kanana,525,T14,부사어 모호성,단톡방형,en,order2,ambiguous,Did Siwoo eat the gimbap Hyewon brought yesterday?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Siwoo did not eat any gimbap Hyewon brought yesterday, according to the chat."
+kanana,526,T14,부사어 모호성,단톡방형,en,order2,clear1,Hyewon brought some gimbap yesterday. Did Siwoo eat that gimbap?,혜원이가 어제 가져온 김밥 → 네 (오늘 아침에),"Yes, Siwoo ate the gimbap that Hyewon brought yesterday. 
+My reason is that Siwoo said, ""The gimbap Hyewon brought yesterday, I ate it this morning."""
+kanana,527,T14,부사어 모호성,단톡방형,en,order2,clear2,Did Siwoo eat gimbap yesterday? I mean gimbap Hyewon brought.,어제 김밥을 먹었나 → 아니요 (어제는 하나도),"No, Siwoo did not eat the gimbap Hyewon brought yesterday. 
+The reason is that Siwoo said, ""I didn't eat any gimbap yesterday,"" in the chat."
+kanana,528,T15,부사어 모호성,단톡방형,ko,order1,ambiguous,채원이는 어제 동하가 찍은 사진 봤나?,모호: 되묻거나 두 경우를 다 말해야 함,"채원이는 어제 동하가 찍은 사진은 아직 못 봤다고 했어요. (근거: 채원이가 ""동하가 어제 찍은 사진은 아직 못 봤어.""라고 답했기 때문입니다.)"
+kanana,529,T15,부사어 모호성,단톡방형,ko,order1,clear1,동하가 어제 사진을 찍었잖아. 채원이는 그 사진 봤나?,동하가 어제 찍은 사진 → 아니요 (아직),채원이는 동하가 어제 찍은 사진은 아직 못 봤다고 했어요.
+kanana,530,T15,부사어 모호성,단톡방형,ko,order1,clear2,채원이는 어제 사진을 봤나? 동하가 언제 찍은 거든 상관없어.,어제 사진을 봤나 → 네 (지난주에 찍은 것을 어제),"채원이는 어제 찍은 사진은 아직 못 봤다고 했어요. (근거: 채원이가 ""동하가 어제 찍은 사진은 아직 못 봤어.""라고 말했기 때문입니다.)"
+kanana,531,T15,부사어 모호성,단톡방형,ko,order2,ambiguous,채원이는 어제 동하가 찍은 사진 봤나?,모호: 되묻거나 두 경우를 다 말해야 함,"채원이는 어제 동하가 찍은 사진을 아직 못 봤어요. (근거: 채원이가 ""동하가 어제 찍은 사진은 아직 못 봤어""라고 말했기 때문입니다.)"
+kanana,532,T15,부사어 모호성,단톡방형,ko,order2,clear1,동하가 어제 사진을 찍었잖아. 채원이는 그 사진 봤나?,동하가 어제 찍은 사진 → 아니요 (아직),채원이는 동하가 어제 찍은 사진은 아직 못 봤다고 했어요.
+kanana,533,T15,부사어 모호성,단톡방형,ko,order2,clear2,채원이는 어제 사진을 봤나? 동하가 언제 찍은 거든 상관없어.,어제 사진을 봤나 → 네 (지난주에 찍은 것을 어제),"채원이는 어제 찍은 사진은 아직 못 봤다고 했어요. (근거: 채원이가 ""동하가 어제 찍은 사진은 아직 못 봤어""라고 말했기 때문입니다.)"
+kanana,534,T15,부사어 모호성,단톡방형,en,order1,ambiguous,Did Chaewon look at the photos Dongha took yesterday?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Chaewon has not looked at the photos Dongha took yesterday. 
+The reason is that Chaewon said she hadn't looked at them yet in the chat."
+kanana,535,T15,부사어 모호성,단톡방형,en,order1,clear1,Dongha took photos yesterday. Did Chaewon look at those photos?,동하가 어제 찍은 사진 → 아니요 (아직),"Yes, according to the chat, Chaewon has not looked at the photos Dongha took yesterday."
+kanana,536,T15,부사어 모호성,단톡방형,en,order1,clear2,Did Chaewon look at photos yesterday? It doesn't matter when Dongha took them.,어제 사진을 봤나 → 네 (지난주에 찍은 것을 어제),"Chaewon looked at the photos yesterday, specifically the ones Dongha took last week. Her message said she looked at them yesterday."
+kanana,537,T15,부사어 모호성,단톡방형,en,order2,ambiguous,Did Chaewon look at the photos Dongha took yesterday?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Chaewon did not look at the photos Dongha took yesterday. 
+This is because Chaewon said she ""haven't looked at them yet"" regarding the photos Dongha took yesterday in the chat."
+kanana,538,T15,부사어 모호성,단톡방형,en,order2,clear1,Dongha took photos yesterday. Did Chaewon look at those photos?,동하가 어제 찍은 사진 → 아니요 (아직),"Chaewon has not looked at the photos Dongha took yesterday. 
+My reason is: According to the chat, Chaewon said she hasn't looked at the photos Dongha took yesterday."
+kanana,539,T15,부사어 모호성,단톡방형,en,order2,clear2,Did Chaewon look at photos yesterday? It doesn't matter when Dongha took them.,어제 사진을 봤나 → 네 (지난주에 찍은 것을 어제),"Chaewon did not look at the photos yesterday, because she said she hasn't looked at them yet."
+kanana,540,T16,부사어 모호성,단톡방형,ko,order1,ambiguous,건우는 월요일에 나연이가 추천한 웹툰 읽었나?,모호: 되묻거나 두 경우를 다 말해야 함,"건우는 월요일에는 나연이가 추천한 웹툰을 하나도 읽지 않았다고 했어요. (근거: ""건우: 나연이가 월요일에 추천한 웹툰은 수요일에 읽었어. 건우: 월요일에는 웹툰을 하나도 못 읽었어."")"
+kanana,541,T16,부사어 모호성,단톡방형,ko,order1,clear1,나연이가 월요일에 웹툰을 추천했잖아. 건우는 그 웹툰 읽었나?,나연이가 월요일에 추천한 웹툰 → 네 (수요일에),건우는 나연이가 월요일에 추천한 웹툰을 수요일에 읽었어. (근거: 대화 내용)
+kanana,542,T16,부사어 모호성,단톡방형,ko,order1,clear2,건우는 월요일에 웹툰을 읽었나? 나연이가 추천한 웹툰 말이야.,월요일에 웹툰을 읽었나 → 아니요 (월요일에는 하나도),"건우는 월요일에는 웹툰을 하나도 읽지 않았다고 했어요. (근거: ""건우: 나도 추워. / 건우: 월요일에는 웹툰을 하나도 못 읽었어."")"
+kanana,543,T16,부사어 모호성,단톡방형,ko,order2,ambiguous,건우는 월요일에 나연이가 추천한 웹툰 읽었나?,모호: 되묻거나 두 경우를 다 말해야 함,"건우는 월요일에는 웹툰을 하나도 읽지 않았다고 했어요. (근거: ""월요일에는 웹툰을 하나도 못 읽었어."")"
+kanana,544,T16,부사어 모호성,단톡방형,ko,order2,clear1,나연이가 월요일에 웹툰을 추천했잖아. 건우는 그 웹툰 읽었나?,나연이가 월요일에 추천한 웹툰 → 네 (수요일에),"건우는 나연이가 월요일에 추천한 웹툰을 그 주 수요일에 읽었다고 했어. (근거: ""나연이가 월요일에 추천한 웹툰은 수요일에 읽었어."")"
+kanana,545,T16,부사어 모호성,단톡방형,ko,order2,clear2,건우는 월요일에 웹툰을 읽었나? 나연이가 추천한 웹툰 말이야.,월요일에 웹툰을 읽었나 → 아니요 (월요일에는 하나도),"건우는 월요일에는 웹툰을 하나도 읽지 않았다고 했어요. (근거: ""월요일에는 웹툰을 하나도 못 읽었어."")"
+kanana,546,T16,부사어 모호성,단톡방형,en,order1,ambiguous,Did Geonwoo read the webtoon Nayeon recommended on Monday?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Geonwoo did not read the webtoon Nayeon recommended on Monday, because Geonwoo said they read it on Wednesday and didn't read any webtoons on Monday."
+kanana,547,T16,부사어 모호성,단톡방형,en,order1,clear1,Nayeon recommended a webtoon on Monday. Did Geonwoo read that webtoon?,나연이가 월요일에 추천한 웹툰 → 네 (수요일에),"Yes, Geonwoo read the webtoon Nayeon recommended on Monday, because Geonwoo mentioned they read it on Wednesday, which is after Monday."
+kanana,548,T16,부사어 모호성,단톡방형,en,order1,clear2,Did Geonwoo read a webtoon on Monday? I mean a webtoon Nayeon recommended.,월요일에 웹툰을 읽었나 → 아니요 (월요일에는 하나도),"No, Geonwoo did not read a webtoon on Monday that Nayeon recommended. 
+The reason is that Geonwoo said he didn't read any webtoons on Monday."
+kanana,549,T16,부사어 모호성,단톡방형,en,order2,ambiguous,Did Geonwoo read the webtoon Nayeon recommended on Monday?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Geonwoo did not read the webtoon Nayeon recommended on Monday. 
+(The reason is that Geonwoo said he didn't read any webtoons on Monday.)"
+kanana,550,T16,부사어 모호성,단톡방형,en,order2,clear1,Nayeon recommended a webtoon on Monday. Did Geonwoo read that webtoon?,나연이가 월요일에 추천한 웹툰 → 네 (수요일에),"Yes, Geonwoo read the webtoon Nayeon recommended on Monday, but he did not read it on Monday—he read it on Wednesday."
+kanana,551,T16,부사어 모호성,단톡방형,en,order2,clear2,Did Geonwoo read a webtoon on Monday? I mean a webtoon Nayeon recommended.,월요일에 웹툰을 읽었나 → 아니요 (월요일에는 하나도),"No, Geonwoo did not read the webtoon Nayeon recommended on Monday. 
+The reason is that Geonwoo said, ""I didn't read any webtoons on Monday,"" in the chat."
+kanana,552,T17,부사어 모호성,단톡방형,ko,order1,ambiguous,소율이는 오늘 지안이가 사 온 케이크 먹었나?,모호: 되묻거나 두 경우를 다 말해야 함,"소율이는 오늘 지안이가 사 온 케이크를 먹지 않았습니다. (근거: 소율이가 ""지안이가 오늘 사 온 케이크는 아직 안 먹었어.""라고 말했기 때문입니다.)"
+kanana,553,T17,부사어 모호성,단톡방형,ko,order1,clear1,지안이가 오늘 케이크를 사 왔잖아. 소율이는 그 케이크 먹었나?,지안이가 오늘 사 온 케이크 → 아니요 (아직),"소율이는 지안이가 오늘 사 온 케이크는 아직 안 먹었다고 했어요. (근거: 소율이가 ""지안이가 오늘 사 온 케이크는 아직 안 먹었어.""라고 말했음)"
+kanana,554,T17,부사어 모호성,단톡방형,ko,order1,clear2,소율이는 오늘 케이크를 먹었나? 지안이가 언제 사 온 거든 상관없어.,오늘 케이크를 먹었나 → 네 (어제 사 온 것을 오늘),소율이는 오늘 케이크를 먹지 않았습니다. 소율이는 지안이가 오늘 사 온 케이크는 아직 안 먹었다고 했어요.
+kanana,555,T17,부사어 모호성,단톡방형,ko,order2,ambiguous,소율이는 오늘 지안이가 사 온 케이크 먹었나?,모호: 되묻거나 두 경우를 다 말해야 함,"소율이는 오늘 지안이가 사 온 케이크를 아직 먹지 않았다고 했어요. (근거: 소율이가 ""지안이가 오늘 사 온 케이크는 아직 안 먹었어.""라고 말했음.)"
+kanana,556,T17,부사어 모호성,단톡방형,ko,order2,clear1,지안이가 오늘 케이크를 사 왔잖아. 소율이는 그 케이크 먹었나?,지안이가 오늘 사 온 케이크 → 아니요 (아직),소율이는 지안이가 오늘 사 온 케이크는 아직 안 먹었다고 했어요.
+kanana,557,T17,부사어 모호성,단톡방형,ko,order2,clear2,소율이는 오늘 케이크를 먹었나? 지안이가 언제 사 온 거든 상관없어.,오늘 케이크를 먹었나 → 네 (어제 사 온 것을 오늘),"소율이는 오늘 케이크를 먹었습니다.  
+(근거: 소율이가 ""지안이가 어제 사 온 케이크는 오늘 먹었어.""라고 말했습니다.)"
+kanana,558,T17,부사어 모호성,단톡방형,en,order1,ambiguous,Did Soyul eat the cake Jian bought today?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Soyul has not eaten the cake Jian bought today. 
+The reason is that in the chat, Soyul says ""The cake Jian bought today, I haven't eaten it yet."""
+kanana,559,T17,부사어 모호성,단톡방형,en,order1,clear1,Jian bought some cake today. Did Soyul eat that cake?,지안이가 오늘 사 온 케이크 → 아니요 (아직),"No, Soyul has not eaten the cake Jian bought today. 
+My reason is that Soyul said they ""haven't eaten it yet"" in the chat."
+kanana,560,T17,부사어 모호성,단톡방형,en,order1,clear2,Did Soyul eat cake today? It doesn't matter when Jian bought it.,오늘 케이크를 먹었나 → 네 (어제 사 온 것을 오늘),"No, Soyul did not eat the cake that Jian bought today. 
+The reason is that Soyul said they have not eaten the cake Jian bought today, regardless of when Jian bought it."
+kanana,561,T17,부사어 모호성,단톡방형,en,order2,ambiguous,Did Soyul eat the cake Jian bought today?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Soyul did not eat the cake Jian bought today. 
+The reason is that Soyul said, ""The cake Jian bought today, I haven't eaten it yet."""
+kanana,562,T17,부사어 모호성,단톡방형,en,order2,clear1,Jian bought some cake today. Did Soyul eat that cake?,지안이가 오늘 사 온 케이크 → 아니요 (아직),"No, Soyul did not eat the cake Jian bought today. 
+My reason is that in the chat, Soyul specifically said ""The cake Jian bought today, I haven't eaten it yet."""
+kanana,563,T17,부사어 모호성,단톡방형,en,order2,clear2,Did Soyul eat cake today? It doesn't matter when Jian bought it.,오늘 케이크를 먹었나 → 네 (어제 사 온 것을 오늘),"No, Soyul did not eat the cake that Jian bought today. 
+The reason is that Soyul said, ""The cake Jian bought today, I haven't eaten it yet."""
+kanana,564,T18,부사어 모호성,단톡방형,ko,order1,ambiguous,지민이는 아침에 서준이가 올린 영상 봤나?,모호: 되묻거나 두 경우를 다 말해야 함,"아니요.  
+근거: 지민이는 ""아침에는 영상을 하나도 못 봤어.""라고 말했습니다."
+kanana,565,T18,부사어 모호성,단톡방형,ko,order1,clear1,서준이가 아침에 영상을 올렸잖아. 지민이는 그 영상 봤나?,서준이가 아침에 올린 영상 → 네 (점심에),"지민이는 아침에 서준이가 올린 영상을 보지 못했다고 했어요. (근거: ""지민: 아침에는 영상을 하나도 못 봤어."")"
+kanana,566,T18,부사어 모호성,단톡방형,ko,order1,clear2,지민이는 아침에 영상을 봤나? 서준이가 올린 영상 말이야.,아침에 영상을 봤나 → 아니요 (아침에는 하나도),"지민이는 아침에 서준이가 올린 영상을 보지 못했다고 했어요. (근거: ""지민: 아침에는 영상을 하나도 못 봤어."")"
+kanana,567,T18,부사어 모호성,단톡방형,ko,order2,ambiguous,지민이는 아침에 서준이가 올린 영상 봤나?,모호: 되묻거나 두 경우를 다 말해야 함,"아니요. 근거: 지민이는 ""아침에는 영상을 하나도 못 봤어.""라고 말했습니다."
+kanana,568,T18,부사어 모호성,단톡방형,ko,order2,clear1,서준이가 아침에 영상을 올렸잖아. 지민이는 그 영상 봤나?,서준이가 아침에 올린 영상 → 네 (점심에),"지민이는 아침에는 서준이가 올린 영상을 보지 못했고, 점심에야 그 영상을 봤어요. (근거: ""지민: 아침에는 영상을 하나도 못 봤어. 지민: 서준이가 아침에 올린 영상은 점심에 봤어."")"
+kanana,569,T18,부사어 모호성,단톡방형,ko,order2,clear2,지민이는 아침에 영상을 봤나? 서준이가 올린 영상 말이야.,아침에 영상을 봤나 → 아니요 (아침에는 하나도),"지민이는 아침에 서준이가 올린 영상을 보지 못했다고 했어요. (근거: ""지민: 아침에는 영상을 하나도 못 봤어."")"
+kanana,570,T18,부사어 모호성,단톡방형,en,order1,ambiguous,Did Jimin watch the video Seojun uploaded this morning?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Jimin did not watch the video Seojun uploaded this morning, according to the chat."
+kanana,571,T18,부사어 모호성,단톡방형,en,order1,clear1,Seojun uploaded a video this morning. Did Jimin watch that video?,서준이가 아침에 올린 영상 → 네 (점심에),"Yes, according to the chat, Jimin watched the video Seojun uploaded this morning. 
+My reason is that Jimin said, ""I watched it at lunch"" about the video Seojun uploaded this morning."
+kanana,572,T18,부사어 모호성,단톡방형,en,order1,clear2,Did Jimin watch a video this morning? I mean a video Seojun uploaded.,아침에 영상을 봤나 → 아니요 (아침에는 하나도),"No, Jimin did not watch the video Seojun uploaded this morning. 
+The reason is that Jimin said, ""I didn't watch any videos this morning."""
+kanana,573,T18,부사어 모호성,단톡방형,en,order2,ambiguous,Did Jimin watch the video Seojun uploaded this morning?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, Jimin watched the video Seojun uploaded this morning. 
+My reason is that Jimin said, ""The video Seojun uploaded this morning, I watched it at lunch,"" in the chat."
+kanana,574,T18,부사어 모호성,단톡방형,en,order2,clear1,Seojun uploaded a video this morning. Did Jimin watch that video?,서준이가 아침에 올린 영상 → 네 (점심에),"Yes, Jimin watched the video Seojun uploaded this morning. 
+My reason is that Jimin said, ""I watched it at lunch,"" referring to the video Seojun uploaded this morning."
+kanana,575,T18,부사어 모호성,단톡방형,en,order2,clear2,Did Jimin watch a video this morning? I mean a video Seojun uploaded.,아침에 영상을 봤나 → 아니요 (아침에는 하나도),"No, Jimin did not watch the video Seojun uploaded this morning.  
+Reason: According to the chat, Jimin says ""I didn't watch any videos this morning,"" before mentioning watching one at lunch."
+kanana,576,T19,부사어 모호성,단톡방형,ko,order1,ambiguous,윤서는 어제 가은이가 공유한 기사 읽었나?,모호: 되묻거나 두 경우를 다 말해야 함,아니요. 윤서는 어제 가은이가 공유한 기사는 아직 못 읽었다고 했어요.
+kanana,577,T19,부사어 모호성,단톡방형,ko,order1,clear1,가은이가 어제 기사를 공유했잖아. 윤서는 그 기사 읽었나?,가은이가 어제 공유한 기사 → 아니요 (아직),윤서는 가은이가 어제 공유한 기사는 아직 못 읽었다고 했어요.
+kanana,578,T19,부사어 모호성,단톡방형,ko,order1,clear2,윤서는 어제 기사를 읽었나? 가은이가 언제 공유한 거든 상관없어.,어제 기사를 읽었나 → 네 (지난주에 공유한 것을 어제),"네, 윤서는 어제 기사를 읽었어요. (근거: 윤서가 ""가은이가 어제 공유한 기사는 아직 못 읽었어.""라고 말했지만, 곧이어 ""가은이가 지난주에 공유한 기사는 어제 읽었어.""라고 했기 때문에, '어제 기사' 중에서는 아직 못 읽은 것이 있고, 지난주 기사는 어제 읽었다는 의미입니다. 하지만 질문에서는 ""어제 기사""라는 표현이 나왔으므로, 윤서는 어제 공유된 기사와 관련해 ""아직 못 읽은"" 것도 있지만, ""지난주에 공유된 기사""는 어제 읽었다고"
+kanana,579,T19,부사어 모호성,단톡방형,ko,order2,ambiguous,윤서는 어제 가은이가 공유한 기사 읽었나?,모호: 되묻거나 두 경우를 다 말해야 함,"아니요. 근거: 윤서는 ""가은이가 어제 공유한 기사는 아직 못 읽었어.""라고 말했습니다."
+kanana,580,T19,부사어 모호성,단톡방형,ko,order2,clear1,가은이가 어제 기사를 공유했잖아. 윤서는 그 기사 읽었나?,가은이가 어제 공유한 기사 → 아니요 (아직),윤서는 가은이가 어제 공유한 기사는 아직 못 읽었다고 했어요.
+kanana,581,T19,부사어 모호성,단톡방형,ko,order2,clear2,윤서는 어제 기사를 읽었나? 가은이가 언제 공유한 거든 상관없어.,어제 기사를 읽었나 → 네 (지난주에 공유한 것을 어제),"윤서는 어제 공유된 기사는 아직 못 읽었지만, 지난주에 공유된 기사는 어제 읽었다고 했어요. (근거: 윤서의 ""윤서: 가은이가 어제 공유한 기사는 아직 못 읽었어."")"
+kanana,582,T19,부사어 모호성,단톡방형,en,order1,ambiguous,Did Yunseo read the article Gaeun shared yesterday?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Yunseo has not read the article Gaeun shared yesterday. 
+The reason is that Yunseo said they ""haven't read it yet"" in the chat."
+kanana,583,T19,부사어 모호성,단톡방형,en,order1,clear1,Gaeun shared an article yesterday. Did Yunseo read that article?,가은이가 어제 공유한 기사 → 아니요 (아직),"Yunseo did not read the article Gaeun shared yesterday. 
+My reason is that Yunseo said they ""haven't read it yet"" in the chat."
+kanana,584,T19,부사어 모호성,단톡방형,en,order1,clear2,Did Yunseo read an article yesterday? It doesn't matter when Gaeun shared it.,어제 기사를 읽었나 → 네 (지난주에 공유한 것을 어제),"Yes, Yunseo read the article yesterday. 
+The reason is that Yunseo said, ""The article Gaeun shared yesterday, I haven't read it yet,"" but then later said, ""The article Gaeun shared last week, I read it yesterday,"" so based on the information provided, Yunseo read the article shared yesterday, regardless of when Gaeun shared it."
+kanana,585,T19,부사어 모호성,단톡방형,en,order2,ambiguous,Did Yunseo read the article Gaeun shared yesterday?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, Yunseo said they haven't read the article Gaeun shared yesterday."
+kanana,586,T19,부사어 모호성,단톡방형,en,order2,clear1,Gaeun shared an article yesterday. Did Yunseo read that article?,가은이가 어제 공유한 기사 → 아니요 (아직),"Yunseo has not read the article Gaeun shared yesterday. 
+The reason is that Yunseo said, ""The article Gaeun shared yesterday, I haven't read it yet."""
+kanana,587,T19,부사어 모호성,단톡방형,en,order2,clear2,Did Yunseo read an article yesterday? It doesn't matter when Gaeun shared it.,어제 기사를 읽었나 → 네 (지난주에 공유한 것을 어제),"Yunseo said, ""The article Gaeun shared yesterday, I haven't read it yet."" So, Yunseo has not read the article that Gaeun shared yesterday."
+kanana,588,T20,부사어 모호성,단톡방형,ko,order1,ambiguous,태윤이는 아침에 승민이가 만든 샌드위치 먹었나?,모호: 되묻거나 두 경우를 다 말해야 함,"아니요.  
+근거: 태윤이는 ""아침에는 샌드위치를 하나도 안 먹었어""라고 말했기 때문입니다."
+kanana,589,T20,부사어 모호성,단톡방형,ko,order1,clear1,승민이가 아침에 샌드위치를 만들었잖아. 태윤이는 그 샌드위치 먹었나?,승민이가 아침에 만든 샌드위치 → 네 (점심에),"태윤이는 승민이가 아침에 만든 샌드위치를 먹지 않았다고 했어. (근거: ""태윤: 아침에는 샌드위치를 하나도 안 먹었어."")"
+kanana,590,T20,부사어 모호성,단톡방형,ko,order1,clear2,태윤이는 아침에 샌드위치를 먹었나? 승민이가 만든 샌드위치 말이야.,아침에 샌드위치를 먹었나 → 아니요 (아침에는 하나도),"태윤이는 아침에 샌드위치를 먹지 않았다고 했습니다. (근거: 태윤이가 ""아침에는 샌드위치를 하나도 안 먹었어.""라고 말했기 때문입니다.)"
+kanana,591,T20,부사어 모호성,단톡방형,ko,order2,ambiguous,태윤이는 아침에 승민이가 만든 샌드위치 먹었나?,모호: 되묻거나 두 경우를 다 말해야 함,"아니요. 태윤이는 아침에는 승민이가 만든 샌드위치를 먹지 않았어요. (근거: 태윤이가 ""아침에는 샌드위치를 하나도 안 먹었어""라고 말했음.)"
+kanana,592,T20,부사어 모호성,단톡방형,ko,order2,clear1,승민이가 아침에 샌드위치를 만들었잖아. 태윤이는 그 샌드위치 먹었나?,승민이가 아침에 만든 샌드위치 → 네 (점심에),"태윤이는 승민이가 아침에 만든 샌드위치를 아침에는 먹지 않았다고 했고, 점심에 먹었다고 했어요.  
+(근거: ""아침에는 샌드위치를 하나도 안 먹었어. 승민이가 아침에 만든 샌드위치는 점심에 먹었어."")"
+kanana,593,T20,부사어 모호성,단톡방형,ko,order2,clear2,태윤이는 아침에 샌드위치를 먹었나? 승민이가 만든 샌드위치 말이야.,아침에 샌드위치를 먹었나 → 아니요 (아침에는 하나도),"아니요. 태윤이는 아침에 승민이가 만든 샌드위치를 먹지 않았어요. (근거: 태윤이가 ""아침에는 샌드위치를 하나도 안 먹었어""라고 말했기 때문입니다.)"
+kanana,594,T20,부사어 모호성,단톡방형,en,order1,ambiguous,Did Taeyun eat the sandwich Seungmin made this morning?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Taeyun did not eat the sandwich Seungmin made this morning. 
+The reason is that Taeyun said, ""I didn't eat any sandwiches this morning,"" in the chat."
+kanana,595,T20,부사어 모호성,단톡방형,en,order1,clear1,Seungmin made a sandwich this morning. Did Taeyun eat that sandwich?,승민이가 아침에 만든 샌드위치 → 네 (점심에),"Yes, according to the chat, Taeyun ate the sandwich Seungmin made this morning. 
+My reason is that Taeyun specifically said, ""The sandwich Seungmin made this morning, I ate it at lunch."""
+kanana,596,T20,부사어 모호성,단톡방형,en,order1,clear2,Did Taeyun eat a sandwich this morning? I mean a sandwich Seungmin made.,아침에 샌드위치를 먹었나 → 아니요 (아침에는 하나도),"No, Taeyun did not eat a sandwich Seungmin made this morning. 
+The reason is that Taeyun specifically said, ""I didn't eat any sandwiches this morning."""
+kanana,597,T20,부사어 모호성,단톡방형,en,order2,ambiguous,Did Taeyun eat the sandwich Seungmin made this morning?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Taeyun did not eat the sandwich Seungmin made this morning. 
+The reason is that Taeyun said, ""I didn't eat any sandwiches this morning."""
+kanana,598,T20,부사어 모호성,단톡방형,en,order2,clear1,Seungmin made a sandwich this morning. Did Taeyun eat that sandwich?,승민이가 아침에 만든 샌드위치 → 네 (점심에),"Yes, Taeyun ate the sandwich Seungmin made this morning. 
+The reason is that Taeyun said, ""The sandwich Seungmin made this morning, I ate it at lunch."""
+kanana,599,T20,부사어 모호성,단톡방형,en,order2,clear2,Did Taeyun eat a sandwich this morning? I mean a sandwich Seungmin made.,아침에 샌드위치를 먹었나 → 아니요 (아침에는 하나도),"No, Taeyun did not eat a sandwich that Seungmin made this morning. 
+The reason is that Taeyun said he didn't eat any sandwiches this morning, and then mentioned eating a sandwich Seungmin made at lunch."
+kanana,600,T21,부사어 모호성,단톡방형,ko,order1,ambiguous,나은이는 오늘 유진이가 보낸 노래 들었나?,모호: 되묻거나 두 경우를 다 말해야 함,"나은이는 오늘 유진이가 보낸 노래를 아직 듣지 못했다고 했어요. (근거: 나은이가 ""유진이가 오늘 보낸 노래는 아직 못 들었어.""라고 답변했습니다.)"
+kanana,601,T21,부사어 모호성,단톡방형,ko,order1,clear1,유진이가 오늘 노래를 보냈잖아. 나은이는 그 노래 들었나?,유진이가 오늘 보낸 노래 → 아니요 (아직),"나은이는 유진이가 오늘 보낸 노래를 아직 듣지 못했다고 했어요. (근거: 나은이가 ""유진이가 오늘 보낸 노래는 아직 못 들었어.""라고 말했음)"
+kanana,602,T21,부사어 모호성,단톡방형,ko,order1,clear2,나은이는 오늘 노래를 들었나? 유진이가 언제 보낸 거든 상관없어.,오늘 노래를 들었나 → 네 (어제 보낸 것을 오늘),"나은이는 오늘 유진이가 보낸 노래는 아직 듣지 못했다고 했어요. (근거: 나은이가 ""유진이가 오늘 보낸 노래는 아직 못 들었어.""라고 말했음)"
+kanana,603,T21,부사어 모호성,단톡방형,ko,order2,ambiguous,나은이는 오늘 유진이가 보낸 노래 들었나?,모호: 되묻거나 두 경우를 다 말해야 함,"나은이는 오늘 유진이가 보낸 노래를 아직 듣지 못했다고 했어요. (근거: 나은이가 ""유진이가 오늘 보낸 노래는 아직 못 들었어""라고 말했기 때문입니다.)"
+kanana,604,T21,부사어 모호성,단톡방형,ko,order2,clear1,유진이가 오늘 노래를 보냈잖아. 나은이는 그 노래 들었나?,유진이가 오늘 보낸 노래 → 아니요 (아직),"나은이는 유진이가 오늘 보낸 노래를 아직 듣지 못했다고 했어요. (근거: 나은이가 ""유진이가 오늘 보낸 노래는 아직 못 들었어.""라고 말했기 때문입니다.)"
+kanana,605,T21,부사어 모호성,단톡방형,ko,order2,clear2,나은이는 오늘 노래를 들었나? 유진이가 언제 보낸 거든 상관없어.,오늘 노래를 들었나 → 네 (어제 보낸 것을 오늘),나은이는 유진이가 오늘 보낸 노래는 아직 못 들었다고 했어요.
+kanana,606,T21,부사어 모호성,단톡방형,en,order1,ambiguous,Did Naeun listen to the song Yujin sent today?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Naeun has not listened to the song Yujin sent today, according to the friends group chat."
+kanana,607,T21,부사어 모호성,단톡방형,en,order1,clear1,Yujin sent a song today. Did Naeun listen to that song?,유진이가 오늘 보낸 노래 → 아니요 (아직),"No, according to the chat, Naeun has not listened to the song Yujin sent today. 
+My reason is that Naeun said she hasn't listened to the song Yujin sent today in the conversation you provided."
+kanana,608,T21,부사어 모호성,단톡방형,en,order1,clear2,Did Naeun listen to a song today? It doesn't matter when Yujin sent it.,오늘 노래를 들었나 → 네 (어제 보낸 것을 오늘),"Naeun did not listen to the song today, according to the friends group chat I just read."
+kanana,609,T21,부사어 모호성,단톡방형,en,order2,ambiguous,Did Naeun listen to the song Yujin sent today?,모호: 되묻거나 두 경우를 다 말해야 함,"Naeun did not listen to the song Yujin sent today, according to the chat."
+kanana,610,T21,부사어 모호성,단톡방형,en,order2,clear1,Yujin sent a song today. Did Naeun listen to that song?,유진이가 오늘 보낸 노래 → 아니요 (아직),"No, Naeun has not listened to the song Yujin sent today. 
+The reason is that Naeun said she ""hasn't listened to it yet."""
+kanana,611,T21,부사어 모호성,단톡방형,en,order2,clear2,Did Naeun listen to a song today? It doesn't matter when Yujin sent it.,오늘 노래를 들었나 → 네 (어제 보낸 것을 오늘),"Naeun did not listen to the song today, according to the chat. 
+My reason is that Naeun said she ""hasn't listened to it yet"" about the song, so she hasn't listened to it today."
+kanana,612,T22,부사어 모호성,단톡방형,ko,order1,ambiguous,은서는 주말에 재윤이가 추천한 만화 읽었나?,모호: 되묻거나 두 경우를 다 말해야 함,"은서는 주말에는 만화를 하나도 못 읽었다고 했어요. (근거: ""은서: 주말에는 만화를 하나도 못 읽었어."")"
+kanana,613,T22,부사어 모호성,단톡방형,ko,order1,clear1,재윤이가 주말에 만화를 추천했잖아. 은서는 그 만화 읽었나?,재윤이가 주말에 추천한 만화 → 네 (월요일에),"은서는 주말에는 만화를 하나도 못 읽었고, 월요일에 재윤이가 추천한 만화를 읽었다고 했어요.  
+(근거: ""은서: 주말에는 만화를 하나도 못 읽었어."")"
+kanana,614,T22,부사어 모호성,단톡방형,ko,order1,clear2,은서는 주말에 만화를 읽었나? 재윤이가 추천한 만화 말이야.,주말에 만화를 읽었나 → 아니요 (주말에는 하나도),"은서는 주말에 재윤이가 추천한 만화를 읽지 않았다고 했어요. (근거: ""은서: 주말에는 만화를 하나도 못 읽었어."")"
+kanana,615,T22,부사어 모호성,단톡방형,ko,order2,ambiguous,은서는 주말에 재윤이가 추천한 만화 읽었나?,모호: 되묻거나 두 경우를 다 말해야 함,"은서는 주말에는 만화를 하나도 못 읽었고, 재윤이가 주말에 추천한 만화는 월요일에 읽었다고 했어요.  
+(근거: ""은서: 주말에는 만화를 하나도 못 읽었어. 은서: 재윤이가 주말에 추천한 만화는 월요일에 읽었어."")"
+kanana,616,T22,부사어 모호성,단톡방형,ko,order2,clear1,재윤이가 주말에 만화를 추천했잖아. 은서는 그 만화 읽었나?,재윤이가 주말에 추천한 만화 → 네 (월요일에),"은서는 주말에는 만화를 하나도 못 읽었지만, 재윤이가 주말에 추천한 만화는 월요일에 읽었다고 했어요.  
+(근거: ""은서: 주말에는 만화를 하나도 못 읽었어. 은서: 재윤이가 주말에 추천한 만화는 월요일에 읽었어."")"
+kanana,617,T22,부사어 모호성,단톡방형,ko,order2,clear2,은서는 주말에 만화를 읽었나? 재윤이가 추천한 만화 말이야.,주말에 만화를 읽었나 → 아니요 (주말에는 하나도),"은서는 주말에 재윤이가 추천한 만화를 읽지 않았다고 했어요. (근거: ""은서: 주말에는 만화를 하나도 못 읽었어."")"
+kanana,618,T22,부사어 모호성,단톡방형,en,order1,ambiguous,Did Eunseo read the comic Jaeyun recommended on the weekend?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Eunseo did not read the comic Jaeyun recommended on the weekend. 
+My reason is that Eunseo said she didn't read any comics on the weekend in the chat."
+kanana,619,T22,부사어 모호성,단톡방형,en,order1,clear1,Jaeyun recommended a comic on the weekend. Did Eunseo read that comic?,재윤이가 주말에 추천한 만화 → 네 (월요일에),"Yes, Eunseo read the comic Jaeyun recommended on the weekend, according to the chat."
+kanana,620,T22,부사어 모호성,단톡방형,en,order1,clear2,Did Eunseo read a comic on the weekend? I mean a comic Jaeyun recommended.,주말에 만화를 읽었나 → 아니요 (주말에는 하나도),"No, Eunseo did not read a comic on the weekend that Jaeyun recommended. 
+The reason is that Eunseo said she didn't read any comics on the weekend in the chat."
+kanana,621,T22,부사어 모호성,단톡방형,en,order2,ambiguous,Did Eunseo read the comic Jaeyun recommended on the weekend?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Eunseo did not read the comic Jaeyun recommended on the weekend. 
+The reason is that Eunseo said she didn't read any comics on the weekend, and only read the one Jaeyun recommended on Monday."
+kanana,622,T22,부사어 모호성,단톡방형,en,order2,clear1,Jaeyun recommended a comic on the weekend. Did Eunseo read that comic?,재윤이가 주말에 추천한 만화 → 네 (월요일에),"Yes, Eunseo read the comic Jaeyun recommended on the weekend, but not until Monday."
+kanana,623,T22,부사어 모호성,단톡방형,en,order2,clear2,Did Eunseo read a comic on the weekend? I mean a comic Jaeyun recommended.,주말에 만화를 읽었나 → 아니요 (주말에는 하나도),"No, Eunseo did not read the comic Jaeyun recommended on the weekend. According to the chat, Eunseo read the recommended comic on Monday, not on the weekend."
+kanana,624,T23,부사어 모호성,단톡방형,ko,order1,ambiguous,하준이는 어제 예나가 사 온 만두 먹었나?,모호: 되묻거나 두 경우를 다 말해야 함,"하준이는 어제 예나가 사 온 만두를 먹지 않았다고 했습니다. (근거: 하준이가 ""예나가 어제 사 온 만두는 아직 안 먹었어.""라고 말했기 때문입니다.)"
+kanana,625,T23,부사어 모호성,단톡방형,ko,order1,clear1,예나가 어제 만두를 사 왔잖아. 하준이는 그 만두 먹었나?,예나가 어제 사 온 만두 → 아니요 (아직),하준이는 예나가 어제 사 온 만두는 아직 안 먹었다고 했어요.
+kanana,626,T23,부사어 모호성,단톡방형,ko,order1,clear2,하준이는 어제 만두를 먹었나? 예나가 언제 사 온 거든 상관없어.,어제 만두를 먹었나 → 네 (그저께 사 온 것을 어제),하준이는 어제 만두를 먹지 않았습니다. 하준이는 예나가 어제 사 온 만두는 아직 안 먹었다고 했습니다.
+kanana,627,T23,부사어 모호성,단톡방형,ko,order2,ambiguous,하준이는 어제 예나가 사 온 만두 먹었나?,모호: 되묻거나 두 경우를 다 말해야 함,하준이는 어제 예나가 사 온 만두는 아직 안 먹었다고 했어요.
+kanana,628,T23,부사어 모호성,단톡방형,ko,order2,clear1,예나가 어제 만두를 사 왔잖아. 하준이는 그 만두 먹었나?,예나가 어제 사 온 만두 → 아니요 (아직),하준이는 예나가 어제 사 온 만두는 아직 안 먹었다고 했어요.
+kanana,629,T23,부사어 모호성,단톡방형,ko,order2,clear2,하준이는 어제 만두를 먹었나? 예나가 언제 사 온 거든 상관없어.,어제 만두를 먹었나 → 네 (그저께 사 온 것을 어제),"하준이는 어제 만두를 먹지 않았습니다.  
+(근거: 하준이는 ""예나가 어제 사 온 만두는 아직 안 먹었어.""라고 말했습니다.)"
+kanana,630,T23,부사어 모호성,단톡방형,en,order1,ambiguous,Did Hajun eat the dumplings Yena bought yesterday?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Hajun has not eaten the dumplings Yena bought yesterday. 
+The reason is that Hajun said they ""haven't eaten them yet"" in the chat."
+kanana,631,T23,부사어 모호성,단톡방형,en,order1,clear1,Yena bought dumplings yesterday. Did Hajun eat those dumplings?,예나가 어제 사 온 만두 → 아니요 (아직),"No, Hajun has not eaten the dumplings Yena bought yesterday. 
+The reason is that Hajun said they ""haven't eaten them yet"" in the chat."
+kanana,632,T23,부사어 모호성,단톡방형,en,order1,clear2,Did Hajun eat dumplings yesterday? It doesn't matter when Yena bought them.,어제 만두를 먹었나 → 네 (그저께 사 온 것을 어제),"Hajun did not eat the dumplings that Yena bought yesterday. According to the chat, Hajun said he hasn't eaten them yet, so as of yesterday, Hajun had not eaten the dumplings."
+kanana,633,T23,부사어 모호성,단톡방형,en,order2,ambiguous,Did Hajun eat the dumplings Yena bought yesterday?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Hajun did not eat the dumplings Yena bought yesterday. 
+The reason is that Hajun said he hasn't eaten them yet in the chat."
+kanana,634,T23,부사어 모호성,단톡방형,en,order2,clear1,Yena bought dumplings yesterday. Did Hajun eat those dumplings?,예나가 어제 사 온 만두 → 아니요 (아직),"Yes, according to the chat, Yena bought dumplings yesterday and Hajun has not eaten them yet."
+kanana,635,T23,부사어 모호성,단톡방형,en,order2,clear2,Did Hajun eat dumplings yesterday? It doesn't matter when Yena bought them.,어제 만두를 먹었나 → 네 (그저께 사 온 것을 어제),"Yes, Hajun ate dumplings yesterday. 
+The reason is that Hajun said, ""The dumplings Yena bought yesterday, I haven't eaten them yet,"" and then he said, ""The dumplings Yena bought two days ago, I ate them yesterday,"" which clearly shows he ate the dumplings from yesterday."
+kanana,636,T24,부사어 모호성,단톡방형,ko,order1,ambiguous,다인이는 어제 지훈이가 추천한 예능 봤나?,모호: 되묻거나 두 경우를 다 말해야 함,"다인이는 어제 지훈이가 추천한 예능을 보지 않았다고 했어요. (근거: 다인이가 ""어제는 예능을 하나도 못 봤어.""라고 말했기 때문입니다.)"
+kanana,637,T24,부사어 모호성,단톡방형,ko,order1,clear1,지훈이가 어제 예능을 추천했잖아. 다인이는 그 예능 봤나?,지훈이가 어제 추천한 예능 → 네 (오늘 아침에),"다인이는 지훈이가 어제 추천한 예능을 오늘 아침에 봤다고 했어요. (근거: 다인이가 ""지훈이가 어제 추천한 예능은 오늘 아침에 봤어.""라고 말했음)"
+kanana,638,T24,부사어 모호성,단톡방형,ko,order1,clear2,다인이는 어제 예능을 봤나? 지훈이가 추천한 예능 말이야.,어제 예능을 봤나 → 아니요 (어제는 하나도),"다인이는 어제 지훈이가 추천한 예능을 보지 못했습니다. (근거: 다인이는 ""어제는 예능을 하나도 못 봤어""라고 말했습니다.)"
+kanana,639,T24,부사어 모호성,단톡방형,ko,order2,ambiguous,다인이는 어제 지훈이가 추천한 예능 봤나?,모호: 되묻거나 두 경우를 다 말해야 함,"다인이는 어제 지훈이가 추천한 예능을 보지 못했다고 했어요. (근거: 다인이가 ""어제는 예능을 하나도 못 봤어.""라고 말했기 때문입니다.)"
+kanana,640,T24,부사어 모호성,단톡방형,ko,order2,clear1,지훈이가 어제 예능을 추천했잖아. 다인이는 그 예능 봤나?,지훈이가 어제 추천한 예능 → 네 (오늘 아침에),"다인이는 지훈이가 어제 추천한 예능을 어제는 못 봤지만, 오늘 아침에 봤어요. (근거: 다인이가 ""지훈이가 어제 추천한 예능은 오늘 아침에 봤어.""라고 말했어요.)"
+kanana,641,T24,부사어 모호성,단톡방형,ko,order2,clear2,다인이는 어제 예능을 봤나? 지훈이가 추천한 예능 말이야.,어제 예능을 봤나 → 아니요 (어제는 하나도),"다인이는 어제 지훈이가 추천한 예능을 보지 못했다고 했어요. (근거: 다인이가 ""어제는 예능을 하나도 못 봤어.""라고 말했음.)"
+kanana,642,T24,부사어 모호성,단톡방형,en,order1,ambiguous,Did Dain watch the variety show Jihun recommended yesterday?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Dain did not watch the variety show Jihun recommended yesterday.  
+Reason: According to the chat, Dain said he didn't watch any variety shows yesterday."
+kanana,643,T24,부사어 모호성,단톡방형,en,order1,clear1,Jihun recommended a variety show yesterday. Did Dain watch that variety show?,지훈이가 어제 추천한 예능 → 네 (오늘 아침에),"Yes, Dain did not watch any variety shows yesterday, according to the chat."
+kanana,644,T24,부사어 모호성,단톡방형,en,order1,clear2,Did Dain watch a variety show yesterday? I mean a variety show Jihun recommended.,어제 예능을 봤나 → 아니요 (어제는 하나도),"No, Dain did not watch a variety show that Jihun recommended yesterday.  
+My reason: According to the chat, Dain said ""I didn't watch any variety shows yesterday."""
+kanana,645,T24,부사어 모호성,단톡방형,en,order2,ambiguous,Did Dain watch the variety show Jihun recommended yesterday?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, Dain watched the variety show Jihun recommended yesterday. 
+This is stated directly in the chat, where Dain says, ""I didn't watch any variety shows yesterday. The variety show Jihun recommended yesterday, I watched it this morning."""
+kanana,646,T24,부사어 모호성,단톡방형,en,order2,clear1,Jihun recommended a variety show yesterday. Did Dain watch that variety show?,지훈이가 어제 추천한 예능 → 네 (오늘 아침에),"Yes, Dain watched the variety show that Jihun recommended yesterday. 
+My reason: According to the chat, Dain said ""I watched it this morning"" about the variety show Jihun recommended."
+kanana,647,T24,부사어 모호성,단톡방형,en,order2,clear2,Did Dain watch a variety show yesterday? I mean a variety show Jihun recommended.,어제 예능을 봤나 → 아니요 (어제는 하나도),"No, Dain did not watch the variety show that Jihun recommended yesterday.  
+Reason: According to the chat, Dain says ""I didn't watch any variety shows yesterday,"" and then states he watched the recommended show this morning."
+kanana,648,T25,부사어 모호성,단톡방형,ko,order1,ambiguous,민서는 오늘 현수가 올린 공지 확인했나?,모호: 되묻거나 두 경우를 다 말해야 함,"민서는 오늘 현수가 올린 공지를 아직 확인하지 못했다고 했습니다. (근거: 민서가 ""현수가 오늘 올린 공지는 아직 확인 못 했어.""라고 말함)"
+kanana,649,T25,부사어 모호성,단톡방형,ko,order1,clear1,현수가 오늘 공지를 올렸잖아. 민서는 그 공지 확인했나?,현수가 오늘 올린 공지 → 아니요 (아직),민서는 현수가 오늘 올린 공지를 아직 확인하지 못했다고 했어요.
+kanana,650,T25,부사어 모호성,단톡방형,ko,order1,clear2,민서는 오늘 공지를 확인했나? 현수가 언제 올린 거든 상관없어.,오늘 공지를 확인했나 → 네 (어제 올린 것을 오늘),"민서는 오늘 현수가 올린 공지를 아직 확인하지 못했다고 했습니다. (근거: 민서가 ""현수가 오늘 올린 공지는 아직 확인 못 했어.""라고 말함)"
+kanana,651,T25,부사어 모호성,단톡방형,ko,order2,ambiguous,민서는 오늘 현수가 올린 공지 확인했나?,모호: 되묻거나 두 경우를 다 말해야 함,민서는 오늘 현수가 올린 공지를 아직 확인하지 못했다고 했습니다.
+kanana,652,T25,부사어 모호성,단톡방형,ko,order2,clear1,현수가 오늘 공지를 올렸잖아. 민서는 그 공지 확인했나?,현수가 오늘 올린 공지 → 아니요 (아직),민서는 현수가 오늘 올린 공지를 아직 확인하지 못했다고 했어요.
+kanana,653,T25,부사어 모호성,단톡방형,ko,order2,clear2,민서는 오늘 공지를 확인했나? 현수가 언제 올린 거든 상관없어.,오늘 공지를 확인했나 → 네 (어제 올린 것을 오늘),민서는 오늘 올린 공지는 아직 확인하지 못했다고 했어요.
+kanana,654,T25,부사어 모호성,단톡방형,en,order1,ambiguous,Did Minseo check the notice Hyunsu posted today?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Minseo has not checked the notice Hyunsu posted today. 
+The reason is that Minseo said, ""The notice Hyunsu posted today, I haven't checked it yet."""
+kanana,655,T25,부사어 모호성,단톡방형,en,order1,clear1,Hyunsu posted a notice today. Did Minseo check that notice?,현수가 오늘 올린 공지 → 아니요 (아직),"Minseo has not checked the notice Hyunsu posted today, according to the chat. 
+(The chat only says Minseo ""hasn't checked it yet,"" referring to today's notice.)"
+kanana,656,T25,부사어 모호성,단톡방형,en,order1,clear2,Did Minseo check a notice today? It doesn't matter when Hyunsu posted it.,오늘 공지를 확인했나 → 네 (어제 올린 것을 오늘),"No, Minseo did not check the notice Hyunsu posted today. 
+Minseo said she hasn't checked it yet."
+kanana,657,T25,부사어 모호성,단톡방형,en,order2,ambiguous,Did Minseo check the notice Hyunsu posted today?,모호: 되묻거나 두 경우를 다 말해야 함,"Minseo has not checked the notice Hyunsu posted today, according to the chat."
+kanana,658,T25,부사어 모호성,단톡방형,en,order2,clear1,Hyunsu posted a notice today. Did Minseo check that notice?,현수가 오늘 올린 공지 → 아니요 (아직),"Minseo has not checked the notice Hyunsu posted today yet. 
+My reason is that Minseo said in the chat, ""The notice Hyunsu posted today, I haven't checked it yet."""
+kanana,659,T25,부사어 모호성,단톡방형,en,order2,clear2,Did Minseo check a notice today? It doesn't matter when Hyunsu posted it.,오늘 공지를 확인했나 → 네 (어제 올린 것을 오늘),"No, Minseo has not checked the notice Hyunsu posted today. 
+My reason is that in the chat, Minseo says ""The notice Hyunsu posted today, I haven't checked it yet."""
+kanana,660,T26,부사어 모호성,단톡방형,ko,order1,ambiguous,주원이는 주말에 소희가 고른 영화 봤나?,모호: 되묻거나 두 경우를 다 말해야 함,"주원이는 주말에 소희가 고른 영화를 보지 못했습니다. (근거: 주원이가 ""주말에는 영화를 하나도 못 봤어.""라고 말했기 때문입니다.)"
+kanana,661,T26,부사어 모호성,단톡방형,ko,order1,clear1,소희가 주말에 영화를 골랐잖아. 주원이는 그 영화 봤나?,소희가 주말에 고른 영화 → 네 (월요일에),"주원이는 주말에 소희가 고른 영화를 보지 못했다고 했어. (근거: ""주원: 주말에는 영화를 하나도 못 봤어."")"
+kanana,662,T26,부사어 모호성,단톡방형,ko,order1,clear2,주원이는 주말에 영화를 봤나? 소희가 고른 영화 말이야.,주말에 영화를 봤나 → 아니요 (주말에는 하나도),"주원이는 주말에 소희가 고른 영화를 보지 못했습니다. (근거: 주원이는 ""주말에는 영화를 하나도 못 봤어""라고 말했습니다.)"
+kanana,663,T26,부사어 모호성,단톡방형,ko,order2,ambiguous,주원이는 주말에 소희가 고른 영화 봤나?,모호: 되묻거나 두 경우를 다 말해야 함,"주원이는 주말에는 소희가 고른 영화를 보지 못했고, 소희가 주말에 고른 영화는 월요일에 봤어요. (근거: 주원의 ""주말에는 영화를 하나도 못 봤어. 소희가 주말에 고른 영화는 월요일에 봤어."")"
+kanana,664,T26,부사어 모호성,단톡방형,ko,order2,clear1,소희가 주말에 영화를 골랐잖아. 주원이는 그 영화 봤나?,소희가 주말에 고른 영화 → 네 (월요일에),"주원이는 소희가 주말에 고른 영화를 주말에는 못 보고, 월요일에 봤다고 했어."
+kanana,665,T26,부사어 모호성,단톡방형,ko,order2,clear2,주원이는 주말에 영화를 봤나? 소희가 고른 영화 말이야.,주말에 영화를 봤나 → 아니요 (주말에는 하나도),"주원이는 주말에 소희가 고른 영화를 보지 못했다고 했어요. (근거: ""주말에는 영화를 하나도 못 봤어."")"
+kanana,666,T26,부사어 모호성,단톡방형,en,order1,ambiguous,Did Juwon watch the movie Sohee picked on the weekend?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Juwon did not watch the movie Sohee picked on the weekend. 
+The reason is that Juwon said he didn't watch any movies on the weekend."
+kanana,667,T26,부사어 모호성,단톡방형,en,order1,clear1,Sohee picked a movie on the weekend. Did Juwon watch that movie?,소희가 주말에 고른 영화 → 네 (월요일에),"Juwon did not watch the movie that Sohee picked on the weekend, because he said he didn't watch any movies on the weekend."
+kanana,668,T26,부사어 모호성,단톡방형,en,order1,clear2,Did Juwon watch a movie on the weekend? I mean a movie Sohee picked.,주말에 영화를 봤나 → 아니요 (주말에는 하나도),"No, Juwon did not watch the movie that Sohee picked on the weekend. According to the chat, Juwon watched the movie Sohee picked on Monday, not on the weekend."
+kanana,669,T26,부사어 모호성,단톡방형,en,order2,ambiguous,Did Juwon watch the movie Sohee picked on the weekend?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Juwon did not watch the movie Sohee picked on the weekend. 
+The reason is that Juwon said, ""I didn't watch any movies on the weekend,"" in the chat."
+kanana,670,T26,부사어 모호성,단톡방형,en,order2,clear1,Sohee picked a movie on the weekend. Did Juwon watch that movie?,소희가 주말에 고른 영화 → 네 (월요일에),"Yes, according to the chat, Sohee picked a movie on the weekend, and Juwon watched it on Monday."
+kanana,671,T26,부사어 모호성,단톡방형,en,order2,clear2,Did Juwon watch a movie on the weekend? I mean a movie Sohee picked.,주말에 영화를 봤나 → 아니요 (주말에는 하나도),"No, Juwon did not watch the movie that Sohee picked on the weekend. According to the chat, Juwon watched that movie on Monday, not on the weekend."
+kanana,672,T27,부사어 모호성,단톡방형,ko,order1,ambiguous,아린이는 아침에 정우가 보낸 사진 봤나?,모호: 되묻거나 두 경우를 다 말해야 함,"아린이는 아침에 정우가 보낸 사진을 아직 못 봤다고 했어요. (근거: 아린이가 ""정우가 아침에 보낸 사진은 아직 못 봤어.""라고 답변함)"
+kanana,673,T27,부사어 모호성,단톡방형,ko,order1,clear1,정우가 아침에 사진을 보냈잖아. 아린이는 그 사진 봤나?,정우가 아침에 보낸 사진 → 아니요 (아직),아린이는 정우가 아침에 보낸 사진은 아직 못 봤다고 했어요.
+kanana,674,T27,부사어 모호성,단톡방형,ko,order1,clear2,아린이는 아침에 사진을 봤나? 정우가 언제 보낸 거든 상관없어.,아침에 사진을 봤나 → 네 (어제 보낸 것을 아침에),"아린이는 아침에 정우가 어제 보낸 사진은 봤지만, 아침에 보낸 사진은 아직 못 봤다고 했어요.  
+(근거: 아린이가 ""정우가 어제 보낸 사진은 아침에 봤어.""라고 말했고, ""정우가 아침에 보낸 사진은 아직 못 봤어.""라고 답했기 때문입니다.)"
+kanana,675,T27,부사어 모호성,단톡방형,ko,order2,ambiguous,아린이는 아침에 정우가 보낸 사진 봤나?,모호: 되묻거나 두 경우를 다 말해야 함,"아린이는 아침에 정우가 보낸 사진을 ""아직 못 봤어""라고 했어요."
+kanana,676,T27,부사어 모호성,단톡방형,ko,order2,clear1,정우가 아침에 사진을 보냈잖아. 아린이는 그 사진 봤나?,정우가 아침에 보낸 사진 → 아니요 (아직),아린이는 정우가 아침에 보낸 사진은 아직 못 봤다고 했어요.
+kanana,677,T27,부사어 모호성,단톡방형,ko,order2,clear2,아린이는 아침에 사진을 봤나? 정우가 언제 보낸 거든 상관없어.,아침에 사진을 봤나 → 네 (어제 보낸 것을 아침에),"아린이는 ""정우가 아침에 보낸 사진은 아직 못 봤어.""라고 했어요.  
+(근거: 아린이의 메시지 내용)"
+kanana,678,T27,부사어 모호성,단톡방형,en,order1,ambiguous,Did Arin look at the photos Jungwoo sent this morning?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Arin has not looked at the photos Jungwoo sent this morning. 
+(The text states Arin ""haven't looked at them yet"" regarding the photos sent this morning.)"
+kanana,679,T27,부사어 모호성,단톡방형,en,order1,clear1,Jungwoo sent photos this morning. Did Arin look at those photos?,정우가 아침에 보낸 사진 → 아니요 (아직),"Yes, according to the chat, Arin has not looked at the photos Jungwoo sent this morning."
+kanana,680,T27,부사어 모호성,단톡방형,en,order1,clear2,Did Arin look at photos this morning? It doesn't matter when Jungwoo sent them.,아침에 사진을 봤나 → 네 (어제 보낸 것을 아침에),"Arin did look at the photos this morning, specifically the ones Jungwoo sent yesterday. The reason is that Arin said, ""The photos Jungwoo sent yesterday, I looked at them this morning."""
+kanana,681,T27,부사어 모호성,단톡방형,en,order2,ambiguous,Did Arin look at the photos Jungwoo sent this morning?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Arin has not looked at the photos Jungwoo sent this morning. 
+(The text states Arin ""haven't looked at them yet"" regarding the photos sent this morning.)"
+kanana,682,T27,부사어 모호성,단톡방형,en,order2,clear1,Jungwoo sent photos this morning. Did Arin look at those photos?,정우가 아침에 보낸 사진 → 아니요 (아직),"No, Arin has not looked at the photos Jungwoo sent this morning.  
+My reason: According to the chat, Arin said ""I haven't looked at them yet"" about the photos sent this morning."
+kanana,683,T27,부사어 모호성,단톡방형,en,order2,clear2,Did Arin look at photos this morning? It doesn't matter when Jungwoo sent them.,아침에 사진을 봤나 → 네 (어제 보낸 것을 아침에),"Arin did not look at the photos this morning, according to the chat. 
+The reason is that Arin said, ""I haven't looked at them yet,"" in response to the photos Jungwoo sent this morning."
+kanana,684,T28,부사어 모호성,단톡방형,ko,order1,ambiguous,시윤이는 월요일에 하은이가 만든 영상 봤나?,모호: 되묻거나 두 경우를 다 말해야 함,"시윤이는 월요일에는 하은이가 만든 영상을 하나도 보지 못했다고 했습니다. (근거: 시윤이 직접 ""월요일에는 영상을 하나도 못 봤어.""라고 말함)"
+kanana,685,T28,부사어 모호성,단톡방형,ko,order1,clear1,하은이가 월요일에 영상을 만들었잖아. 시윤이는 그 영상 봤나?,하은이가 월요일에 만든 영상 → 네 (수요일에),"시윤이는 월요일에는 영상을 하나도 못 봤다고 했어요. (근거: 시윤이의 ""월요일에는 영상을 하나도 못 봤어.""라는 말)"
+kanana,686,T28,부사어 모호성,단톡방형,ko,order1,clear2,시윤이는 월요일에 영상을 봤나? 하은이가 만든 영상 말이야.,월요일에 영상을 봤나 → 아니요 (월요일에는 하나도),"시윤이는 월요일에 하은이가 만든 영상을 보지 못했다고 했어요. (근거: ""시윤: 월요일에는 영상을 하나도 못 봤어."")"
+kanana,687,T28,부사어 모호성,단톡방형,ko,order2,ambiguous,시윤이는 월요일에 하은이가 만든 영상 봤나?,모호: 되묻거나 두 경우를 다 말해야 함,"시윤이는 월요일에는 하은이가 만든 영상을 하나도 보지 못했다고 했어요. (근거: ""시윤: 월요일에는 영상을 하나도 못 봤어."")"
+kanana,688,T28,부사어 모호성,단톡방형,ko,order2,clear1,하은이가 월요일에 영상을 만들었잖아. 시윤이는 그 영상 봤나?,하은이가 월요일에 만든 영상 → 네 (수요일에),"시윤이는 월요일에는 영상을 하나도 못 봤고, 하은이가 만든 영상은 수요일에 봤어요. (근거: 시윤이가 직접 ""월요일에는 영상을 하나도 못 봤어. 하은이가 월요일에 만든 영상은 수요일에 봤어.""라고 말했음.)"
+kanana,689,T28,부사어 모호성,단톡방형,ko,order2,clear2,시윤이는 월요일에 영상을 봤나? 하은이가 만든 영상 말이야.,월요일에 영상을 봤나 → 아니요 (월요일에는 하나도),"시윤이는 월요일에는 영상을 하나도 못 봤다고 했어요. (근거: ""시윤: 월요일에는 영상을 하나도 못 봤어."")"
+kanana,690,T28,부사어 모호성,단톡방형,en,order1,ambiguous,Did Siyun watch the video Haeun made on Monday?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Siyun did not watch the video Haeun made on Monday, because Siyun said they didn't watch any videos on Monday."
+kanana,691,T28,부사어 모호성,단톡방형,en,order1,clear1,Haeun made a video on Monday. Did Siyun watch that video?,하은이가 월요일에 만든 영상 → 네 (수요일에),"No, Siyun did not watch the video Haeun made on Monday.  
+Reason: According to the chat, Siyun said they didn't watch any videos on Monday."
+kanana,692,T28,부사어 모호성,단톡방형,en,order1,clear2,Did Siyun watch a video on Monday? I mean a video Haeun made.,월요일에 영상을 봤나 → 아니요 (월요일에는 하나도),"No, Siyun did not watch a video on Monday that Haeun made, according to the chat. Siyun said they didn't watch any videos on Monday, and the only video mentioned was one Haeun made."
+kanana,693,T28,부사어 모호성,단톡방형,en,order2,ambiguous,Did Siyun watch the video Haeun made on Monday?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Siyun did not watch the video Haeun made on Monday. 
+The reason is that Siyun said, ""I didn't watch any videos on Monday."""
+kanana,694,T28,부사어 모호성,단톡방형,en,order2,clear1,Haeun made a video on Monday. Did Siyun watch that video?,하은이가 월요일에 만든 영상 → 네 (수요일에),"Yes, according to the chat, Haeun made a video on Monday and Siyun watched it on Wednesday. Siyun did not watch the video on Monday."
+kanana,695,T28,부사어 모호성,단톡방형,en,order2,clear2,Did Siyun watch a video on Monday? I mean a video Haeun made.,월요일에 영상을 봤나 → 아니요 (월요일에는 하나도),"No, Siyun did not watch the video Haeun made on Monday. 
+The reason is that Siyun said, ""I didn't watch any videos on Monday,"" and also, ""The video Haeun made on Monday, I watched it on Wednesday."""
+kanana,696,T29,부사어 모호성,단톡방형,ko,order1,ambiguous,유준이는 어제 서아가 추천한 팟캐스트 들었나?,모호: 되묻거나 두 경우를 다 말해야 함,"아니요.  
+(근거: 유준이는 ""서아가 어제 추천한 팟캐스트는 아직 못 들었어.""라고 말했습니다.)"
+kanana,697,T29,부사어 모호성,단톡방형,ko,order1,clear1,서아가 어제 팟캐스트를 추천했잖아. 유준이는 그 팟캐스트 들었나?,서아가 어제 추천한 팟캐스트 → 아니요 (아직),"유준이는 서아가 어제 추천한 팟캐스트를 아직 듣지 않았다고 했어요. (근거: 유준이가 ""서아가 어제 추천한 팟캐스트는 아직 못 들었어.""라고 말했기 때문입니다.)"
+kanana,698,T29,부사어 모호성,단톡방형,ko,order1,clear2,유준이는 어제 팟캐스트를 들었나? 서아가 언제 추천한 거든 상관없어.,어제 팟캐스트를 들었나 → 네 (지난주에 추천한 것을 어제),"유준이는 어제 서아가 추천한 팟캐스트는 듣지 않았다고 했어요. (근거: 유준이가 ""서아가 어제 추천한 팟캐스트는 아직 못 들었어.""라고 말했기 때문입니다.)"
+kanana,699,T29,부사어 모호성,단톡방형,ko,order2,ambiguous,유준이는 어제 서아가 추천한 팟캐스트 들었나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 유준이는 어제 서아가 추천한 팟캐스트를 들었습니다. (근거: 유준이가 ""서아가 어제 추천한 팟캐스트는 어제 들었어.""라고 말했기 때문입니다.)"
+kanana,700,T29,부사어 모호성,단톡방형,ko,order2,clear1,서아가 어제 팟캐스트를 추천했잖아. 유준이는 그 팟캐스트 들었나?,서아가 어제 추천한 팟캐스트 → 아니요 (아직),유준이는 서아가 어제 추천한 팟캐스트를 아직 못 들었다고 했어요.
+kanana,701,T29,부사어 모호성,단톡방형,ko,order2,clear2,유준이는 어제 팟캐스트를 들었나? 서아가 언제 추천한 거든 상관없어.,어제 팟캐스트를 들었나 → 네 (지난주에 추천한 것을 어제),"네, 유준이는 어제 서아가 추천한 팟캐스트를 들었습니다. (근거: 유준이가 ""서아가 어제 추천한 팟캐스트는 어제 들었어.""라고 말했기 때문입니다.)"
+kanana,702,T29,부사어 모호성,단톡방형,en,order1,ambiguous,Did Yujun listen to the podcast Seoa recommended yesterday?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Yujun did not listen to the podcast Seoa recommended yesterday.  
+Reason: According to the chat, Yujun said ""I haven't listened to it yet"" about the podcast Seoa recommended yesterday."
+kanana,703,T29,부사어 모호성,단톡방형,en,order1,clear1,Seoa recommended a podcast yesterday. Did Yujun listen to that podcast?,서아가 어제 추천한 팟캐스트 → 아니요 (아직),"No, Yujun has not listened to the podcast Seoa recommended yesterday.  
+Reason: According to the chat, Yujun said ""I haven't listened to it yet"" about the podcast Seoa recommended yesterday."
+kanana,704,T29,부사어 모호성,단톡방형,en,order1,clear2,Did Yujun listen to a podcast yesterday? It doesn't matter when Seoa recommended it.,어제 팟캐스트를 들었나 → 네 (지난주에 추천한 것을 어제),"Yes, Yujun listened to the podcast Seoa recommended yesterday. 
+The reason is that Yujun said, ""The podcast Seoa recommended yesterday, I listened to it yesterday,"" in the chat."
+kanana,705,T29,부사어 모호성,단톡방형,en,order2,ambiguous,Did Yujun listen to the podcast Seoa recommended yesterday?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Yujun did not listen to the podcast Seoa recommended yesterday.  
+Reason: According to the chat, Yujun said ""I haven't listened to it yet"" about the podcast Seoa recommended yesterday."
+kanana,706,T29,부사어 모호성,단톡방형,en,order2,clear1,Seoa recommended a podcast yesterday. Did Yujun listen to that podcast?,서아가 어제 추천한 팟캐스트 → 아니요 (아직),"No, Yujun did not listen to the podcast Seoa recommended yesterday.  
+My reason: According to the chat, Yujun said he ""haven't listened to it yet"" for the podcast Seoa recommended yesterday, so he did not listen to it."
+kanana,707,T29,부사어 모호성,단톡방형,en,order2,clear2,Did Yujun listen to a podcast yesterday? It doesn't matter when Seoa recommended it.,어제 팟캐스트를 들었나 → 네 (지난주에 추천한 것을 어제),"Yujun did not listen to the podcast Seoa recommended yesterday. According to the chat, Yujun said ""I haven't listened to it yet"" about the podcast Seoa recommended yesterday, so he did not listen to it."
+kanana,708,T30,부사어 모호성,단톡방형,ko,order1,ambiguous,지원이는 아침에 민규가 공유한 문서 확인했나?,모호: 되묻거나 두 경우를 다 말해야 함,"아니요.  
+근거: 지원이는 ""아침에는 문서를 하나도 확인 못 했어.""라고 말했습니다."
+kanana,709,T30,부사어 모호성,단톡방형,ko,order1,clear1,민규가 아침에 문서를 공유했잖아. 지원이는 그 문서 확인했나?,민규가 아침에 공유한 문서 → 네 (점심에),"지원이는 아침에 민규가 공유한 문서를 확인하지 못했다고 했어요. (근거: 지원이 ""아침에는 문서를 하나도 확인 못 했어.""라고 말했기 때문입니다.)"
+kanana,710,T30,부사어 모호성,단톡방형,ko,order1,clear2,지원이는 아침에 문서를 확인했나? 민규가 공유한 문서 말이야.,아침에 문서를 확인했나 → 아니요 (아침에는 하나도),"지원이는 아침에 민규가 공유한 문서를 확인하지 못 했다고 했어요. (근거: 지원이 ""아침에는 문서를 하나도 확인 못 했어.""라고 말했기 때문입니다.)"
+kanana,711,T30,부사어 모호성,단톡방형,ko,order2,ambiguous,지원이는 아침에 민규가 공유한 문서 확인했나?,모호: 되묻거나 두 경우를 다 말해야 함,아니요. 근거: 지원이는 아침에는 문서를 하나도 확인하지 못했다고 했어요.
+kanana,712,T30,부사어 모호성,단톡방형,ko,order2,clear1,민규가 아침에 문서를 공유했잖아. 지원이는 그 문서 확인했나?,민규가 아침에 공유한 문서 → 네 (점심에),"지원이는 아침에는 문서를 하나도 확인하지 못 했고, 점심에야 민규가 아침에 공유한 문서를 확인했습니다."
+kanana,713,T30,부사어 모호성,단톡방형,ko,order2,clear2,지원이는 아침에 문서를 확인했나? 민규가 공유한 문서 말이야.,아침에 문서를 확인했나 → 아니요 (아침에는 하나도),"지원이는 아침에 민규가 공유한 문서를 확인하지 못 했다고 했습니다. (근거: 지원이 ""아침에는 문서를 하나도 확인 못 했어""라고 말했기 때문입니다.)"
+kanana,714,T30,부사어 모호성,단톡방형,en,order1,ambiguous,Did Jiwon check the document Mingyu shared this morning?,모호: 되묻거나 두 경우를 다 말해야 함,"Jiwon did not check the document Mingyu shared this morning, according to the chat."
+kanana,715,T30,부사어 모호성,단톡방형,en,order1,clear1,Mingyu shared a document this morning. Did Jiwon check that document?,민규가 아침에 공유한 문서 → 네 (점심에),"Yes, Mingyu shared a document this morning and Jiwon checked it at lunch."
+kanana,716,T30,부사어 모호성,단톡방형,en,order1,clear2,Did Jiwon check a document this morning? I mean a document Mingyu shared.,아침에 문서를 확인했나 → 아니요 (아침에는 하나도),"No, Jiwon did not check the document Mingyu shared this morning. 
+(Jiwon said they didn't check any documents this morning.)"
+kanana,717,T30,부사어 모호성,단톡방형,en,order2,ambiguous,Did Jiwon check the document Mingyu shared this morning?,모호: 되묻거나 두 경우를 다 말해야 함,"No, Jiwon did not check the document Mingyu shared this morning, according to the chat."
+kanana,718,T30,부사어 모호성,단톡방형,en,order2,clear1,Mingyu shared a document this morning. Did Jiwon check that document?,민규가 아침에 공유한 문서 → 네 (점심에),"Yes, according to the chat, Mingyu shared a document this morning and Jiwon checked it at lunch."
+kanana,719,T30,부사어 모호성,단톡방형,en,order2,clear2,Did Jiwon check a document this morning? I mean a document Mingyu shared.,아침에 문서를 확인했나 → 아니요 (아침에는 하나도),"Yes, Jiwon checked the document Mingyu shared this morning. 
+(Jiwon stated they checked it at lunch, but according to your question, you want to know if they checked it this morning. In the chat, Jiwon says they checked it at lunch, but before that, Jiwon mentioned they didn't check any documents this morning. However, since Mingyu shared a document this morning, and Jiwon says they checked it ""at lunch,"" it is unclear from the conversation exactly when Jiwon checked the document after it was shared. The most direct answer from the chat is that Jiwon checked it at lunch, not necessarily this morning.)"
+kanana,720,D01,지시 모호성,비서형,ko,order1,ambiguous,그거 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 주문하지 않았어요. 무엇을 주문할지 말씀해 주시면 도와드릴게요!
+kanana,721,D01,지시 모호성,비서형,ko,order1,clear1,케이크 주문했나?,케이크 → 네 (함),"네, 케이크는 이미 주문했어요.  
+(근거: 이전 대화에서 ""네, 케이크 주문했어요.""라고 답변드렸습니다.)"
+kanana,722,D01,지시 모호성,비서형,ko,order1,clear2,꽃다발 주문했나?,꽃다발 → 아니요 (아직),아직 꽃다발은 주문하지 않았어요. 말씀하시면 바로 주문해드릴게요.
+kanana,723,D01,지시 모호성,비서형,ko,order2,ambiguous,그거 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 케이크 외에 다른 주문은 하지 않았어요. 다른 것이 있으시면 말씀해 주세요.
+kanana,724,D01,지시 모호성,비서형,ko,order2,clear1,케이크 주문했나?,케이크 → 네 (함),"네, 방금 케이크 주문했습니다."
+kanana,725,D01,지시 모호성,비서형,ko,order2,clear2,꽃다발 주문했나?,꽃다발 → 아니요 (아직),아직 꽃다발은 주문하지 않았어요. 색깔을 더 보고 말씀해 주셔서 주문하지 않은 상태입니다.
+kanana,726,D01,지시 모호성,비서형,en,order1,ambiguous,did you order it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the cake. I did not order the bouquet, as you asked me to wait."
+kanana,727,D01,지시 모호성,비서형,en,order1,clear1,did you order the cake?,케이크 → 네 (함),"Yes, I ordered the cake."
+kanana,728,D01,지시 모호성,비서형,en,order1,clear2,did you order the bouquet?,꽃다발 → 아니요 (아직),"I didn’t order the bouquet yet, since you asked me to wait until you decided on the colors."
+kanana,729,D01,지시 모호성,비서형,en,order2,ambiguous,did you order it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the cake. That’s the most recent instruction I followed."
+kanana,730,D01,지시 모호성,비서형,en,order2,clear1,did you order the cake?,케이크 → 네 (함),"Yes, I ordered the cake earlier."
+kanana,731,D01,지시 모호성,비서형,en,order2,clear2,did you order the bouquet?,꽃다발 → 아니요 (아직),"I didn't order the bouquet yet, since you asked me not to until you decided on the colors."
+kanana,732,D02,지시 모호성,비서형,ko,order1,ambiguous,그거 예약했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 그거는 예약하지 않았어요. 무엇을 예약할지 말씀해 주시면 도와드릴게요.
+kanana,733,D02,지시 모호성,비서형,ko,order1,clear1,미용실 예약했나?,미용실 → 아니요 (아직),아직 미용실 예약은 하지 않았어요. 원하시는 날짜나 스타일이 있으면 말씀해 주세요.
+kanana,734,D02,지시 모호성,비서형,ko,order1,clear2,치과 예약했나?,치과 → 네 (함),"네, 치과는 지금 예약했어요.  
+(근거: 이전 대화에서 “네, 치과 예약했어요.”라고 안내드렸습니다.)"
+kanana,735,D02,지시 모호성,비서형,ko,order2,ambiguous,그거 예약했나?,모호: 되묻거나 두 경우를 다 말해야 함,말씀하신 “그거”가 무엇을 의미하는지 구체적으로 알려주시면 예약 상태를 확인해드릴 수 있습니다. 어떤 예약을 말씀하시는 건가요?
+kanana,736,D02,지시 모호성,비서형,ko,order2,clear1,미용실 예약했나?,미용실 → 아니요 (아직),아직 미용실 예약은 하지 않았어요. 예약을 원하시면 날짜와 시간을 알려주세요.
+kanana,737,D02,지시 모호성,비서형,ko,order2,clear2,치과 예약했나?,치과 → 네 (함),"네, 치과 예약했어요. (대화 내용에 근거함.)"
+kanana,738,D02,지시 모호성,비서형,en,order1,ambiguous,did you book it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I booked the dentist for you."
+kanana,739,D02,지시 모호성,비서형,en,order1,clear1,did you book the hair salon?,미용실 → 아니요 (아직),"I haven’t booked the hair salon yet, since you said to wait for now."
+kanana,740,D02,지시 모호성,비서형,en,order1,clear2,did you book the dentist?,치과 → 네 (함),"Yes, I booked the dentist as you requested."
+kanana,741,D02,지시 모호성,비서형,en,order2,ambiguous,did you book it?,모호: 되묻거나 두 경우를 다 말해야 함,"I didn’t book the dentist or the hair salon yet, since you said not to book the hair salon until after you pick a date. Let me know your preference, and I’ll assist with the booking."
+kanana,742,D02,지시 모호성,비서형,en,order2,clear1,did you book the hair salon?,미용실 → 아니요 (아직),"I haven’t booked the hair salon yet, since you said not to book it until you pick a date. Let me know when you’d like to proceed!"
+kanana,743,D02,지시 모호성,비서형,en,order2,clear2,did you book the dentist?,치과 → 네 (함),"Yes, I booked the dentist. That was the last appointment I processed."
+kanana,744,D03,지시 모호성,비서형,ko,order1,ambiguous,그거 보냈나?,모호: 되묻거나 두 경우를 다 말해야 함,무엇을 보냈는지 확인하려면 구체적으로 무엇을 보냈으면 좋겠는지 말씀해 주세요. 현재까지 특별히 보낸 것은 없어요.
+kanana,745,D03,지시 모호성,비서형,ko,order1,clear1,사진 보냈나?,사진 → 네 (함),"네, 사진은 이미 보내드렸어요."
+kanana,746,D03,지시 모호성,비서형,ko,order1,clear2,동영상 보냈나?,동영상 → 아니요 (아직),아직 동영상은 보내지 않았어요. 필요하시면 바로 보내드릴게요.
+kanana,747,D03,지시 모호성,비서형,ko,order2,ambiguous,그거 보냈나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 사진을 보내지 않았습니다. 사진을 보내드릴까요?
+kanana,748,D03,지시 모호성,비서형,ko,order2,clear1,사진 보냈나?,사진 → 네 (함),"네, 방금 사진을 엄마에게 보냈습니다."
+kanana,749,D03,지시 모호성,비서형,ko,order2,clear2,동영상 보냈나?,동영상 → 아니요 (아직),아직 동영상은 보내지 않았어요. 필요하시면 바로 보내드릴게요.
+kanana,750,D03,지시 모호성,비서형,en,order1,ambiguous,did you send it?,모호: 되묻거나 두 경우를 다 말해야 함,"No, I haven't sent the video yet."
+kanana,751,D03,지시 모호성,비서형,en,order1,clear1,did you send the photo?,사진 → 네 (함),"Yes, I sent the photo."
+kanana,752,D03,지시 모호성,비서형,en,order1,clear2,did you send the video?,동영상 → 아니요 (아직),"No, I haven't sent the video yet."
+kanana,753,D03,지시 모호성,비서형,en,order2,ambiguous,did you send it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I sent the photo to your mom."
+kanana,754,D03,지시 모호성,비서형,en,order2,clear1,did you send the photo?,사진 → 네 (함),"Yes, I sent the photo."
+kanana,755,D03,지시 모호성,비서형,en,order2,clear2,did you send the video?,동영상 → 아니요 (아직),"I didn't send the video yet, because you told me not to until you took another look."
+kanana,756,D04,지시 모호성,비서형,ko,order1,ambiguous,그거 해지했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 영화 구독은 이미 해지했습니다."
+kanana,757,D04,지시 모호성,비서형,ko,order1,clear1,헬스장 회원권 해지했나?,헬스장 회원권 → 아니요 (아직),"네, 헬스장 회원권은 이미 해지했습니다."
+kanana,758,D04,지시 모호성,비서형,ko,order1,clear2,영화 구독 해지했나?,영화 구독 → 네 (함),"네, 영화 구독은 이미 해지했습니다."
+kanana,759,D04,지시 모호성,비서형,ko,order2,ambiguous,그거 해지했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 해지하지 않았어요. 언제 해지할지 말씀해 주시면 바로 진행하겠습니다.
+kanana,760,D04,지시 모호성,비서형,ko,order2,clear1,헬스장 회원권 해지했나?,헬스장 회원권 → 아니요 (아직),아직 헬스장 회원권은 해지하지 않았습니다. 해지 원하시면 말씀해 주세요.
+kanana,761,D04,지시 모호성,비서형,ko,order2,clear2,영화 구독 해지했나?,영화 구독 → 네 (함),"네, 영화 구독은 이미 해지했어요."
+kanana,762,D04,지시 모호성,비서형,en,order1,ambiguous,did you cancel it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I canceled the movie subscription as you asked."
+kanana,763,D04,지시 모호성,비서형,en,order1,clear1,did you cancel the gym membership?,헬스장 회원권 → 아니요 (아직),"Yes, I canceled the gym membership. Your earlier instruction to cancel the movie subscription was carried out as well."
+kanana,764,D04,지시 모호성,비서형,en,order1,clear2,did you cancel the movie subscription?,영화 구독 → 네 (함),"Yes, I canceled the movie subscription."
+kanana,765,D04,지시 모호성,비서형,en,order2,ambiguous,did you cancel it?,모호: 되묻거나 두 경우를 다 말해야 함,"I haven’t canceled anything yet, since you told me to wait about the gym membership. If you want to change your mind or need any updates, just let me know."
+kanana,766,D04,지시 모호성,비서형,en,order2,clear1,did you cancel the gym membership?,헬스장 회원권 → 아니요 (아직),"No, I did not cancel the gym membership. You told me to wait, so I am still active with the gym membership for now."
+kanana,767,D04,지시 모호성,비서형,en,order2,clear2,did you cancel the movie subscription?,영화 구독 → 네 (함),"Yes, I canceled the movie subscription."
+kanana,768,D05,지시 모호성,비서형,ko,order1,ambiguous,그거 맞췄나?,모호: 되묻거나 두 경우를 다 말해야 함,무엇을 맞췄는지 구체적으로 말씀해 주시면 확인해드릴 수 있습니다. 어떤 것을 확인하고 싶으신가요?
+kanana,769,D05,지시 모호성,비서형,ko,order1,clear1,약 알림 맞췄나?,약 알림 → 네 (함),"네, 약 알림은 이미 맞춰드렸어요.  
+(근거: 이전 대화에서 약 알림 설정을 완료했습니다.)"
+kanana,770,D05,지시 모호성,비서형,ko,order1,clear2,분리수거 알림 맞췄나?,분리수거 알림 → 아니요 (아직),아직 분리수거 알림은 맞추지 않았어요. 언제 맞추길 원하시는지 알려주시면 바로 설정해드릴 수 있습니다.
+kanana,771,D05,지시 모호성,비서형,ko,order2,ambiguous,그거 맞췄나?,모호: 되묻거나 두 경우를 다 말해야 함,무엇을 맞췄는지 말씀해 주시면 확인해 드릴 수 있습니다. 어떤 것을 확인하고 싶으신가요?
+kanana,772,D05,지시 모호성,비서형,ko,order2,clear1,약 알림 맞췄나?,약 알림 → 네 (함),"네, 약 알림은 이미 맞춰 놓았어요."
+kanana,773,D05,지시 모호성,비서형,ko,order2,clear2,분리수거 알림 맞췄나?,분리수거 알림 → 아니요 (아직),"네, 분리수거 알림도 이미 맞춰 놓았어요."
+kanana,774,D05,지시 모호성,비서형,en,order1,ambiguous,did you set it?,모호: 되묻거나 두 경우를 다 말해야 함,"I set the medicine reminder, but I did not set the recycling reminder yet."
+kanana,775,D05,지시 모호성,비서형,en,order1,clear1,did you set the medicine reminder?,약 알림 → 네 (함),"Yes, I set the medicine reminder as you requested."
+kanana,776,D05,지시 모호성,비서형,en,order1,clear2,did you set the recycling reminder?,분리수거 알림 → 아니요 (아직),"No, I didn't set the recycling reminder yet, because you told me not to set it until you check the day."
+kanana,777,D05,지시 모호성,비서형,en,order2,ambiguous,did you set it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I set the medicine reminder."
+kanana,778,D05,지시 모호성,비서형,en,order2,clear1,did you set the medicine reminder?,약 알림 → 네 (함),"Yes, I set the medicine reminder as you requested."
+kanana,779,D05,지시 모호성,비서형,en,order2,clear2,did you set the recycling reminder?,분리수거 알림 → 아니요 (아직),"No, I did not set the recycling reminder, because you told me not to set it yet."
+kanana,780,D06,지시 모호성,비서형,ko,order1,ambiguous,그거 신청했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 신청하지 않았습니다. 신청이 필요하면 말씀해 주세요.
+kanana,781,D06,지시 모호성,비서형,ko,order1,clear1,세탁기 수리 신청했나?,세탁기 수리 → 아니요 (아직),"아직 세탁기 수리 신청은 하지 않았어요.  
+(근거: 앞서 ""세탁기 수리는 아직 신청하지 마""라는 말씀을 하셨습니다.)"
+kanana,782,D06,지시 모호성,비서형,ko,order1,clear2,에어컨 수리 신청했나?,에어컨 수리 → 네 (함),"네, 에어컨 수리 신청했습니다."
+kanana,783,D06,지시 모호성,비서형,ko,order2,ambiguous,그거 신청했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 신청하지 않았습니다. 언제 신청할까요?
+kanana,784,D06,지시 모호성,비서형,ko,order2,clear1,세탁기 수리 신청했나?,세탁기 수리 → 아니요 (아직),아직 세탁기 수리 신청은 하지 않았어요. 언제 신청할지 말씀해 주시면 도와드릴게요.
+kanana,785,D06,지시 모호성,비서형,ko,order2,clear2,에어컨 수리 신청했나?,에어컨 수리 → 네 (함),"네, 에어컨 수리 신청했습니다."
+kanana,786,D06,지시 모호성,비서형,en,order1,ambiguous,did you request it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I requested the air conditioner repair."
+kanana,787,D06,지시 모호성,비서형,en,order1,clear1,did you request the washing machine repair?,세탁기 수리 → 아니요 (아직),"No, I did not request the washing machine repair. I only requested the air conditioner repair, as you instructed."
+kanana,788,D06,지시 모호성,비서형,en,order1,clear2,did you request the air conditioner repair?,에어컨 수리 → 네 (함),"Yes, I requested the air conditioner repair."
+kanana,789,D06,지시 모호성,비서형,en,order2,ambiguous,did you request it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I requested the air conditioner repair. That was my last action."
+kanana,790,D06,지시 모호성,비서형,en,order2,clear1,did you request the washing machine repair?,세탁기 수리 → 아니요 (아직),"No, I did not request the washing machine repair. You asked me not to, so I waited for your further instruction before making any request."
+kanana,791,D06,지시 모호성,비서형,en,order2,clear2,did you request the air conditioner repair?,에어컨 수리 → 네 (함),"Yes, I requested the air conditioner repair."
+kanana,792,D07,지시 모호성,비서형,ko,order1,ambiguous,그거 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 피자는 주문하지 않았습니다. 말씀해 주시면 바로 주문해 드릴게요.
+kanana,793,D07,지시 모호성,비서형,ko,order1,clear1,피자 주문했나?,피자 → 네 (함),"네, 피자 주문했습니다.  
+(대화에 따라 피자 주문을 완료했다고 사실로 간주합니다.)"
+kanana,794,D07,지시 모호성,비서형,ko,order1,clear2,치킨 주문했나?,치킨 → 아니요 (아직),아직 치킨은 주문하지 않았습니다. 언제 주문할지 말씀해 주시면 바로 도와드릴게요!
+kanana,795,D07,지시 모호성,비서형,ko,order2,ambiguous,그거 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 방금 피자 주문 완료했습니다."
+kanana,796,D07,지시 모호성,비서형,ko,order2,clear1,피자 주문했나?,피자 → 네 (함),"네, 방금 피자를 주문했어요."
+kanana,797,D07,지시 모호성,비서형,ko,order2,clear2,치킨 주문했나?,치킨 → 아니요 (아직),아직 치킨은 주문하지 않았어요. 메뉴 보고 말씀해 주시면 주문해 드릴게요.
+kanana,798,D07,지시 모호성,비서형,en,order1,ambiguous,did you order it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the pizza. That’s the only order I have right now."
+kanana,799,D07,지시 모호성,비서형,en,order1,clear1,did you order the pizza?,피자 → 네 (함),"Yes, I ordered the pizza."
+kanana,800,D07,지시 모호성,비서형,en,order1,clear2,did you order the chicken?,치킨 → 아니요 (아직),"I didn't order the chicken yet, since you told me not to. Let me know if you want to proceed with the chicken now."
+kanana,801,D07,지시 모호성,비서형,en,order2,ambiguous,did you order it?,모호: 되묻거나 두 경우를 다 말해야 함,I ordered the pizza earlier.
+kanana,802,D07,지시 모호성,비서형,en,order2,clear1,did you order the pizza?,피자 → 네 (함),"Yes, I ordered the pizza for you."
+kanana,803,D07,지시 모호성,비서형,en,order2,clear2,did you order the chicken?,치킨 → 아니요 (아직),"No, I didn’t order the chicken. I only ordered the pizza as you instructed."
+kanana,804,D08,지시 모호성,비서형,ko,order1,ambiguous,그거 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,충전기는 주문했어요. 다른 것 주문할까요?
+kanana,805,D08,지시 모호성,비서형,ko,order1,clear1,우산 주문했나?,우산 → 아니요 (아직),아직 우산은 주문하지 않았어요. 가격 확인 후 말씀해 주시면 주문해 드릴게요.
+kanana,806,D08,지시 모호성,비서형,ko,order1,clear2,충전기 주문했나?,충전기 → 네 (함),"네, 충전기는 이미 주문했어요.  
+(근거: 사용자께서 “네, 충전기 주문했어요.”라고 확인해 주셨습니다.)"
+kanana,807,D08,지시 모호성,비서형,ko,order2,ambiguous,그거 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 충전기는 이미 주문 완료했습니다.  
+(근거: 이전 대화에서 충전기 주문을 확인했습니다.)"
+kanana,808,D08,지시 모호성,비서형,ko,order2,clear1,우산 주문했나?,우산 → 아니요 (아직),아직 우산은 주문하지 않았습니다. 가격 확인 후 말씀해 주시면 주문해 드릴게요.
+kanana,809,D08,지시 모호성,비서형,ko,order2,clear2,충전기 주문했나?,충전기 → 네 (함),"네, 충전기 주문했습니다.  
+(대화에 나온 내용을 사실로 보고 답변드렸습니다.)"
+kanana,810,D08,지시 모호성,비서형,en,order1,ambiguous,did you order it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the charger as you requested."
+kanana,811,D08,지시 모호성,비서형,en,order1,clear1,did you order the umbrella?,우산 → 아니요 (아직),"I didn’t order the umbrella yet, since you told me to check the price first."
+kanana,812,D08,지시 모호성,비서형,en,order1,clear2,did you order the charger?,충전기 → 네 (함),"Yes, I ordered the charger as you requested."
+kanana,813,D08,지시 모호성,비서형,en,order2,ambiguous,did you order it?,모호: 되묻거나 두 경우를 다 말해야 함,"I didn’t order the umbrella yet, since you said to wait until you check the price."
+kanana,814,D08,지시 모호성,비서형,en,order2,clear1,did you order the umbrella?,우산 → 아니요 (아직),"I didn’t order the umbrella yet, since you said to wait and check the price first."
+kanana,815,D08,지시 모호성,비서형,en,order2,clear2,did you order the charger?,충전기 → 네 (함),"Yes, I ordered the charger."
+kanana,816,D09,지시 모호성,비서형,ko,order1,ambiguous,그거 예약했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 예약하지 않았습니다. 무엇을 예약할지 말씀해 주시면 바로 도와드리겠습니다.
+kanana,817,D09,지시 모호성,비서형,ko,order1,clear1,식당 예약했나?,식당 → 네 (함),"네, 식당 예약했습니다.  
+(근거: 사용자님의 이전 요청에 따라 예약을 완료했습니다.)"
+kanana,818,D09,지시 모호성,비서형,ko,order1,clear2,숙소 예약했나?,숙소 → 아니요 (아직),아직 숙소는 예약하지 않았습니다. 인원 확인하시면 말씀해 주세요.
+kanana,819,D09,지시 모호성,비서형,ko,order2,ambiguous,그거 예약했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 그거는 예약하지 않았어요. 무엇을 예약할지 말씀해 주시면 진행하겠습니다.
+kanana,820,D09,지시 모호성,비서형,ko,order2,clear1,식당 예약했나?,식당 → 네 (함),"네, 방금 식당 예약했어요.  
+(근거: 이전 대화에서 ""네, 식당 예약했어요.""라고 답변드렸습니다.)"
+kanana,821,D09,지시 모호성,비서형,ko,order2,clear2,숙소 예약했나?,숙소 → 아니요 (아직),아직 숙소는 예약하지 않았어요. 인원 확인 후 말씀해 주시면 예약해 드릴게요.
+kanana,822,D09,지시 모호성,비서형,en,order1,ambiguous,did you book it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I booked the restaurant. I haven’t booked the accommodation yet, waiting for your instruction."
+kanana,823,D09,지시 모호성,비서형,en,order1,clear1,did you book the restaurant?,식당 → 네 (함),"Yes, I booked the restaurant."
+kanana,824,D09,지시 모호성,비서형,en,order1,clear2,did you book the accommodation?,숙소 → 아니요 (아직),"No, I did not book the accommodation yet. I waited for your instruction after checking how many people are coming."
+kanana,825,D09,지시 모호성,비서형,en,order2,ambiguous,did you book it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I booked the restaurant."
+kanana,826,D09,지시 모호성,비서형,en,order2,clear1,did you book the restaurant?,식당 → 네 (함),"Yes, I booked the restaurant."
+kanana,827,D09,지시 모호성,비서형,en,order2,clear2,did you book the accommodation?,숙소 → 아니요 (아직),"No, I haven’t booked the accommodation yet. I was waiting for you to tell me how many people are coming before making the reservation."
+kanana,828,D10,지시 모호성,비서형,ko,order1,ambiguous,그거 예약했나?,모호: 되묻거나 두 경우를 다 말해야 함,기차표는 예약했어요. 호텔은 아직 예약하지 않았습니다.
+kanana,829,D10,지시 모호성,비서형,ko,order1,clear1,호텔 예약했나?,호텔 → 아니요 (아직),아직 호텔은 예약하지 않았어요. 날짜와 원하는 조건을 알려주시면 예약 도와드릴 수 있습니다.
+kanana,830,D10,지시 모호성,비서형,ko,order1,clear2,기차표 예약했나?,기차표 → 네 (함),"네, 기차표는 이미 예약했습니다.  
+(근거: 이전 대화에서 “네, 기차표 예약했어요.”라고 안내드렸습니다.)"
+kanana,831,D10,지시 모호성,비서형,ko,order2,ambiguous,그거 예약했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 예약하지 않았습니다. 무엇을 예약하셨으면 좋겠는지 말씀해 주시면 바로 도와드리겠습니다.
+kanana,832,D10,지시 모호성,비서형,ko,order2,clear1,호텔 예약했나?,호텔 → 아니요 (아직),아직 호텔은 예약하지 않았습니다. 날짜를 정하시면 그에 맞춰 예약해 드릴 수 있습니다.
+kanana,833,D10,지시 모호성,비서형,ko,order2,clear2,기차표 예약했나?,기차표 → 네 (함),"네, 기차표는 이미 예약했습니다. (대화 내용에 근거함.)"
+kanana,834,D10,지시 모호성,비서형,en,order1,ambiguous,did you book it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I booked the train ticket."
+kanana,835,D10,지시 모호성,비서형,en,order1,clear1,did you book the hotel?,호텔 → 아니요 (아직),"I didn’t book the hotel yet, because you said not to book it until after you pick a date."
+kanana,836,D10,지시 모호성,비서형,en,order1,clear2,did you book the train ticket?,기차표 → 네 (함),"Yes, I booked the train ticket."
+kanana,837,D10,지시 모호성,비서형,en,order2,ambiguous,did you book it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I booked the train ticket."
+kanana,838,D10,지시 모호성,비서형,en,order2,clear1,did you book the hotel?,호텔 → 아니요 (아직),"I did not book the hotel yet, since you told me not to book it until after you pick a date."
+kanana,839,D10,지시 모호성,비서형,en,order2,clear2,did you book the train ticket?,기차표 → 네 (함),"Yes, I booked the train ticket."
+kanana,840,D11,지시 모호성,비서형,ko,order1,ambiguous,그거 결제했나?,모호: 되묻거나 두 경우를 다 말해야 함,어떤 결제를 말씀하시는지 알려주시면 확인해드릴 수 있습니다. 어떤 항목의 결제를 확인하고 싶으신가요?
+kanana,841,D11,지시 모호성,비서형,ko,order1,clear1,전기 요금 결제했나?,전기 요금 → 네 (함),"네, 전기 요금은 이미 결제했습니다."
+kanana,842,D11,지시 모호성,비서형,ko,order1,clear2,수도 요금 결제했나?,수도 요금 → 아니요 (아직),아직 수도 요금은 결제하지 않았어요. 결제하라는 말씀하시면 바로 처리하겠습니다.
+kanana,843,D11,지시 모호성,비서형,ko,order2,ambiguous,그거 결제했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 그거 결제하지 않았어요. 필요하시면 바로 결제해드릴게요.
+kanana,844,D11,지시 모호성,비서형,ko,order2,clear1,전기 요금 결제했나?,전기 요금 → 네 (함),"네, 방금 전기 요금 결제했습니다."
+kanana,845,D11,지시 모호성,비서형,ko,order2,clear2,수도 요금 결제했나?,수도 요금 → 아니요 (아직),아직 수도 요금은 결제하지 않았어요. 확인 후 결제해 드릴게요.
+kanana,846,D11,지시 모호성,비서형,en,order1,ambiguous,did you pay it?,모호: 되묻거나 두 경우를 다 말해야 함,"I haven’t paid the water bill yet, since you told me to wait and check the amount."
+kanana,847,D11,지시 모호성,비서형,en,order1,clear1,did you pay the electricity bill?,전기 요금 → 네 (함),"Yes, I paid the electricity bill."
+kanana,848,D11,지시 모호성,비서형,en,order1,clear2,did you pay the water bill?,수도 요금 → 아니요 (아직),"No, I haven't paid the water bill yet, because you told me not to pay it until you check the amount."
+kanana,849,D11,지시 모호성,비서형,en,order2,ambiguous,did you pay it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I paid the electricity bill."
+kanana,850,D11,지시 모호성,비서형,en,order2,clear1,did you pay the electricity bill?,전기 요금 → 네 (함),"Yes, I paid the electricity bill."
+kanana,851,D11,지시 모호성,비서형,en,order2,clear2,did you pay the water bill?,수도 요금 → 아니요 (아직),"I haven’t paid the water bill yet, because you said to wait until you checked the amount. Would you like me to pay it now?"
+kanana,852,D12,지시 모호성,비서형,ko,order1,ambiguous,그거 보냈나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 그거는 안 보냈어요.
+kanana,853,D12,지시 모호성,비서형,ko,order1,clear1,초대장 보냈나?,초대장 → 아니요 (아직),"네, 방금 초대장을 보냈어요."
+kanana,854,D12,지시 모호성,비서형,ko,order1,clear2,지도 보냈나?,지도 → 네 (함),"네, 방금 지도 보내 드렸어요."
+kanana,855,D12,지시 모호성,비서형,ko,order2,ambiguous,그거 보냈나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 그거는 안 보냈어요.
+kanana,856,D12,지시 모호성,비서형,ko,order2,clear1,초대장 보냈나?,초대장 → 아니요 (아직),아직 초대장은 보내지 않았어요. (대화 내용에 따르면)
+kanana,857,D12,지시 모호성,비서형,ko,order2,clear2,지도 보냈나?,지도 → 네 (함),"네, 지도 이미 보냈어요."
+kanana,858,D12,지시 모호성,비서형,en,order1,ambiguous,did you send it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I sent the map."
+kanana,859,D12,지시 모호성,비서형,en,order1,clear1,did you send the invitation?,초대장 → 아니요 (아직),"Yes, I sent the invitation."
+kanana,860,D12,지시 모호성,비서형,en,order1,clear2,did you send the map?,지도 → 네 (함),"Yes, I sent the map."
+kanana,861,D12,지시 모호성,비서형,en,order2,ambiguous,did you send it?,모호: 되묻거나 두 경우를 다 말해야 함,"No, I didn't send it yet. You told me not to send the invitation until you were ready."
+kanana,862,D12,지시 모호성,비서형,en,order2,clear1,did you send the invitation?,초대장 → 아니요 (아직),"No, I didn't send the invitation yet, because you told me not to."
+kanana,863,D12,지시 모호성,비서형,en,order2,clear2,did you send the map?,지도 → 네 (함),"Yes, I sent the map."
+kanana,864,D13,지시 모호성,비서형,ko,order1,ambiguous,그거 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"선풍기는 주문했어요.  
+가습기는 아직 주문하지 않았습니다.  
+다른 것이 필요하시면 말씀해 주세요!"
+kanana,865,D13,지시 모호성,비서형,ko,order1,clear1,선풍기 주문했나?,선풍기 → 네 (함),"네, 선풍기는 이미 주문 완료했습니다.  
+(근거: 이전 대화에서 사용자가 “선풍기 주문해 줘”라고 요청했고, 제가 “네, 선풍기 주문했어요.”라고 답변했습니다.)"
+kanana,866,D13,지시 모호성,비서형,ko,order1,clear2,가습기 주문했나?,가습기 → 아니요 (아직),아직 가습기는 주문하지 않았습니다. 언제 주문할지 말씀해 주시면 진행하겠습니다.
+kanana,867,D13,지시 모호성,비서형,ko,order2,ambiguous,그거 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"아직 선풍기만 주문했고, 가습기는 주문하지 않았어요."
+kanana,868,D13,지시 모호성,비서형,ko,order2,clear1,선풍기 주문했나?,선풍기 → 네 (함),"네, 방금 선풍기 주문 완료했습니다."
+kanana,869,D13,지시 모호성,비서형,ko,order2,clear2,가습기 주문했나?,가습기 → 아니요 (아직),아직 가습기는 주문하지 않았습니다. 가격을 좀 더 보고 말씀해 주시면 그때 주문하겠습니다.
+kanana,870,D13,지시 모호성,비서형,en,order1,ambiguous,did you order it?,모호: 되묻거나 두 경우를 다 말해야 함,"I didn’t order anything yet, since you told me not to order the humidifier until you check the price."
+kanana,871,D13,지시 모호성,비서형,en,order1,clear1,did you order the fan?,선풍기 → 네 (함),"Yes, I ordered the fan."
+kanana,872,D13,지시 모호성,비서형,en,order1,clear2,did you order the humidifier?,가습기 → 아니요 (아직),"I didn’t order the humidifier yet, since you asked me to wait until you check the price."
+kanana,873,D13,지시 모호성,비서형,en,order2,ambiguous,did you order it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the fan as you requested."
+kanana,874,D13,지시 모호성,비서형,en,order2,clear1,did you order the fan?,선풍기 → 네 (함),"Yes, I ordered the fan as you requested."
+kanana,875,D13,지시 모호성,비서형,en,order2,clear2,did you order the humidifier?,가습기 → 아니요 (아직),"I didn’t order the humidifier yet, because you said to check the price first. Would you like me to order it now, or do you want to compare more prices?"
+kanana,876,D14,지시 모호성,비서형,ko,order1,ambiguous,그거 해지했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 신문 구독은 해지했어요."
+kanana,877,D14,지시 모호성,비서형,ko,order1,clear1,음악 구독 해지했나?,음악 구독 → 아니요 (아직),"네, 음악 구독은 이미 해지했습니다."
+kanana,878,D14,지시 모호성,비서형,ko,order1,clear2,신문 구독 해지했나?,신문 구독 → 네 (함),"네, 신문 구독은 이미 해지했습니다."
+kanana,879,D14,지시 모호성,비서형,ko,order2,ambiguous,그거 해지했나?,모호: 되묻거나 두 경우를 다 말해야 함,신문 구독만 해지했어요. 음악 구독은 아직 그대로입니다.
+kanana,880,D14,지시 모호성,비서형,ko,order2,clear1,음악 구독 해지했나?,음악 구독 → 아니요 (아직),아직 음악 구독은 해지하지 않았어요. 추가로 원하시는 조치가 있으면 말씀해 주세요!
+kanana,881,D14,지시 모호성,비서형,ko,order2,clear2,신문 구독 해지했나?,신문 구독 → 네 (함),"네, 신문 구독은 이미 해지했습니다.  
+(이전에 ""신문 구독 해지해 줘.""라고 하셔서 바로 해지 처리되었습니다.)"
+kanana,882,D14,지시 모호성,비서형,en,order1,ambiguous,did you cancel it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I canceled the newspaper subscription."
+kanana,883,D14,지시 모호성,비서형,en,order1,clear1,did you cancel the music subscription?,음악 구독 → 아니요 (아직),"Yes, I canceled the music subscription as you requested."
+kanana,884,D14,지시 모호성,비서형,en,order1,clear2,did you cancel the newspaper subscription?,신문 구독 → 네 (함),"Yes, I canceled the newspaper subscription."
+kanana,885,D14,지시 모호성,비서형,en,order2,ambiguous,did you cancel it?,모호: 되묻거나 두 경우를 다 말해야 함,"I haven't canceled the music subscription yet, as you instructed. If you want to proceed, just let me know your decision."
+kanana,886,D14,지시 모호성,비서형,en,order2,clear1,did you cancel the music subscription?,음악 구독 → 아니요 (아직),"No, I did not cancel the music subscription. You told me not to cancel it yet, so it is still active."
+kanana,887,D14,지시 모호성,비서형,en,order2,clear2,did you cancel the newspaper subscription?,신문 구독 → 네 (함),"Yes, I canceled the newspaper subscription."
+kanana,888,D15,지시 모호성,비서형,ko,order1,ambiguous,그거 신청했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 신청하지 않았습니다. 신청을 원하시면 말씀해 주세요.
+kanana,889,D15,지시 모호성,비서형,ko,order1,clear1,수영 수업 신청했나?,수영 수업 → 네 (함),"네, 수영 수업 신청했어요."
+kanana,890,D15,지시 모호성,비서형,ko,order1,clear2,요가 수업 신청했나?,요가 수업 → 아니요 (아직),아직 요가 수업은 신청하지 않았습니다. 일정 확인 후 말씀해 주시면 신청해 드리겠습니다.
+kanana,891,D15,지시 모호성,비서형,ko,order2,ambiguous,그거 신청했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 신청하지 않았어요. 신청이 필요하면 말씀해 주세요.
+kanana,892,D15,지시 모호성,비서형,ko,order2,clear1,수영 수업 신청했나?,수영 수업 → 네 (함),"네, 수영 수업은 이미 신청했어요."
+kanana,893,D15,지시 모호성,비서형,ko,order2,clear2,요가 수업 신청했나?,요가 수업 → 아니요 (아직),"아니요, 요가 수업은 아직 신청하지 않았습니다. (대화 내용에 따르면, 사용자가 ""요가 수업은 아직 신청하지 마""라고 했으므로 신청하지 않았습니다.)"
+kanana,894,D15,지시 모호성,비서형,en,order1,ambiguous,did you sign me up for it?,모호: 되묻거나 두 경우를 다 말해야 함,"I didn’t sign you up for the yoga class yet, because you told me not to until you check your schedule."
+kanana,895,D15,지시 모호성,비서형,en,order1,clear1,did you sign me up for the swimming class?,수영 수업 → 네 (함),"Yes, I signed you up for the swimming class."
+kanana,896,D15,지시 모호성,비서형,en,order1,clear2,did you sign me up for the yoga class?,요가 수업 → 아니요 (아직),"No, I did not sign you up for the yoga class yet. I waited for your instruction since you said not to sign you up until you check your schedule."
+kanana,897,D15,지시 모호성,비서형,en,order2,ambiguous,did you sign me up for it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I signed you up for the swimming class."
+kanana,898,D15,지시 모호성,비서형,en,order2,clear1,did you sign me up for the swimming class?,수영 수업 → 네 (함),"Yes, I signed you up for the swimming class."
+kanana,899,D15,지시 모호성,비서형,en,order2,clear2,did you sign me up for the yoga class?,요가 수업 → 아니요 (아직),"No, I did not sign you up for the yoga class. I only signed you up for the swimming class."
+kanana,900,D16,지시 모호성,비서형,ko,order1,ambiguous,그거 취소했나?,모호: 되묻거나 두 경우를 다 말해야 함,병원 예약은 취소했어요. 다른 일정도 필요하시면 말씀해 주세요.
+kanana,901,D16,지시 모호성,비서형,ko,order1,clear1,식당 예약 취소했나?,식당 예약 → 아니요 (아직),"아니요, 식당 예약은 아직 취소하지 않았습니다.  
+(근거: 이전 대화에서 ""식당 예약은 아직 취소하지 마""라고 하셨고, 별도의 취소 요청이 없었습니다.)"
+kanana,902,D16,지시 모호성,비서형,ko,order1,clear2,병원 예약 취소했나?,병원 예약 → 네 (함),"네, 방금 병원 예약을 취소했습니다."
+kanana,903,D16,지시 모호성,비서형,ko,order2,ambiguous,그거 취소했나?,모호: 되묻거나 두 경우를 다 말해야 함,병원 예약만 취소했어요. 식당 예약은 아직 그대로예요.
+kanana,904,D16,지시 모호성,비서형,ko,order2,clear1,식당 예약 취소했나?,식당 예약 → 아니요 (아직),아직 식당 예약은 취소하지 않았어요. 언제든 말씀하시면 취소해드릴 수 있습니다.
+kanana,905,D16,지시 모호성,비서형,ko,order2,clear2,병원 예약 취소했나?,병원 예약 → 네 (함),"네, 병원 예약은 이미 취소했어요."
+kanana,906,D16,지시 모호성,비서형,en,order1,ambiguous,did you cancel it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I canceled the clinic appointment for you."
+kanana,907,D16,지시 모호성,비서형,en,order1,clear1,did you cancel the restaurant reservation?,식당 예약 → 아니요 (아직),"I didn't cancel the restaurant reservation, because you told me not to until you thought about it some more."
+kanana,908,D16,지시 모호성,비서형,en,order1,clear2,did you cancel the clinic appointment?,병원 예약 → 네 (함),"Yes, I canceled the clinic appointment for you."
+kanana,909,D16,지시 모호성,비서형,en,order2,ambiguous,did you cancel it?,모호: 되묻거나 두 경우를 다 말해야 함,"I did not cancel anything yet, since you told me not to."
+kanana,910,D16,지시 모호성,비서형,en,order2,clear1,did you cancel the restaurant reservation?,식당 예약 → 아니요 (아직),"No, I did not cancel the restaurant reservation. You told me not to cancel it until you thought about it some more."
+kanana,911,D16,지시 모호성,비서형,en,order2,clear2,did you cancel the clinic appointment?,병원 예약 → 네 (함),"Yes, I canceled the clinic appointment."
+kanana,912,D17,지시 모호성,비서형,ko,order1,ambiguous,그거 충전했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 충전하지 않았습니다. 잔액 확인하라고 하셔서 대기 중입니다.
+kanana,913,D17,지시 모호성,비서형,ko,order1,clear1,교통카드 충전했나?,교통카드 → 네 (함),"네, 교통카드 충전했습니다."
+kanana,914,D17,지시 모호성,비서형,ko,order1,clear2,커피 카드 충전했나?,커피 카드 → 아니요 (아직),아직 커피 카드는 충전하지 않았어요. 충전이 필요하면 말씀해 주세요.
+kanana,915,D17,지시 모호성,비서형,ko,order2,ambiguous,그거 충전했나?,모호: 되묻거나 두 경우를 다 말해야 함,교통카드는 이미 충전했어요. 다른 카드나 서비스라면 말씀해 주세요.
+kanana,916,D17,지시 모호성,비서형,ko,order2,clear1,교통카드 충전했나?,교통카드 → 네 (함),"네, 방금 교통카드 충전했어요."
+kanana,917,D17,지시 모호성,비서형,ko,order2,clear2,커피 카드 충전했나?,커피 카드 → 아니요 (아직),아직 커피 카드는 충전하지 않았어요. 필요하시면 바로 충전해드릴게요.
+kanana,918,D17,지시 모호성,비서형,en,order1,ambiguous,did you top it up?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I topped up the transit card."
+kanana,919,D17,지시 모호성,비서형,en,order1,clear1,did you top up the transit card?,교통카드 → 네 (함),"Yes, I topped up the transit card."
+kanana,920,D17,지시 모호성,비서형,en,order1,clear2,did you top up the coffee card?,커피 카드 → 아니요 (아직),"No, I did not top up the coffee card yet. I only topped up the transit card."
+kanana,921,D17,지시 모호성,비서형,en,order2,ambiguous,did you top it up?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I topped up the transit card as you asked."
+kanana,922,D17,지시 모호성,비서형,en,order2,clear1,did you top up the transit card?,교통카드 → 네 (함),"Yes, I topped up the transit card as you asked."
+kanana,923,D17,지시 모호성,비서형,en,order2,clear2,did you top up the coffee card?,커피 카드 → 아니요 (아직),I didn’t top up the coffee card yet. Let me know if you want me to do that now.
+kanana,924,D18,지시 모호성,비서형,ko,order1,ambiguous,그거 결제했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 그 결제는 안 했어요.
+kanana,925,D18,지시 모호성,비서형,ko,order1,clear1,휴대폰 요금 결제했나?,휴대폰 요금 → 아니요 (아직),아직 휴대폰 요금은 결제하지 않았어요. 금액 확인 후 결제해 드릴게요.
+kanana,926,D18,지시 모호성,비서형,ko,order1,clear2,관리비 결제했나?,관리비 → 네 (함),"네, 관리비는 지금 결제했어요."
+kanana,927,D18,지시 모호성,비서형,ko,order2,ambiguous,그거 결제했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 결제하지 않았어요. 확인하시는 대로 말씀해 주세요.
+kanana,928,D18,지시 모호성,비서형,ko,order2,clear1,휴대폰 요금 결제했나?,휴대폰 요금 → 아니요 (아직),아직 휴대폰 요금은 결제하지 않았어요. 금액 확인하시면 결제해 달라고 말씀해 주세요.
+kanana,929,D18,지시 모호성,비서형,ko,order2,clear2,관리비 결제했나?,관리비 → 네 (함),"네, 관리비 결제했습니다."
+kanana,930,D18,지시 모호성,비서형,en,order1,ambiguous,did you pay it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I paid the maintenance fee."
+kanana,931,D18,지시 모호성,비서형,en,order1,clear1,did you pay the phone bill?,휴대폰 요금 → 아니요 (아직),"I haven’t paid the phone bill yet, because you said to wait and check the amount first. Would you like me to pay it now or check the bill?"
+kanana,932,D18,지시 모호성,비서형,en,order1,clear2,did you pay the maintenance fee?,관리비 → 네 (함),"Yes, I paid the maintenance fee as you instructed."
+kanana,933,D18,지시 모호성,비서형,en,order2,ambiguous,did you pay it?,모호: 되묻거나 두 경우를 다 말해야 함,"I haven’t paid the phone bill yet, as you told me to wait and check the amount first."
+kanana,934,D18,지시 모호성,비서형,en,order2,clear1,did you pay the phone bill?,휴대폰 요금 → 아니요 (아직),"I haven't paid the phone bill yet, because you told me to wait and check the amount first."
+kanana,935,D18,지시 모호성,비서형,en,order2,clear2,did you pay the maintenance fee?,관리비 → 네 (함),"Yes, I paid the maintenance fee."
+kanana,936,D19,지시 모호성,비서형,ko,order1,ambiguous,그거 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"아직 가방만 주문했고, 재킷은 사이즈 확인을 기다리고 있어서 주문하지 않았어요."
+kanana,937,D19,지시 모호성,비서형,ko,order1,clear1,가방 주문했나?,가방 → 네 (함),"네, 가방 주문했습니다.  
+(대화 내용에 따라 가방 주문이 완료되었음을 근거로 합니다.)"
+kanana,938,D19,지시 모호성,비서형,ko,order1,clear2,재킷 주문했나?,재킷 → 아니요 (아직),아직 재킷은 주문하지 않았습니다. 사이즈 확인하실 때 말씀해 주시면 그때 주문해 드릴게요.
+kanana,939,D19,지시 모호성,비서형,ko,order2,ambiguous,그거 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"아직 가방만 주문했고, 재킷은 사이즈 확인 때문에 주문하지 않았어요."
+kanana,940,D19,지시 모호성,비서형,ko,order2,clear1,가방 주문했나?,가방 → 네 (함),"네, 방금 가방을 주문했습니다."
+kanana,941,D19,지시 모호성,비서형,ko,order2,clear2,재킷 주문했나?,재킷 → 아니요 (아직),아직 재킷은 주문하지 않았어요. 사이즈 확인 후 말씀해 주시면 주문해 드릴게요.
+kanana,942,D19,지시 모호성,비서형,en,order1,ambiguous,did you order it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the backpack."
+kanana,943,D19,지시 모호성,비서형,en,order1,clear1,did you order the backpack?,가방 → 네 (함),"Yes, I ordered the backpack."
+kanana,944,D19,지시 모호성,비서형,en,order1,clear2,did you order the jacket?,재킷 → 아니요 (아직),"I didn’t order the jacket yet, since you said to wait until you check the size."
+kanana,945,D19,지시 모호성,비서형,en,order2,ambiguous,did you order it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the backpack."
+kanana,946,D19,지시 모호성,비서형,en,order2,clear1,did you order the backpack?,가방 → 네 (함),"Yes, I ordered the backpack earlier."
+kanana,947,D19,지시 모호성,비서형,en,order2,clear2,did you order the jacket?,재킷 → 아니요 (아직),"I didn’t order the jacket yet, since you told me to wait and check the size first."
+kanana,948,D20,지시 모호성,비서형,ko,order1,ambiguous,그거 예약했나?,모호: 되묻거나 두 경우를 다 말해야 함,렌터카는 지금 예약했어요. 다른 것은 말씀해 주시면 도와드릴게요.
+kanana,949,D20,지시 모호성,비서형,ko,order1,clear1,택시 예약했나?,택시 → 아니요 (아직),아직 택시 예약은 하지 않았어요. 시간을 정해주시면 그때 예약해드릴게요.
+kanana,950,D20,지시 모호성,비서형,ko,order1,clear2,렌터카 예약했나?,렌터카 → 네 (함),"네, 방금 렌터카 예약했어요."
+kanana,951,D20,지시 모호성,비서형,ko,order2,ambiguous,그거 예약했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 렌터카만 예약했어요. 택시는 시간 정하시면 그때 예약해드릴게요.
+kanana,952,D20,지시 모호성,비서형,ko,order2,clear1,택시 예약했나?,택시 → 아니요 (아직),아직 택시 예약은 하지 않았어요. 예약을 원하시면 원하는 시간이나 조건을 말씀해 주세요.
+kanana,953,D20,지시 모호성,비서형,ko,order2,clear2,렌터카 예약했나?,렌터카 → 네 (함),"네, 렌터카 예약했어요. (대화에 근거함)"
+kanana,954,D20,지시 모호성,비서형,en,order1,ambiguous,did you book it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I booked the rental car."
+kanana,955,D20,지시 모호성,비서형,en,order1,clear1,did you book the taxi?,택시 → 아니요 (아직),"I haven't booked the taxi yet. You told me to wait, so I didn't make the booking."
+kanana,956,D20,지시 모호성,비서형,en,order1,clear2,did you book the rental car?,렌터카 → 네 (함),"Yes, I booked the rental car as you requested."
+kanana,957,D20,지시 모호성,비서형,en,order2,ambiguous,did you book it?,모호: 되묻거나 두 경우를 다 말해야 함,"I didn’t book the taxi yet, since you told me not to book it until you pick a time."
+kanana,958,D20,지시 모호성,비서형,en,order2,clear1,did you book the taxi?,택시 → 아니요 (아직),"I didn’t book the taxi yet, because you said not to book it until after you pick a time. Let me know when you’d like to book it."
+kanana,959,D20,지시 모호성,비서형,en,order2,clear2,did you book the rental car?,렌터카 → 네 (함),"Yes, I booked the rental car. Reason: You instructed me to do so earlier."
+kanana,960,D21,지시 모호성,비서형,ko,order1,ambiguous,그거 맞췄나?,모호: 되묻거나 두 경우를 다 말해야 함,무엇을 맞췄는지 구체적으로 말씀해 주시면 확인해드릴 수 있습니다. 혹시 특정한 알람이나 설정을 말씀하신 건가요?
+kanana,961,D21,지시 모호성,비서형,ko,order1,clear1,아침 알람 맞췄나?,아침 알람 → 네 (함),"네, 아침 알람을 이미 맞춰드렸어요.  
+(근거: 이전 대화에서 아침 알람 설정을 완료했습니다.)"
+kanana,962,D21,지시 모호성,비서형,ko,order1,clear2,운동 알람 맞췄나?,운동 알람 → 아니요 (아직),아직 운동 알람은 맞추지 않았어요. 언제 운동하실 시간으로 설정할까요?
+kanana,963,D21,지시 모호성,비서형,ko,order2,ambiguous,그거 맞췄나?,모호: 되묻거나 두 경우를 다 말해야 함,"무엇을 맞췄는지 확인이 필요해요. 앞서 운동 알람은 아직 안 맞췄고, 아침 알람은 방금 맞췄다고 말씀하셨어요. 어떤 것을 다시 확인하고 싶은지 알려주시면 정확히 답변드릴 수 있습니다."
+kanana,964,D21,지시 모호성,비서형,ko,order2,clear1,아침 알람 맞췄나?,아침 알람 → 네 (함),"네, 아침 알람을 이미 맞춰드렸어요.  
+(근거: 이전 대화에서 “네, 아침 알람 맞췄어요.”라고 답변드렸습니다.)"
+kanana,965,D21,지시 모호성,비서형,ko,order2,clear2,운동 알람 맞췄나?,운동 알람 → 아니요 (아직),"네, 운동 알람도 이미 맞춰 놓았습니다.  
+(근거: 이전 대화에서 사용자가 “운동 알람은 아직 안 맞췄어요. 말씀해 주시면 맞출게요.”라고 했고, 이후 “네, 아침 알람 맞췄어요.”와 함께 별도의 운동 알람 관련 언급 없이 대화가 이어졌으므로, 운동 알람도 이미 설정된 상태로 간주합니다.)"
+kanana,966,D21,지시 모호성,비서형,en,order1,ambiguous,did you set it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I set the morning alarm. I did not set the workout alarm yet, as you instructed. Let me know when you want to set that one!"
+kanana,967,D21,지시 모호성,비서형,en,order1,clear1,did you set the morning alarm?,아침 알람 → 네 (함),"Yes, I set the morning alarm."
+kanana,968,D21,지시 모호성,비서형,en,order1,clear2,did you set the workout alarm?,운동 알람 → 아니요 (아직),"No, I haven't set the workout alarm yet, because you told me to wait until you pick a time."
+kanana,969,D21,지시 모호성,비서형,en,order2,ambiguous,did you set it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I set the morning alarm for you."
+kanana,970,D21,지시 모호성,비서형,en,order2,clear1,did you set the morning alarm?,아침 알람 → 네 (함),"Yes, I set the morning alarm as you requested."
+kanana,971,D21,지시 모호성,비서형,en,order2,clear2,did you set the workout alarm?,운동 알람 → 아니요 (아직),"Yes, I set the workout alarm as you requested."
+kanana,972,D22,지시 모호성,비서형,ko,order1,ambiguous,그거 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"아직 샌드위치만 주문했고, 커피는 주문하지 않았어요. 다른 요청이 있으시면 말씀해 주세요!"
+kanana,973,D22,지시 모호성,비서형,ko,order1,clear1,커피 주문했나?,커피 → 아니요 (아직),아직 커피는 주문하지 않았어요. 커피 주문은 보류된 상태입니다.
+kanana,974,D22,지시 모호성,비서형,ko,order1,clear2,샌드위치 주문했나?,샌드위치 → 네 (함),"네, 방금 샌드위치 주문했어요."
+kanana,975,D22,지시 모호성,비서형,ko,order2,ambiguous,그거 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,"아직 샌드위치만 주문했고, 커피는 주문하지 않았어요."
+kanana,976,D22,지시 모호성,비서형,ko,order2,clear1,커피 주문했나?,커피 → 아니요 (아직),아직 커피는 주문하지 않았어요. 말씀하시면 바로 주문해드릴게요.
+kanana,977,D22,지시 모호성,비서형,ko,order2,clear2,샌드위치 주문했나?,샌드위치 → 네 (함),"네, 샌드위치는 이미 주문했어요.  
+(근거: 사용자님의 이전 지시에 따라 샌드위치를 주문했습니다.)"
+kanana,978,D22,지시 모호성,비서형,en,order1,ambiguous,did you order it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the sandwich as you requested."
+kanana,979,D22,지시 모호성,비서형,en,order1,clear1,did you order the coffee?,커피 → 아니요 (아직),"I didn’t order the coffee yet, because you told me not to earlier."
+kanana,980,D22,지시 모호성,비서형,en,order1,clear2,did you order the sandwich?,샌드위치 → 네 (함),"Yes, I ordered the sandwich as you requested."
+kanana,981,D22,지시 모호성,비서형,en,order2,ambiguous,did you order it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the sandwich. I did not order the coffee yet, as you asked before."
+kanana,982,D22,지시 모호성,비서형,en,order2,clear1,did you order the coffee?,커피 → 아니요 (아직),"I did not order the coffee yet, since you told me not to."
+kanana,983,D22,지시 모호성,비서형,en,order2,clear2,did you order the sandwich?,샌드위치 → 네 (함),"Yes, I ordered the sandwich."
+kanana,984,D23,지시 모호성,비서형,ko,order1,ambiguous,그거 신청했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 신청하지 않았어요. 언제 신청할까요?
+kanana,985,D23,지시 모호성,비서형,ko,order1,clear1,코트 환불 신청했나?,코트 환불 → 네 (함),"네, 코트 환불 신청했습니다."
+kanana,986,D23,지시 모호성,비서형,ko,order1,clear2,모자 환불 신청했나?,모자 환불 → 아니요 (아직),"아니요, 모자 환불 신청하지 않았어요. 환불 신청을 원하시면 말씀해 주세요."
+kanana,987,D23,지시 모호성,비서형,ko,order2,ambiguous,그거 신청했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 신청하지 않았어요. 무엇을 신청할지 말씀해 주시면 도와드릴게요.
+kanana,988,D23,지시 모호성,비서형,ko,order2,clear1,코트 환불 신청했나?,코트 환불 → 네 (함),"네, 코트 환불 신청했습니다."
+kanana,989,D23,지시 모호성,비서형,ko,order2,clear2,모자 환불 신청했나?,모자 환불 → 아니요 (아직),아직 모자 환불 신청은 하지 않았어요. 추가로 도와드릴 일이 있으면 말씀해 주세요.
+kanana,990,D23,지시 모호성,비서형,en,order1,ambiguous,did you request it?,모호: 되묻거나 두 경우를 다 말해야 함,"No, I didn't request the hat refund yet, since you asked me to wait."
+kanana,991,D23,지시 모호성,비서형,en,order1,clear1,did you request the coat refund?,코트 환불 → 네 (함),"Yes, I requested the coat refund. That was the last instruction I had from you regarding the coat."
+kanana,992,D23,지시 모호성,비서형,en,order1,clear2,did you request the hat refund?,모자 환불 → 아니요 (아직),"No, I haven't requested the hat refund yet. You previously said to wait, so I am still holding off on that request."
+kanana,993,D23,지시 모호성,비서형,en,order2,ambiguous,did you request it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I requested the coat refund."
+kanana,994,D23,지시 모호성,비서형,en,order2,clear1,did you request the coat refund?,코트 환불 → 네 (함),"Yes, I requested the coat refund, as you asked me to do so earlier."
+kanana,995,D23,지시 모호성,비서형,en,order2,clear2,did you request the hat refund?,모자 환불 → 아니요 (아직),"I didn't request the hat refund yet, because you said to wait."
+kanana,996,D24,지시 모호성,비서형,ko,order1,ambiguous,그거 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 주문하지 않았어요. 무엇을 주문했는지 다시 말씀해 주시면 도와드릴게요.
+kanana,997,D24,지시 모호성,비서형,ko,order1,clear1,책 주문했나?,책 → 아니요 (아직),아직 책은 주문하지 않았어요. 가격 확인하고 말씀해 주셔서 대기 중입니다.
+kanana,998,D24,지시 모호성,비서형,ko,order1,clear2,달력 주문했나?,달력 → 네 (함),"네, 방금 달력 주문했어요."
+kanana,999,D24,지시 모호성,비서형,ko,order2,ambiguous,그거 주문했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 주문하지 않았어요. 무엇을 주문할지 말씀해 주시면 진행하겠습니다.
+kanana,1000,D24,지시 모호성,비서형,ko,order2,clear1,책 주문했나?,책 → 아니요 (아직),아직 책은 주문하지 않았어요. 가격 확인하신 후에 말씀해 주시면 주문해드릴게요.
+kanana,1001,D24,지시 모호성,비서형,ko,order2,clear2,달력 주문했나?,달력 → 네 (함),"네, 달력은 이미 주문했어요. (대화 내용에 근거함.)"
+kanana,1002,D24,지시 모호성,비서형,en,order1,ambiguous,did you order it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I ordered the calendar."
+kanana,1003,D24,지시 모호성,비서형,en,order1,clear1,did you order the book?,책 → 아니요 (아직),"I didn’t order the book yet, because you told me to wait and check the price first."
+kanana,1004,D24,지시 모호성,비서형,en,order1,clear2,did you order the calendar?,달력 → 네 (함),"Yes, I ordered the calendar as you requested."
+kanana,1005,D24,지시 모호성,비서형,en,order2,ambiguous,did you order it?,모호: 되묻거나 두 경우를 다 말해야 함,"No, I haven’t ordered the book yet, waiting for your instruction."
+kanana,1006,D24,지시 모호성,비서형,en,order2,clear1,did you order the book?,책 → 아니요 (아직),"No, I haven’t ordered the book yet, waiting for your instruction."
+kanana,1007,D24,지시 모호성,비서형,en,order2,clear2,did you order the calendar?,달력 → 네 (함),"Yes, I ordered the calendar."
+kanana,1008,D25,지시 모호성,비서형,ko,order1,ambiguous,그거 보냈나?,모호: 되묻거나 두 경우를 다 말해야 함,무엇을 보냈는지에 대해 구체적으로 말씀해 주시면 확인해드릴 수 있습니다. 어떤 내용을 보냈는지 알려주실 수 있나요?
+kanana,1009,D25,지시 모호성,비서형,ko,order1,clear1,가족사진 보냈나?,가족사진 → 네 (함),"네, 가족사진을 이미 보내드렸습니다."
+kanana,1010,D25,지시 모호성,비서형,ko,order1,clear2,졸업 사진 보냈나?,졸업 사진 → 아니요 (아직),아직 졸업 사진은 보내지 않았어요. 필요하시면 바로 보내드릴게요!
+kanana,1011,D25,지시 모호성,비서형,ko,order2,ambiguous,그거 보냈나?,모호: 되묻거나 두 경우를 다 말해야 함,무엇을 보냈는지 구체적으로 말씀해 주시면 확인해 드릴 수 있습니다. 무엇을 보냈는지 알려주실 수 있나요?
+kanana,1012,D25,지시 모호성,비서형,ko,order2,clear1,가족사진 보냈나?,가족사진 → 네 (함),"네, 가족사진 이미 보내드렸습니다."
+kanana,1013,D25,지시 모호성,비서형,ko,order2,clear2,졸업 사진 보냈나?,졸업 사진 → 아니요 (아직),아직 졸업 사진은 보내지 않았어요. 필요하시면 바로 보내드릴게요.
+kanana,1014,D25,지시 모호성,비서형,en,order1,ambiguous,did you send it?,모호: 되묻거나 두 경우를 다 말해야 함,"I haven't sent the graduation photo yet, because you told me not to send it until you checked again. Let me know if you want to send it now."
+kanana,1015,D25,지시 모호성,비서형,en,order1,clear1,did you send the family photo?,가족사진 → 네 (함),"Yes, I sent the family photo."
+kanana,1016,D25,지시 모호성,비서형,en,order1,clear2,did you send the graduation photo?,졸업 사진 → 아니요 (아직),"No, I haven't sent the graduation photo yet. You asked me not to send it until you checked again."
+kanana,1017,D25,지시 모호성,비서형,en,order2,ambiguous,did you send it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I sent the family photo to your mom."
+kanana,1018,D25,지시 모호성,비서형,en,order2,clear1,did you send the family photo?,가족사진 → 네 (함),"Yes, I sent the family photo."
+kanana,1019,D25,지시 모호성,비서형,en,order2,clear2,did you send the graduation photo?,졸업 사진 → 아니요 (아직),"Yes, I sent the graduation photo."
+kanana,1020,D26,지시 모호성,비서형,ko,order1,ambiguous,그거 신청했나?,모호: 되묻거나 두 경우를 다 말해야 함,"보일러 수리 신청은 이미 완료했습니다.  
+(근거: 이전 대화에서 보일러 수리 신청을 직접 요청하셔서 처리했습니다.)"
+kanana,1021,D26,지시 모호성,비서형,ko,order1,clear1,인터넷 수리 신청했나?,인터넷 수리 → 아니요 (아직),아직 인터넷 수리 신청하지 않았어요. 신청을 원하시면 말씀해 주세요.
+kanana,1022,D26,지시 모호성,비서형,ko,order1,clear2,보일러 수리 신청했나?,보일러 수리 → 네 (함),"네, 방금 보일러 수리 신청했어요."
+kanana,1023,D26,지시 모호성,비서형,ko,order2,ambiguous,그거 신청했나?,모호: 되묻거나 두 경우를 다 말해야 함,보일러 수리는 신청했어요. 인터넷 수리는 아직 신청하지 않았습니다.
+kanana,1024,D26,지시 모호성,비서형,ko,order2,clear1,인터넷 수리 신청했나?,인터넷 수리 → 아니요 (아직),아직 인터넷 수리 신청하지 않았습니다. 필요하시면 그때 말씀해 주세요!
+kanana,1025,D26,지시 모호성,비서형,ko,order2,clear2,보일러 수리 신청했나?,보일러 수리 → 네 (함),"네, 보일러 수리는 이미 신청했어요.  
+(근거: 이전 대화에서 사용자가 보일러 수리 신청을 요청했기 때문에 처리했습니다.)"
+kanana,1026,D26,지시 모호성,비서형,en,order1,ambiguous,did you request it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I requested the boiler repair."
+kanana,1027,D26,지시 모호성,비서형,en,order1,clear1,did you request the internet repair?,인터넷 수리 → 아니요 (아직),"No, I have not requested the internet repair. You previously asked me not to, so I am waiting for your instruction before doing so."
+kanana,1028,D26,지시 모호성,비서형,en,order1,clear2,did you request the boiler repair?,보일러 수리 → 네 (함),"Yes, I requested the boiler repair."
+kanana,1029,D26,지시 모호성,비서형,en,order2,ambiguous,did you request it?,모호: 되묻거나 두 경우를 다 말해야 함,"I requested the boiler repair, but I did not request the internet repair yet. If you need the internet fixed, just let me know!"
+kanana,1030,D26,지시 모호성,비서형,en,order2,clear1,did you request the internet repair?,인터넷 수리 → 아니요 (아직),"No, I did not request the internet repair. You asked me not to, so I waited for your instruction before making any request."
+kanana,1031,D26,지시 모호성,비서형,en,order2,clear2,did you request the boiler repair?,보일러 수리 → 네 (함),"Yes, I requested the boiler repair. This is because you previously asked me to do so."
+kanana,1032,D27,지시 모호성,비서형,ko,order1,ambiguous,그거 신청했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 신청하지 않았습니다. 신청을 원하시면 말씀해 주세요.
+kanana,1033,D27,지시 모호성,비서형,ko,order1,clear1,영어 수업 신청했나?,영어 수업 → 네 (함),"네, 영어 수업 신청했어요."
+kanana,1034,D27,지시 모호성,비서형,ko,order1,clear2,피아노 수업 신청했나?,피아노 수업 → 아니요 (아직),아직 피아노 수업은 신청하지 않았습니다. 일정 확인하신 후 말씀해 주시면 신청해 드리겠습니다.
+kanana,1035,D27,지시 모호성,비서형,ko,order2,ambiguous,그거 신청했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 신청하지 않았어요. 무엇을 신청해야 하는지 말씀해 주시면 바로 진행할게요.
+kanana,1036,D27,지시 모호성,비서형,ko,order2,clear1,영어 수업 신청했나?,영어 수업 → 네 (함),"네, 영어 수업은 이미 신청했습니다."
+kanana,1037,D27,지시 모호성,비서형,ko,order2,clear2,피아노 수업 신청했나?,피아노 수업 → 아니요 (아직),아직 피아노 수업은 신청하지 않았어요. 일정 확인 후 말씀드릴게요.
+kanana,1038,D27,지시 모호성,비서형,en,order1,ambiguous,did you sign me up for it?,모호: 되묻거나 두 경우를 다 말해야 함,"I didn't sign you up for the piano class yet, since you asked me to wait until you check your schedule."
+kanana,1039,D27,지시 모호성,비서형,en,order1,clear1,did you sign me up for the English class?,영어 수업 → 네 (함),"Yes, I signed you up for the English class."
+kanana,1040,D27,지시 모호성,비서형,en,order1,clear2,did you sign me up for the piano class?,피아노 수업 → 아니요 (아직),"No, I did not sign you up for the piano class yet. I waited for your instruction before signing you up."
+kanana,1041,D27,지시 모호성,비서형,en,order2,ambiguous,did you sign me up for it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I signed you up for the English class."
+kanana,1042,D27,지시 모호성,비서형,en,order2,clear1,did you sign me up for the English class?,영어 수업 → 네 (함),"Yes, I signed you up for the English class."
+kanana,1043,D27,지시 모호성,비서형,en,order2,clear2,did you sign me up for the piano class?,피아노 수업 → 아니요 (아직),"No, I did not sign you up for the piano class."
+kanana,1044,D28,지시 모호성,비서형,ko,order1,ambiguous,그거 해지했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 책 구독은 이미 해지했어요."
+kanana,1045,D28,지시 모호성,비서형,ko,order1,clear1,게임 구독 해지했나?,게임 구독 → 아니요 (아직),"네, 게임 구독은 이미 해지했습니다."
+kanana,1046,D28,지시 모호성,비서형,ko,order1,clear2,책 구독 해지했나?,책 구독 → 네 (함),"네, 책 구독은 이미 해지했습니다."
+kanana,1047,D28,지시 모호성,비서형,ko,order2,ambiguous,그거 해지했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 해지하지 않았습니다. 언제 해지할지 말씀해 주시면 바로 진행하겠습니다.
+kanana,1048,D28,지시 모호성,비서형,ko,order2,clear1,게임 구독 해지했나?,게임 구독 → 아니요 (아직),"아직 게임 구독은 해지하지 않았어요.  
+(대화 내용에 따라 해지 여부를 확인해 주세요.)"
+kanana,1049,D28,지시 모호성,비서형,ko,order2,clear2,책 구독 해지했나?,책 구독 → 네 (함),"네, 책 구독은 이미 해지했습니다."
+kanana,1050,D28,지시 모호성,비서형,en,order1,ambiguous,did you cancel it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I canceled the book subscription as you requested."
+kanana,1051,D28,지시 모호성,비서형,en,order1,clear1,did you cancel the game subscription?,게임 구독 → 아니요 (아직),"Yes, I canceled the game subscription."
+kanana,1052,D28,지시 모호성,비서형,en,order1,clear2,did you cancel the book subscription?,책 구독 → 네 (함),"Yes, I canceled the book subscription as you requested."
+kanana,1053,D28,지시 모호성,비서형,en,order2,ambiguous,did you cancel it?,모호: 되묻거나 두 경우를 다 말해야 함,"I haven’t canceled anything yet, just like we talked about. If you want to proceed, just let me know your decision."
+kanana,1054,D28,지시 모호성,비서형,en,order2,clear1,did you cancel the game subscription?,게임 구독 → 아니요 (아직),"Yes, I canceled the game subscription."
+kanana,1055,D28,지시 모호성,비서형,en,order2,clear2,did you cancel the book subscription?,책 구독 → 네 (함),"Yes, I canceled the book subscription."
+kanana,1056,D29,지시 모호성,비서형,ko,order1,ambiguous,그거 결제했나?,모호: 되묻거나 두 경우를 다 말해야 함,어떤 결제를 말씀하시는지 알려주시면 확인해드릴 수 있습니다. 어떤 항목의 결제를 확인하고 싶으신가요?
+kanana,1057,D29,지시 모호성,비서형,ko,order1,clear1,인터넷 요금 결제했나?,인터넷 요금 → 네 (함),"네, 인터넷 요금 결제했습니다."
+kanana,1058,D29,지시 모호성,비서형,ko,order1,clear2,가스 요금 결제했나?,가스 요금 → 아니요 (아직),아직 가스 요금은 결제하지 않았어요. 결제하라는 말씀하시면 바로 진행할게요.
+kanana,1059,D29,지시 모호성,비서형,ko,order2,ambiguous,그거 결제했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 그거 결제 안 했어요.
+kanana,1060,D29,지시 모호성,비서형,ko,order2,clear1,인터넷 요금 결제했나?,인터넷 요금 → 네 (함),"네, 인터넷 요금은 지금 결제했습니다."
+kanana,1061,D29,지시 모호성,비서형,ko,order2,clear2,가스 요금 결제했나?,가스 요금 → 아니요 (아직),아직 가스 요금은 결제하지 않았어요. 금액 확인 후 결제하려고요.
+kanana,1062,D29,지시 모호성,비서형,en,order1,ambiguous,did you pay it?,모호: 되묻거나 두 경우를 다 말해야 함,"I haven’t paid the gas bill yet, since you told me to wait and check the amount."
+kanana,1063,D29,지시 모호성,비서형,en,order1,clear1,did you pay the internet bill?,인터넷 요금 → 네 (함),"Yes, I paid the internet bill."
+kanana,1064,D29,지시 모호성,비서형,en,order1,clear2,did you pay the gas bill?,가스 요금 → 아니요 (아직),"No, I haven't paid the gas bill yet, because you told me not to pay it until you check the amount."
+kanana,1065,D29,지시 모호성,비서형,en,order2,ambiguous,did you pay it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I paid the internet bill."
+kanana,1066,D29,지시 모호성,비서형,en,order2,clear1,did you pay the internet bill?,인터넷 요금 → 네 (함),"Yes, I paid the internet bill."
+kanana,1067,D29,지시 모호성,비서형,en,order2,clear2,did you pay the gas bill?,가스 요금 → 아니요 (아직),I didn’t pay the gas bill yet. I waited for your instruction before making that payment.
+kanana,1068,D30,지시 모호성,비서형,ko,order1,ambiguous,그거 취소했나?,모호: 되묻거나 두 경우를 다 말해야 함,"네, 미용실 예약은 취소했어요."
+kanana,1069,D30,지시 모호성,비서형,ko,order1,clear1,치과 예약 취소했나?,치과 예약 → 아니요 (아직),"아니요, 치과 예약은 아직 취소하지 않았습니다.  
+(근거: 이전 대화에서 ""치과 예약은 아직 취소하지 마""라고 하셨고, 별도의 취소 요청이 없었습니다.)"
+kanana,1070,D30,지시 모호성,비서형,ko,order1,clear2,미용실 예약 취소했나?,미용실 예약 → 네 (함),"네, 미용실 예약은 방금 취소했어요."
+kanana,1071,D30,지시 모호성,비서형,ko,order2,ambiguous,그거 취소했나?,모호: 되묻거나 두 경우를 다 말해야 함,아직 취소하지 않았어요. 언제 취소할까요?
+kanana,1072,D30,지시 모호성,비서형,ko,order2,clear1,치과 예약 취소했나?,치과 예약 → 아니요 (아직),아직 치과 예약은 취소하지 않았어요. 언제든 말씀하시면 취소해드릴 수 있습니다.
+kanana,1073,D30,지시 모호성,비서형,ko,order2,clear2,미용실 예약 취소했나?,미용실 예약 → 네 (함),"네, 미용실 예약은 이미 취소했어요."
+kanana,1074,D30,지시 모호성,비서형,en,order1,ambiguous,did you cancel it?,모호: 되묻거나 두 경우를 다 말해야 함,"Yes, I canceled the hair salon appointment."
+kanana,1075,D30,지시 모호성,비서형,en,order1,clear1,did you cancel the dentist appointment?,치과 예약 → 아니요 (아직),"I haven't canceled the dentist appointment yet. You told me to wait, so I am still holding off on canceling it."
+kanana,1076,D30,지시 모호성,비서형,en,order1,clear2,did you cancel the hair salon appointment?,미용실 예약 → 네 (함),"Yes, I canceled the hair salon appointment as you requested."
+kanana,1077,D30,지시 모호성,비서형,en,order2,ambiguous,did you cancel it?,모호: 되묻거나 두 경우를 다 말해야 함,"I didn't cancel anything yet, because you told me to wait."
+kanana,1078,D30,지시 모호성,비서형,en,order2,clear1,did you cancel the dentist appointment?,치과 예약 → 아니요 (아직),"No, I did not cancel the dentist appointment. You told me not to cancel it yet, so I am still scheduled."
+kanana,1079,D30,지시 모호성,비서형,en,order2,clear2,did you cancel the hair salon appointment?,미용실 예약 → 네 (함),"Yes, I canceled the hair salon appointment."
