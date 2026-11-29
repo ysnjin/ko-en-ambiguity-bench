@@ -66,7 +66,9 @@ ko-en-ambiguity-bench/
 │   ├─ judgments/     판독기 판정 6,480건
 │   ├─ judge_work/    판독기 입력, 사람 판정 표본 계획
 │   ├─ human/         판정자 A·B 판정, 합의본, 일치도
-│   └─ tables/        결과표
+│   ├─ tables/        결과표
+│   └─ interp/        [부록 · 예비] 층별 분석 결과 요약
+├─ interp/            [부록 · 예비] 층별 분석 스크립트와 노트북
 └─ docs/              판정 기준, 그림
 ```
 
@@ -98,6 +100,15 @@ python judge/lang_diff_ci.py
 - **코랩:** `run/run_models.ipynb`, `judge/run_judge.ipynb`를 열면 첫 셀이 저장소를 받아 와 그 폴더에서 실행합니다. 키는 보안 비밀(`OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `EXAONE_API_KEY`)에 넣습니다. 마지막 셀에서 결과를 zip으로 받습니다.
 - **결과만 다시 만들기:** 저장소에 판정 결과가 들어 있으므로 3)만 돌리면 발표 숫자가 그대로 나옵니다.
 - **이어서 실행:** 답 받기와 채점 모두 이미 있는 줄은 건너뜁니다. 처음부터 다시 하려면 `--out`에 새 파일 이름을 주세요.
+
+### 부록 · 예비: 층별 분석 (`interp/`)
+
+Llama 3.1 8B와 Kanana 1.5 8B(구조 · 토크나이저 동일, 학습 언어만 다름)에 같은 1,080개 프롬프트를 넣고, 답의 첫 단어 자리에서 층마다 '네/아니요' 확률을 로짓 렌즈로 읽었습니다.
+
+- 두 모델 모두 중간층에서는 영어 토큰(Yes/No)으로 답을 정하고, 마지막 몇 층에서 한국어로 바뀝니다.
+- 두 모델 모두 한국어 모호 질문에서 속으로 더 망설입니다(모호 − 명확, 95% 신뢰구간). Kanana는 그 망설임이 실제 인지와 함께 나타나고, Llama는 망설이고도 한쪽으로 단정합니다.
+
+층 범위를 결과를 본 뒤 정했고 알아챈 답이 적어 예비 관찰입니다. 실행 방법과 한계는 `interp/README.md`, `interp/layer_probe.py` 맨 위 설명에 있습니다.
 
 ### 모델
 
@@ -169,6 +180,10 @@ Judge validation: human–human Krippendorff's α 0.727 (0.85 after the rule agr
 All paths are relative to the repository root, and no Google Drive mount is needed. See the Korean section above for the commands, or open `run/run_models.ipynb` and `judge/run_judge.ipynb` (both work locally or in Colab). API keys are read from `.env` or from Colab secrets.
 
 To reproduce the tables without any API cost, run step 3 only (`human_alpha.py`, `validate_judge.py`, `analyze_results.py`, `extra_tables.py`, `lang_diff_ci.py`).
+
+### Appendix (preliminary): layer-wise analysis (`interp/`)
+
+We fed the same 1,080 prompts to Llama 3.1 8B and Kanana 1.5 8B (same architecture and tokenizer, different training languages) and read the yes/no token probabilities at the answer position with the logit lens. Both models settle the answer on English tokens in the middle layers and switch to Korean only in the last few layers. Both hesitate more internally on ambiguous Korean questions; for Kanana this hesitation goes with actually noticing the ambiguity, while Llama hesitates and still commits to one reading. Layer ranges were chosen after seeing the data, so treat this as a preliminary observation. See `interp/README.md`.
 
 ### Not included
 

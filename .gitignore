@@ -20,3 +20,6 @@ results/human/check/
 .DS_Store
 results/human/new_round/
 results/judge_work/dryrun.csv
+
+# 층별 분석 캐시 (층별 내부 표현, 모델당 약 300MB)
+results/interp/cache/
